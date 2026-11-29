@@ -1,35 +1,35 @@
 {
- "updated": 1795924548665,
+ "updated": 1795957157898,
  "feeds": [
   {
    "name": "Google News EN: Trump/tariffs",
    "ok": true,
-   "n": 81
+   "n": 74
   },
   {
    "name": "Google News EN: Fed/rates",
    "ok": true,
-   "n": 85
+   "n": 35
   },
   {
    "name": "Google News EN: Iran/Israel",
    "ok": true,
-   "n": 89
+   "n": 68
   },
   {
    "name": "Google News EN: oil",
    "ok": true,
-   "n": 36
+   "n": 24
   },
   {
    "name": "Google News HE: ביטחון",
    "ok": true,
-   "n": 59
+   "n": 100
   },
   {
    "name": "Google News HE: כלכלה",
    "ok": true,
-   "n": 3
+   "n": 5
   },
   {
    "name": "Globes",
@@ -54,6 +54,338 @@
  ],
  "ai_enabled": true,
  "events": [
+  {
+   "id": "c3Ryb25nIHVzIGxhYm9yIG1hmx1sxw74",
+   "ts": 1795954504000,
+   "title": "Strong U.S. labor market puts Fed’s inflation fight to the test - سانا",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qcnV5T2tkN1FxcHIySmV6bEFxM2hteWM0LW83c21sMEpXUjNsZTQtVUpyZ2E5eUJjamJ2OG11UUpIMWx5WXotcF93aUk?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "US labor market Fed rates",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "נתוני תעסוקה חזקים בארה\"ב מעמידים במבחן את מאבק הפד באינפלציה.",
+   "tickers": [
+    {
+     "symbol": "^GSPC",
+     "direction": "down",
+     "why_he": "שוק עבודה חזק עלול להוביל את הפדרל רזיארט להמשיך להעלות או לשמור ריבית גבוהה."
+    }
+   ],
+   "confidence": 0.8,
+   "analyzed_by": "ai+rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15TXqdeZ157XldepINeU16bXmx1ssku8",
+   "ts": 1795954256000,
+   "title": "השימוש הצבאי של איראן ברשת 'סטארלינק' מעורר את זעמו של אילון מאסק - جريدة القدس",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5waEJrTFRLWktGY1NjVkFEejMxRk9PbS0zbk9ON1NCMENOWTJpS2RVeHZLdG5hTzZGN0tDay13Q2prTGdveHFoSUVB?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "Starlink Iran military use",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "השימוש הצבאי של איראן ברשת 'סטארלינק' מעורר את כעסו של אילון מאסק.",
+   "tickers": [
+    {
+     "symbol": "TSLA",
+     "direction": "down",
+     "why_he": "שימוש לרעה לכאורה ברשת סטארלינק על ידי איראן מעורר ביקורת ציבורית נגד מאסק."
+    }
+   ],
+   "confidence": 0.7,
+   "analyzed_by": "ai+rules",
+   "high_confidence": false
+  },
+  {
+   "id": "bnZpZGlhcyBodWFuZyB0cnVtmx1semiw",
+   "ts": 1795953605000,
+   "title": "Nvidia's Huang, Trump's tariffs and Ukraine's Libya strike test global rules - Industry Odisha",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOazRJa09sT0hydHZLcFdhcFV1T3dqVXF5bS1lcmdRT0tpV2tGbzBVdFRYbkstRlNNcWhZeGxvb1VaX21WZkk0X09ZQ1VvdFJCU0kzNHQ0UjdjYmFjQ0ZZSXZyT2lpSFIybkJpYU94NTZmd004TEFGbi1fSjZzTEU4cTBaZmxVdm9EcU1xeDNteUYzcFcyazN6aDNxOVJhckJKWXkwVzl6Ykw3bjJWZ0paeXp3?oc=5",
+   "source": "Google News EN: Trump/tariffs",
+   "theme": "Nvidia Trump tariffs",
+   "themes_he": [
+    "מכסים/סחר"
+   ],
+   "summary_he": "התבטאויות סביב מכסי טראמפ ומנכ\"ל אנבידיה בהקשר הגלובלי.",
+   "tickers": [
+    {
+     "symbol": "NVDA",
+     "direction": "down",
+     "why_he": "מדיניות מכסים ואיומים רגולטוריים עלולים להשפיע על מניות השבבים."
+    }
+   ],
+   "confidence": 0.75,
+   "analyzed_by": "ai+rules",
+   "high_confidence": false
+  },
+  {
+   "id": "d2lsbCB1cyBqb2JzIGRhdGEgmx1seio0",
+   "ts": 1795953600000,
+   "title": "Will US jobs data ease calls for higher interest rates? - Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUJDelhtNmJhQ3pINC1xVUs0bENpenRIQ1E3X0pwZFB2bGN6eHZOWU9nRVNQZmZYQTdaTlM0WERXYlNtZzR3WkJQSGpWNFZFN2MxeTJNNWZwZl85Z2FjRGc2ZDRiYW85NkhVMDdqR3hkY2hfQ01kT21aTXREU0hlVXlSYXM?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "US jobs Fed interest rates",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "האם נתוני המשרות בארה\"ב ירגיעו את הדרישות להעלאת ריבית?",
+   "tickers": [
+    {
+     "symbol": "^GSPC",
+     "direction": "up",
+     "why_he": "נתוני תעסוקה רכים עשויים להפחית ציפיות להעלאות ריבית."
+    }
+   ],
+   "confidence": 0.8,
+   "analyzed_by": "ai+rules",
+   "high_confidence": false
+  },
+  {
+   "id": "Z2xvYmFsIGNlbnRyYWwgYmFumx1rfpkw",
+   "ts": 1795951976000,
+   "title": "Global central banks pushed back into rate hikes amid energy crisis | Daily Sabah - Daily Sabah",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JGc3ZGSGxleGZoZEJFYUZPUDJ3aHBpUlM3bmQ5VGdYYmhyQkJuVEZDbGdKUG1CTzVza1g5dHF4cHpCZDZfVGpDZ1UzUkZpWlF1cXJOVy1sSHNpQUVEcU40c2RZZ2I0NmFhTXNvYVlpU0l5d1BRcnNuVmpkSGc0NnhoekxCdFFOSW9DM1BFcE1mZzBEcVpwY2E5clZMY1BFUERZTDRHX0djbjNRdVBFNVZabm4wd9IBtgFBVV95cUxNM2JGc3ZGSGxleGZoZEJFYUZPUDJ3aHBpUlM3bmQ5VGdYYmhyQkJuVEZDbGdKUG1CTzVza1g5dHF4cHpCZDZfVGpDZ1UzUkZpWlF1cXJOVy1sSHNpQUVEcU40c2RZZ2I0NmFhTXNvYVlpU0l5d1BRcnNuVmpkSGc0NnhoekxCdFFOSW9DM1BFcE1mZzBEcVpwY2E5clZMY1BFUERZTDRHX0djbjNRdVBFNVZabm4wdw?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Global central banks rate hikes",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "בנקים מרכזיים ברחבי העולם נדחפים חזרה להעלאות ריבית בגלל משבר האנרגיה.",
+   "tickers": [
+    {
+     "symbol": "^GSPC",
+     "direction": "down",
+     "why_he": "חזרה להעלאות ריבית גלובליות עקב משבר אנרגיה מכבידה על השווקים."
+    }
+   ],
+   "confidence": 0.8,
+   "analyzed_by": "ai+rules",
+   "high_confidence": false
+  },
+  {
+   "id": "b3BlYyBzZXQgdG8ga2VlcCBvmx1rb0lk",
+   "ts": 1795951757000,
+   "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+   "source": "Google News EN: oil",
+   "theme": "OPEC oil output",
+   "themes_he": [
+    "ביטחון/איראן/טילים",
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "ארגון אופפ+ צפוי להשאיר את תפוקת הנפט ללא שינוי על רקע סיכונים באזור המפרץ.",
+   "tickers": [
+    {
+     "symbol": "USO",
+     "direction": "up",
+     "why_he": "שמירה על מכסות תפוקה של אופפ+ עלולה לתמוך במחירי הנפט על רקע סיכונים גיאופוליטיים."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "Y3J1ZGUgb2lsIGZ1dHVyZXMgmx1qm2g8",
+   "ts": 1795950593000,
+   "title": "Crude Oil Futures Volatile: OPEC+ Decision & Supply Risks Loom - Rediff MoneyWiz",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSXdnOEhlVzFGMDd2TURHTnZSMHFqenhxOUhOekgzazZJUFJrd29UQUlrXzNJMnM2N2VxN1R0NDg5eXlTbk5aTUxpZlpEb3REbjZQNlBJQXNVUDlJQk5NeGlmSXVFSmpBZzlWTVREWEJaaTg1Q3VOejRXZWxGWEppUmw5bzBLT2NkOFQtcU9fV3VLbXR1VHRWLTNZZGlJVkE2SndpaU5rVTNPc19FVktB0gG0AUFVX3lxTE94bXFiSy1GaERsX3UzNVBmdDM0R2hVaVY0d0VNYTlTenNycF9fVWdWV3liLWxlaTdoMVpSajVXaXF3X3dNbDFCZmQ1TndIV2FoTEkya1B1R3p1ci1ZS1VONEk3TVBaeVB1bVBaV1NudmJncmI3dlBuQkp6RGU0Nno1N3ZPa0gyamRQWTBPMm12WUk5WXdmTXFFQVlDejlxMFlhVE91QTlBOFNuZW16NDZvbXdZdA?oc=5",
+   "source": "Google News EN: oil",
+   "theme": "Oil futures OPEC",
+   "themes_he": [
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "חוזים עתידיים על נפט גולמי מציגים תנודתיות רבה לאור החלטות אופפ+ וחששות אספקה.",
+   "tickers": [
+    {
+     "symbol": "USO",
+     "direction": "up",
+     "why_he": "תנודתיות במחירי הנפט בעקבות החלטות אופפ+ וסיכוני אספקה."
+    }
+   ],
+   "confidence": 0.8,
+   "analyzed_by": "ai+rules",
+   "high_confidence": false
+  },
+  {
+   "id": "d2h5IHVucmVzdCBpbiB0aGUgmx1qjjeg",
+   "ts": 1795950475000,
+   "title": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices - ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYV9hZVVCdEgxZVc0S1QzNGtXQmYxN25zTGp2eWFPQU5JNHFMZ3dDTENuYkQwRE1EUm9VRnVPTi1QN2hyU240YnZyeHd6allSczV2WUpIdlAzTHBTNkg3aDJmejc0Z2wycGZYRkZ2aEIxYnY1VlYtdTFxTExRNTBrTWtRWEtMWUo4VkxDRjVJUVBVWVNhektsaHpqcnZvTjJkSndLR1lR0gGrAUFVX3lxTE9aZDdiY0E0V1NsYjdYQlZaY3ZQdjR0QVA5QVoxa0tNTTlvMEE2QTJFRTU3X2lwVklxSXdJUGxEVl9iaU9VLW1PdW4xa0FoeHEwbXFVelVJcTBiU0lRd3N3NG82Y01PRFNmb1MtbDk3REdQOFhUSnFCZ1RqRDc0cEtpX0kzbmtiWTFUeDRjaTNDRzd5TWdQWGJIUXJLZnByTlJHYUg4YlRuUnUzUQ?oc=5",
+   "source": "Google News EN: oil",
+   "theme": "Strait of Hormuz oil prices",
+   "themes_he": [
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "אי-השקט במצר הורמוז גורם לעלייה بمחירי הנפט והדלק.",
+   "tickers": [
+    {
+     "symbol": "USO",
+     "direction": "up",
+     "why_he": "חוסר יציבות במצר הורמוז משפיע ישירות על מחירי הנפט והדלק בעולם."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "15PXmdeV15XXlyDXnteT15DXmx1qjaww",
+   "ts": 1795950464000,
+   "title": "דיווח מדאיג: איראן השתמשה בסטארלינק של אילון מאסק במלחמה - כיכר השבת",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3pwdUFldDQ2S0c0RVpHa3FoWlR0UUs2amVqMFRIN1Z1RmZZMXR4SkdFVk9QQUl0N1ozZUtOVGY1UkRwaXhNZ2JrZk9uZm8yNEh4RnFYelc3UDZNSmFMYk5fVnFHNGI5czdMbHRET0ZYRzZLZGExcld4VUxycjB1Vw?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "Starlink Iran military use",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "דיווח נוסף על שימוש בסטארלינק של אילון מאסק בידי איראן.",
+   "tickers": [
+    {
+     "symbol": "TSLA",
+     "direction": "down",
+     "why_he": "שימוש לכאורה בטכנולוגיית ספייס-אקס באזורי עימות לצרכי איראן."
+    }
+   ],
+   "confidence": 0.65,
+   "analyzed_by": "ai+rules",
+   "high_confidence": false
+  },
+  {
+   "id": "ZmVkIHBhcGVyIHJldmVhbHMgmx1qg5hk",
+   "ts": 1795950317000,
+   "title": "Fed paper reveals big AI spending but limited p... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0ptR0xrOGRsS0tkUXFTcEVXTk5wbk1ERHI1eTJIbVNYY0p6aEI0cnByb2JmZGl0LTZiM01oMElsOXpiMXplZm5NXzNTaFRpYTI5UUxwb25WWkJDNGhTcXBHTldnNzM1Uk1DYnpINW8tdmVPdnFFWVBzZ3VvUUwwYWlZZUtuSjM5QXJjVmxJd2d1QQ?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Fed AI spending report",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "מסמך של הפד חושף הוצאות גבוהות על בינה מלאכותית לצד תועלת מוגבלת.",
+   "tickers": [
+    {
+     "symbol": "^GSPC",
+     "direction": "down",
+     "why_he": "דו\"ח של הפד שמצביע על הוצאות ענק בבינה מלאכותית מול החזר השקעה מוגבל עשוי להטריד את השווקים."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "ZmVkIGxpa2VseSB0byByYWlzmx1pqch4",
+   "ts": 1795949113000,
+   "title": "Fed likely to raise rates again in December, pr... - Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcGE0TXlzVDFzQ0VkZ2hCR2hWdjB4a1ZTUFdCYWJfcXFxU2lRZGp6YVNLWk5BTXlRczRvT3NOU2tBTHVJLWhIaS11LUdYZUNXUURORE9qQm1Wa0VKS3Y3LXFmZFMzdWEzc2V6ZVVxeEZPT1o3eVNERWJjNlRUR0V2NUpOYVhPaGtmXy1LWWpGVURpZTl1VG5JR1RtdDJIUzEtNm1KR3JR?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Fed December rate hike",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "הפד צפוי להעלות את הריבית שוב בחודש דצמבר.",
+   "tickers": [
+    {
+     "symbol": "^GSPC",
+     "direction": "down",
+     "why_he": "ציפיות להעלאת ריבית נוספת בדצמבר עלולות ללחוץ כלפי מטה את שוק המניות."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "dGhlIGZlZGVyYWwgcmVzZXJ2mx1pnje8",
+   "ts": 1795948982000,
+   "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVnNmR0dVdHhzblNfR1pLQXd3bFY5azBva0NGcDZZbWpPNUl3RjRPOC1HS2Npdmgwb2djZE9ZcF9hcmoxZUl4QjFTX0p3a0NtaXBGR29ac0xmaTMzUVRrTmhqVmppQm5kUXF1Y3NJRWJoZjluUERzMklXYkxGeWFFQTl1VFFTd3NmaDNhdUNHOXNJejRXU0c0cVg5NEFwTDg?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Fed AI boom problem",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "הפדרל רזיארט חושף בעיה מרכזית בבום הבינה המלאכותית.",
+   "tickers": [
+    {
+     "symbol": "^GSPC",
+     "direction": "down",
+     "why_he": "הצבעה של הפד על בעיות בבועת ה-AI עלולה לפגוע בסקטור הטכנולוגיה."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "15HXnNeZINeY15nXnNeZ150gmx1pc3cw",
+   "ts": 1795948448000,
+   "title": "בלי טילים ובלי חומר נפץ: המערכת הישראלית החדשה שתפעיל רחפן המפיל רחפן אויב - עניין מרכזי",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPbFNZX0VGeXJSOFdxTndfVUdRV3hidlhWNFVSaVk1QlJUNkt0eDdXVmVnMzBtVnpuM21XMDBkQWNDNHRIazE4OGNlSUlDbnRzdkhzMG42U0xha05Sa1BoLWlNaGp1TjZYa0YtNWtKaUp6SzlDSUtVNmpERlZzYXY0TlRrWXRETU80Zkw4cVVqd0pBRmliT2FrbUNzVDFCZzB5ZHJZT1JnaWpxaEpLa2R6bmRKa0xHYTdxdTRETlRaWVRRSnpnR1I5X2lvTmtfS3BUbENqV0N1Q2JIa0JZVklqcGIzV2JDeHNRNFp2RjBkY2FxVkNkcVNyckt4X3VFb2dEaWliWDNWRXBpUG1yY2Q0NzJ6YmpvYUpONndhcFpDWHlLeUlWUVV6QVZoM3J1aUR5b3k3RHJpUXZzZ1l4Y1lMM0tZTGdsTUk4NFhqcEhBUmZ6TlMyZWpjS29n?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "Israel anti-drone tech",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "מערכת ישראלית חדשה להפלת רחפני אויב ללא חומר נפץ.",
+   "tickers": [
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "פיתוח מערכות הגנה ישראליות חדשות נגד רחפנים עשוי לסייע לחברות הביטחוניות המקומיות."
+    }
+   ],
+   "confidence": 0.8,
+   "analyzed_by": "ai+rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15fXk9ep15XXqiAwNCAg16jXmx1osqlk",
+   "ts": 1795947545000,
+   "title": "חדשות 04 - רה״מ נתניהו יכנס הערב את הקבינט המדיני-ביטחוני, על הפרק: איראן ורצועת עזה - חדשות 04",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14OXBnOGJ2MXRMYzEzM0x1YnNyVW5maW16dTMxV0pGZ2h2ZmUzN3VOT2pwQ2hYOFNSQXJNOTVMVHdSeHEyRUNDUXZ3?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "Israel security cabinet Iran Gaza",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "ראש הממשלה נתניהו יכנסי את הקבינט המדיני-ביטחוני לדיון על איראן ועזה.",
+   "tickers": [
+    {
+     "symbol": "TA35.TA",
+     "direction": "down",
+     "why_he": "כינוס חירום של הקבינט הביטחוני בנושא איראן ועזה מעלה חשש להסלמה ביטחונית ולוחץ על הבורסה המקומית."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "15DXmdeo15DXnyDXmNeV16LXmx1oaub4",
+   "ts": 1795946710000,
+   "title": "איראן טוענת כי שתי מכליות נפט נפגעו ממוקשים במצר הורמוז - וואלה",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04b1kxWUFGSkloaGxQV3BEbC1OUl9yYXNNVUZhMGd4Z3MydTU0SHZOYThRbC0wZndvWkpwMGUtQlJiUWZKaktvdy1qZHg3N2VBNTFLaFJOOFdQOWI3MTllbTNB?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "Strait of Hormuz tankers hit",
+   "themes_he": [
+    "ביטחון/איראן/טילים",
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "איראן טוענת ששתי מכליות נפט נפגעו ממוקשים במצר הורמוז.",
+   "tickers": [
+    {
+     "symbol": "USO",
+     "direction": "up",
+     "why_he": "פגיעה במכליות נפט במצר הורמוז מעלה סיכוני שיבוש באספקת האנרגיה העולמית."
+    }
+   ],
+   "confidence": 0.9,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
   {
    "id": "c2F1ZGkgY29hbGl0aW9uIGlumx1aplnk",
    "ts": 1795923884000,
@@ -10063,609 +10395,9 @@
    "confidence": 0.3,
    "analyzed_by": "rules",
    "high_confidence": false
-  },
-  {
-   "id": "dHJ1bXAgYWRtaW5pc3RyYXRpmwwpsg00",
-   "ts": 1795646880000,
-   "title": "Trump administration proposes new tariffs on China, other trading partners - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzdpU0pCSU1GZG9MSlhWbktMaThuSEE4SEg5TWVTN0hraXZSMld4V2ZkUTRBbUZ1cFcxUDY1cFlaQTlKTGVVTk5TT0NqRy1yMkpyUWNCdDJjM1NMSzE0b19qUmNHdk44UmJMd2xFaDRkZWVWT0VKQ0lXVGU5RjdBLU1zOTJEZlR4SHVwV244a0Q5TVZMMWF1TDBXVUN5eU9HYVlMZGQybWtjSXJRY1Aw?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dHJ1bXAgdW52ZWlscyBuZXcgmwwprzso",
-   "ts": 1795646859000,
-   "title": "Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjZ1MUw5RG5fdk0tUjNTRFNIRzl5amR0VklFSzdTOUlUS2hxNWk5aV9xcm5VWmQtZGRkdXVKMWZ3Um5qZHluSFp4MGNIdHNETlZPck1RcmJmUC1oZHFtWFdYT29PbkdjUU1IbjQyWE9GRFJZdXFwTVFRMEtDcl81bXpDS3RHSHNka3VSbGlHNmNFV09uMTE1aExBRVkxUldZUmpwX3hYdGduS1BJcW1QRlY4ZjdyYkZyWTI0dVBB?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "aW5mbGF0aW9uIG1ha2VzIHVzmwwpol40",
-   "ts": 1795646700000,
-   "title": "Inflation makes US interest rate rise ‘near certain’ - The Times",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcmM2bmx5bERZdDdqZktFWDJiVFVjOTQwWmxGTE9XdGZZdF9fQUktNjVkck5BUXh2NFA0MDlmRVkyOHVaSmFENjVhVmljZzh1cmF2MXpyQzljSENjeE1WeTdVX19Ua19MdEpSbXpyM0Ruby04RmpzSXV5UTBrTnp6X0tiUlRnbmgyVGo3ME9jeFVrMFlxeHdTczFXZTkyUXdkampCWm9FamJWQQ?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "rates",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dHJ1bXAgcHJvcG9zZXMgbmV3mwwpl440",
-   "ts": 1795646538000,
-   "title": "Trump proposes new tariffs on China, Europe and other trade partners - The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRG9IZXZjbjBEQ2tzam5pT0FPZWNFc2hac3ZURjRUaTJITlQwQmt4RElZVGlnM0luQndHeXdRaGRwTUVVbHVqQlcyZC01OC1adzBLT3JWWlNadmw2N01zR3JZT1VwWG1mVVNaSkNUSWExNTlYRWtCejNRUE1KSXk0TFpjaUt5X0Z4LUFLMzB1c3QtRXNpUVc5UzNMeHY4d2paMjVEVGpveFlpM1BvZWRlZzFR?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "aW5mbGF0aW9uIGhlYXRzIHVwmwwpe3so",
-   "ts": 1795646211000,
-   "title": "Inflation heats up before the holidays, putting Fed in pressure cooker - Scotsman Guide",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wYV9VbV9VZmVfVTZVWE1tTVllZ3dub0JXZ0Y5bWEzLU54OThyUWNYX2MyUTdDQ0RvQW1OUmR0TGJTc3hwZFV2QmEyY3JUWnhRTVlLQy1vcjRONWJJYldvZ1NHWXp2V3BvZVMtWjVvLWFHZHBpQkhHSVVGVU9JQkU?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "rates",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dHJ1bXAgcmFpc2VzIHRhcmlmmwwpd0g0",
-   "ts": 1795646160000,
-   "title": "Trump raises tariffs... again - KTEN",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZk1IUXBSLVFMNkFJTHhqaWlyc3ZNbE0tNk5UTFpRRDMzWlU4LTRpZjlhRzFEMU1rWGhqelc2UTZOS1dhU0NLSGNMMWx6RWRrb2lWQ1FoN0doOFhpWlJSNmdJeWVyaEJQY3g5NHZDeXlmMFN4YlNhU05NbElTdnFTUzR5OHRWOEVpQmtfWk53OXhCa3lyS1ZlRGY1QzZjNDRJVEE?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dHJ1bXAganVzdCBjYW50IHF1mwwpbq5c",
-   "ts": 1795646100000,
-   "title": "Trump just can’t quit tariffs - Vox",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRC1tMmdMNFlzMWdEZU80WndWSHZ4Q04yQ1RfZ3MtT0tWVzFMYV9DS1ptUEJBQXBCSnNkOF9TVDZmcjNlSkdqZU9GbFZmcEhQa2x5R19kSF9SRFhIQmgxR0dselpGUkV5QXVXNFZEVlFOeEVld2hRZS1oOEQ3b0ZNbklqeGRzV01Ga0hr?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dXMgcHJvcG9zZXMgc3VycHJpmwwp79nk",
-   "ts": 1795645892000,
-   "title": "US proposes surprise new tariffs on Brazil imports, including 10% duty on aircraft - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTGZ4TFg5REgyY0VnandHQjZIMFN1cnNBOEJVQTBDaU1IWDFLVUxmdHFTXzRLVnVKc3pHd3lTYk9lRHZBOWV1Skd5V0VzVU05ZDRjZXdZekl5cWFneWI2b3ptS09taEhjNzZIcGhuWVdydDk5cnpkcElkMUdTZkJjTjROT09sOG5adVUxNVpNeGp5UmxaaHl2bzh6TklXMlp2eVQyVW9idi1QV25LcnpIeFBjMEF4RzNNbkNIU3JOUlN6WWVqSjRtTlFZMA?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "b3BpbmlvbiAgcG9zdGVsZWN0mwwp2q2o",
-   "ts": 1795645680000,
-   "title": "Opinion | Post-Election Message: More Tariffs - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0eERvYV9nOUhhUzVOZ2t3dE1GcGtwaWtDWVhyZ0ZFTHMyUHRkM2NNTTJvTHkwbWVXekdfT3Y1TlBoRGlTbzV3NnhGLVpsSGR3TnA2dkFwNWZHa2djeEF3SmRZS2NjTjE3UVdfdEs2SkdiNjQ?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "aW5mbGF0aW9uIHJldHVybnMgmwwosfpc",
-   "ts": 1795645200000,
-   "title": "Inflation returns to year's highest level ahead of Black Friday; president proposes new tariffs - WLWT",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS3VUcGYyTHhsZ2VaLTRTeC1DdlVUdWVzdXFxMHBpdGN4VnRZS2ZOSWlwMlNtcHliU2N4OWwxYUJzZE1lNUZtQ2RpY3BTWjdRM1Rxc0dNSTRwdXZvWF83VDU5b1lVS0lQOVBGaHpnZUVpMUtocUJ5dmE2QndQQ29NQXNkbm5iQWlBQ3BsNVplU2gzYWRTWlV6a0FtbXZObEZ5V2VCYkZoMkw5WjBjX0t3TFpNdHMtSTI4UnA1ZV9ONVN5cE55UW1sOFB3dw?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "tariffs,rates",
-   "themes_he": [
-    "מכסים/סחר",
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "YSBwcm9wb3MgIG5ldyB1cyB0mwwok18g",
-   "ts": 1795644808000,
-   "title": "A propos - New US tariffs: 'Trump lashing out really indiscriminately', expert says - France 24",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb0xOeHFXRlJuT1V1SExteHVPYnQyeWFER0R3YWl4MFNZNFNZWThfWWxFR0NQYjZSVlI4cmtjUEJOVEo2VzFoUURmTTJFQUY5YXVraThsRkUxTTBnNWM1WTRsR2NHalpHczgwby1peklmUTA4YmdpZTgteFlxdk9VanBCN2U5azMzNzZTc2FkUkxoaHJBYzRPUnNoRkw2ZV9EQjlYV3NaN3VrM2ZhdmhfQnlhY2lIbk51eks1MTFFN3M?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dHJ1bXAgaW50cm9kdWNlcyBumwwogv1c",
-   "ts": 1795644660000,
-   "title": "Trump introduces new tariffs on China, EU and major trading partners - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1pMZnVWenQwTm1ibFBMSzVvX1JtS3BpeE01ODJfVlM5THZ0cXE4clc5V1pLQ1JZS0xBU1lxYTkzcHVuZWFuWnZoMlpZa1FJeHU0VzZGMWo2WnViWE42MHpGMHFiWXFBNWtEY2lBa0YwM1d4YmE1LXprVFpqeF9rZFlMSkJHYWlONlltYWxUTk5MZkUzbl8yYTREWVhnNG8?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dHJ1bXAgYWRtaW4gcHJvcG9zmwwoc6ts",
-   "ts": 1795644442000,
-   "title": "Trump admin proposes new tariffs on China, EU and 12 other trading partners - ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dSZHFTVnZVU1IxNk0ydWl4QjJTdUF3dTRuckhxSUNwMGI5enBLWEFyZHVGRGlILTN6OXNibmFnLVNWNGhBcFgtR2Vfd3hUX3Nmc0VjdnJvdEdERktyUnVKRW1tejhHLXVhY056YVFvbzR3Vy1wdGRPLWJYbm5EanBkdHJfdFRrQ2doTkh1SEkzTUVQMWZJ0gGcAUFVX3lxTE5NQ2dvX1lVT2Z3ZXUtUGgxcHdYMUE0VTZQZzNGd3V0amdGOEdMd2hWeEJYMl94dE9KUVRKY3pBQnJ2NzhNZTZQTXFPSjlqamtaenBiRE5FR1VvTEFCV2c1UXFoZk5YbHpsRzY0Z1Vmal9BZ3NxYjVOeXppMVJRd092STNQQjZZLUsxMmVDWWd4b2F4QkJ2ZTlPa1hJUw?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "bmV3cyAgdXMgaW5mbGF0aW9umwwobjog",
-   "ts": 1795644412000,
-   "title": "News | US inflation climbs to 3.8%, moving further above Fed target - CoStar",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQY3pHc0RWVmg3aGpDQ09raWpUdlg5MVZYdjZjMk1ybzVUSnFSRVJ5dG5NZFMwTjlYQnNYbElCZ3p2LUNIY1BTMklacGhIaFJldFlsc0d1TFlMd29xblVsWGtSMTZJQmdIdzZOdDh1WTFLck81bmNRRV9xdjhYQnhqV0RSMldidExEYmk2SWpwQmFDSnJqV0J3?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "rates",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "c3RvY2sgbWFya2V0IHRvZGF5mwwobea0",
-   "ts": 1795644405000,
-   "title": "Stock Market Today, Nov. 25: Nvidia Slides 3.9% as the Market Considers Hot PCE Inflation Data and New Tariff Proposals",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/11/25/stock-market-today-nov-25-nvidia-slides-3-9-as-the-market-considers-hot-pce-inflation-data-and-new-tariff-proposals/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "theme": "tariffs,rates",
-   "themes_he": [
-    "מכסים/סחר",
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
   }
  ],
  "seen": {
-  "oil prices today november 25th rising again as attacks on ships around the strait of hormuz continue": 1795580577000,
-  "gold price forecast will us pce inflation data rescue xauusd buyers": 1795579909000,
-  "days weeks or months irans chemical weapons threat and israels dilemma over when to strike": 1795579795000,
-  "ארהב באזהרה מעודכנת לאזרחיה בישראל איראן תקפה נכסים אמריקניים במפרץ": 1795579732000,
-  "asian stocks slide as ai selloff deepens us tariff threats weigh on sentiment": 1795579525000,
-  "טראמפ יש תקציב ללחימה עם איראן עד ינואר הפלת המשטר אינה מטרתי": 1795579500000,
-  "התפרצות החצבת והמלחמה עם איראן שיבשו את הפעילות בטיפות החלב": 1795579200000,
-  "oil climbs amid hormuz attacks report that us is targeting top iranian leaders by investingcom": 1795579011000,
   "pce inflation overshoots as fed fears worsen aistock volatility live coverage": 1795616697000,
   "צהל מבטל את רידוד הכוחות ביישובים בעוטף עזה": 1795616280000,
   "update potential new us tariffs weigh on us equity futures prebell": 1795615514000,
@@ -10673,7 +10405,6 @@
   "stock market today dow dives on surprise inflation data nvidia anthropic plunge live coverage": 1795614871000,
   "tsx futures slip amid deepening tech selloff us tariff reports": 1795614849000,
   "nasdaq selloff continues after hot inflation data": 1795614346000,
-  "כך ייראה המתחם שנפגע מהטיל האיראני ברמת גן שני מגדלים בני 40 קומות": 1795594955000,
   "opinion  trump comes up with a new excuse for tariffs": 1795648520000,
   "houthi strike on riyadhs financial hub wounds 11 in third attack within three weeks": 1795648371000,
   "tariff man strikes again": 1795648104000,
@@ -10909,119 +10640,6 @@
   "us proposes new tariffs on 14 trading partners including china and the eu": 1795612269000,
   "new report of attack on strait of hormuz shipping fans fears of threats to oil supplies": 1795612105000,
   "oil prices fall despite hormuz tensions": 1795612006000,
-  "74 מלקות על הזכות לשיר לירז צרכי זועקת את כאבן של נשות איראן": 1795611353000,
-  "there is no justification for unilateral strike on iran israeli rightwing leader lieberman": 1795610367000,
-  "oil prices rebound as renewed attacks in strait of hormuz threaten supplies": 1795610340000,
-  "wti oil climbs back above 8100 as attacks increase in the strait of hormuz": 1795610152000,
-  "nuclear israel in the spotlight ageing reactor six submarines and 50 missiles": 1795610096000,
-  "yemens houthis threaten to strike jeddah and all saudi red sea ports if hodeidah is attacked": 1795610035000,
-  "feds preferred inflation gauge lands with a december rate increase already priced in": 1795609939000,
-  "speech by vice chair for supervision bowman on modernizing banking supervision a shared agenda for the americas": 1795609761000,
-  "iran warns of destructive response if key facilities are attacked": 1795609646000,
-  "sterling dips as traders await us inflation data": 1795608343000,
-  "liberation day round 20 the next wave of trump tariffs is reportedly close": 1795608169000,
-  "קולנוע מוזיקה ומורשת חגיגה של תרבות איראן בנס ציונה": 1795607471000,
-  "סוריה נגד חיזבאללה פעילות צהל פוגעת במאמצים שלנו": 1795607230000,
-  "why are oil prices falling despite renewed strait of hormuz attacks": 1795606793000,
-  "המערכה מול איראן מתקרבת ייתכן שנצטרך לאטום חלונות": 1795606721000,
-  "oil turns higher as hormuz disruption fears outweigh improving supply outlook": 1795606689000,
-  "shafaq newsisraeli strike kills north gaza hamas security chief": 1795606273000,
-  "iran says ships hit mines in hormuz warns vessels to coordinate passage": 1795606205000,
-  "iraq secures us agreement to resume oil exports through strait of hormuz as war losses reach 60 billion": 1795606200000,
-  "netanyahu urges trump to strike iran as soon as possible eisenkot says no immediate threat 5 outlets compared": 1795605774000,
-  "saudiled coalition intercepts houthi drones after air strike on hodeidah port 5 outlets compared": 1795605562000,
-  "oil falls as supply glut concerns overshadow hormuz shipping risks": 1795605423000,
-  "אחמד טיבי תחת מתקפה מהשחקן הנודע יא חתיכת מניאק טרוריסט": 1795605399000,
-  "oil prices decline despite escalating in middle east": 1795604940000,
-  "the saudi capitals tallest skyscraper was struck for a second time in days injuring 11 people as the coalition fighting yemens houthis denounced a terrorist attack link to the full story in the comments section  via anc 247": 1795604583000,
-  "צבא מחתרתי של המוסד באיראן סערה סביב הגנרל האמריקאי": 1795604426000,
-  "houthis claim attacks on saudi refinery financial district": 1795603761000,
-  "wti oil returns above 8100 as attacks in the strait of hormuz increase": 1795603182000,
-  "defense minister calls for iran strike citing chemical weapons threat eisenkot close to taking helm": 1795601778000,
-  "צייני אם זה יקרה  איראן תחזיק בנשק גרעיני": 1795601640000,
-  "עם תמונות של מחבלי חיזבאללה פעילי שמאל חסמו את כניסת דדי ברנע לבונדסטאג": 1795601460000,
-  "federal reserve bank of dallas projects inflation lasting well into next year": 1795601230000,
-  "trump readies fresh wave of tariffs on china the european union and 14 other trading partners": 1795601160000,
-  "iran develops new ballistic missile variants us think tanks say": 1795601063000,
-  "איראן מוכנה להרחיב את שתהפ עם ארגון התיירות העולמי": 1795600621000,
-  "מפקד צבא איראן  יש להדק את הסגירה על מצר הורמוז": 1795600618000,
-  "trump hints at wars end as hormuz standoff chokes oil flows": 1795600440000,
-  "דיווח איראן נעזרת במומחים מצפון קוריאה לשיקום משגרי הטילים": 1795600440000,
-  "report north korea helping iran develop launch systems inside underground missile cities": 1795600410000,
-  "נטפל באזור בדיוק כמו בעזה כץ באיום כלפי חיזבאללה ולבנון ברקע המתיחות מול איראן": 1795600334000,
-  "דיווח צפון קוריאה מסייעת לאיראן לשקם את ערי הטילים": 1795600334000,
-  "ליברמן תוקף את נתניהו וכץ אובססיה לכוח ואין הצדקה למתקפה עצמאית על איראן": 1795600169000,
-  "שיתוף פעולה בין התעשייה לאקדמיה באיראן בדיקות סקר לגילוי סרטן עבור יותר מ537 אלף איש": 1795599877000,
-  "מהירים ומדויקים יותר הטילים החדשים של איראן נחשפים": 1795599780000,
-  "ארהב ענקית הטכנולוגיה הסינית הפרה את הסנקציות על איראן": 1795599660000,
-  "כוחות החותים הזהירו מפני מתקפה על בירת תימן הזמנית": 1795599007000,
-  "iran reports fresh tanker explosions as hormuz attacks intensify": 1795599000000,
-  "israeli strike in gaza kills hamas security chief wife and teenage daughters": 1795598875000,
-  "גנרל איראני בסיסי צבא אמריקאים במזרח התיכון נמצאים בטווח של טילים איראניים": 1795598265000,
-  "at least 11 wounded in second houthi strike on saudi capital in a week": 1795597740000,
-  "מזכיר המועצה לביטחון לאומי איראן נחושה לפרוץ את המצור": 1795597729000,
-  "putin scores big win as nato approves then aborts rare attack on russialaunched missile  watch": 1795597163000,
-  "oil european gas prices decline despite fresh hormuz attacks": 1795596653000,
-  "oil and european gas prices fall despite new hormuz attacks": 1795596436000,
-  "saudi air defense intercepts houthi ballistic missile": 1795596356000,
-  "oil and european gas prices fall amid renewed attacks in strait of hormuz": 1795596302000,
-  "us missile seen hitting building near iranian girls school experts say  abc news": 1795596183000,
-  "equinor tanker trapped in hormuz for 120 days": 1795596104000,
-  "israeli strike kills hamas security official and family gaza officials": 1795596060000,
-  "saudiled coalition intercepts houthi attacks after hodeidah strike": 1795595684000,
-  "טראמפ מזהיר מסיום המלחמה עם איראן לפני ינואר ומאשר את האפשרות לפגוע במנהיגיה": 1795595640000,
-  "איראן נחושה לשבור את המצור שהטילה ארצות הברית": 1795595417000,
-  "lieberman says no justification for immediate israeli strike on iran": 1795595340000,
-  "middle east crude exports fall for consecutive weeks strait of hormuz traffic down to just 49 of normal": 1795595160000,
-  "new footage shows strike destroying iran air civilian plane at bushehr airport": 1795593839000,
-  "iran building faster more accurate and evasive missiles considering strikes on us assets  report  live blog": 1795593600000,
-  "שר החוץ של איראן עבאס עראקצי הגיע לניו יורק לעצרת האום": 1795593556000,
-  "בעקבות הסכסוך עם איראן ארהב ניצבת בפני אתגרים הן מבית והן מול בעלות בריתה": 1795593489000,
-  "oil prices fall over 1 as concerns mount over excess supply": 1795593417000,
-  "hamas says top commander in internal security apparatus killed in overnight idf strike along with wife and daughters": 1795593330000,
-  "איראן עוסקת בפיתוח נשק כימי לא מדובר שלאיראן יש נשק כימי": 1795593081000,
-  "brent crude slides 46 as supply surplus fears outweigh hormuz risks": 1795592359000,
-  "ראש המוסד לוחץ חייבים לתקוף באיראן במהירות": 1795590974000,
-  "us weighs renewed decapitation strike on irans leadership": 1795590847000,
-  "reports israeli strike kills five in gaza including hamas official and family": 1795590840000,
-  "האיום של איראן על אירופה כץ אישר  אך יש לא מעט סימני שאלה": 1795590840000,
-  "putin  xis secret missile boost to iran irgc builds new hybrid weapon fresh headache for trump": 1795590346000,
-  "ארהב מקימה מצור שער הברזל ואיראן מגיבה בכוח": 1795590115000,
-  "ארהב הרשיעה את וואווי בהונאה הפרת סנקציות וגניבת סודות מסחריים": 1795590060000,
-  "houthis strike saudi arabias finance district again escalating tensions": 1795589628000,
-  "ארהב נערכת למלחמה מול איראן  ההתרעה המיוחדת הופעלה": 1795589512000,
-  "טראמפ מלחמת איראן ממומנת עד ינואר": 1795589346000,
-  "סגן נשיא איראן איננו מודאגים מהמצור הימי האמריקני": 1795589250000,
-  "us bases within irans strike range wherever they relocate chief commander": 1795589223000,
-  "usisraeliran war latest live news india condemns riyadh attack as irgc reports 2 oil tankers catch fire near strait of hormuz": 1795587936000,
-  "בניגוד לדיווחים ההערכה באמן על מספר הטילים שנותרו בידי איראן": 1795587698000,
-  "טראמפ למלחמה עם איראן יש מימון עד סוף חודש ינואר": 1795587042000,
-  "iran warns to widen battlefield says no us base beyond reach": 1795586751000,
-  "oil prices near threemonth lows as rising supply offsets hormuz threat  asharq alawsat english": 1795586629000,
-  "oil prices slide despite mounting threats in the strait of hormuz": 1795585800000,
-  "25 tankers hit hormuz traffic down 40 why isnt the world facing an oil price shock": 1795585560000,
-  "oil prices drop as traders weigh supply outlook and middle east risks": 1795585164000,
-  "המשפט הגדול של ענקית הטכנולוגיה וואווי הורשעה בהפרת הסנקציות על איראן": 1795584194000,
-  "crude oil prices rise as shipping risks persist in the key strait of hormuz by kedia advisory": 1795584086000,
-  "india condemns houthi attack on riyadh tower that injured two indians calls for immediate halt to strikes": 1795583849000,
-  "2 indians among 11 injured in houthi attack on riyadh tower india condemns strike": 1795583700000,
-  "crude oil prices slip as brent falls below 91 amid rising supply strait of hormuz attacks and usiran": 1795583674000,
-  "brent crude near 91 amid hormuz supply fears": 1795583611000,
-  "brent crude near 91 amid hormuz supply fears  tap to know more  inshorts": 1795583469000,
-  "houthi attack on riyadh financial district injures two indians": 1795583457000,
-  "from dalal street to opec why applying your nifty options strategy to crude oil could fail": 1795583450000,
-  "gold falls to more than oneyear low after data shows us inflation rose further": 1795583285000,
-  "oil prices rise after houthis say they attacked saudi refinery": 1795583108000,
-  "טראמפ המלחמה מול איראן ממומנת עד חודש ינואר בתשובה לשאלה על לוח הזמנים": 1795582980000,
-  "איראן שתי מכליות נפט פגעו במוקשים ועלו באש במצר הורמוז": 1795582912000,
-  "טראמפ מסמן את חלון הזמן לתקיפה באיראן יש לנו מימון עד סוף ינואר": 1795582183000,
-  "houthis threaten jeddah and saudi red sea ports after hodeidah strikes": 1795582094000,
-  "israel raises prospect of preemptive strike over emerging iranian chemical weapons threat  framing analysis": 1795581851000,
-  "israel kills hamas security chief naim abu nahal months after capturing predecessor": 1795581799000,
-  "crude oil futures fall despite attacks on vessels in strait of hormuz": 1795580690000,
-  "נחושה לשבור את המצור האמריקאי איראן מכריזה סדר עולמי חדש מתגבש": 1795579968000,
-  "houthi drone hits riyadh financial hub tower again without phone alert wounding 11": 1795579699000,
-  "טראמפ יש תקציב ללחימה עם איראן עד ינואר מעולם לא שאפתי להפלת המשטר": 1795579500000,
   "oil rallies as hormuz mine strikes rattle global markets": 1795670339000,
   "tmgm financial recapus inflation intensifies pressure markets look for a bottom as gold recovers over 150 following a decline of more than 3": 1795670111000,
   "major economies balk at new us tariffs over unfair trade": 1795669367000,
@@ -11131,35 +10749,6 @@
   "rubio says us struck iran fearing it would retaliate for israeli attack  abc news": 1795614441000,
   "us navy could escort vessels in strait of hormuz with international coalition bessent says": 1795612352000,
   "iran war is pushing record numbers of fuel tankers into crude trade": 1795611600000,
-  "israel kills another senior hamas security official in gaza strike": 1795611463000,
-  "reports israeli strikes kill seven in gaza including hamas official and family": 1795609320000,
-  "scene of massive fraud in hormuz us and iran play a double game with oil and cash in": 1795607754000,
-  "india condemns houthi strike on financial district in saudi capital that injured 2 indians  india news": 1795605545000,
-  "above 8100 again wti oil rises as strait of hormuz attacks intensify": 1795604863000,
-  "oil set for weekly gains after us threatens indefinite blockade of iran": 1795604217000,
-  "houthi militants claim attacks on aramcos ras tanura refinery riyadh financial district": 1795602819000,
-  "hamas commander wife and two children killed in israeli strike helicopter fires missile at apartment sec": 1795601418000,
-  "gold trades near 15month low as federal reserve rate hike expectations weigh on prices": 1795600695000,
-  "opec further lowers 2026 global oil demand growth forecast": 1795600434000,
-  "as tensions escalate in the strait of hormuz us and iran both fire at ships  abc news": 1795599079000,
-  "minneapolis feds mattson named to top women in finance list": 1795595089000,
-  "10year treasury yield slides despite sticky inflation data as investors buy bonds for protection": 1795592664000,
-  "india slams houthi attack in saudi arabia that left two indians injured  details": 1795591891000,
-  "houthi strike in riyadh injures two indians new delhi strongly condemns attack": 1795591861000,
-  "india condemns houthi strike on riyadh tower that injured two indians calls for immediate end to such attacks": 1795590934000,
-  "israel weighs preemptive strike against iran over alleged chemical weapons threat as middle east holds its breath  ogm news ng": 1795590000000,
-  "india condemns houthi strike on riyadh financial tower that injured eleven including two indian nationals": 1795589933000,
-  "איראן חושפת עיר טילים תתקרקעית ושולחת מסר מאיים  צפו": 1795589880000,
-  "drone attack injures four at dubai airport as iran escalates gulf operations": 1795588890000,
-  "one dead in new attack on riyadh airport after houthi strike kills 13": 1795588879000,
-  "trump warns iran of very draconian sanctions downplays strait of hormuzs importance": 1795587964000,
-  "india condemns houthi attack on riyadh tower after two indians injured": 1795587450000,
-  "nine foreigners among 11 hurt in renewed houthi strike on riyadh financial tower": 1795587236000,
-  "india strongly condemns houthi strike on riyadh tower that injured 2 indians demands halt to attacks": 1795586540000,
-  "oil market midweek wrap brent holds near 90 despite iran tensions  opec meeting conocophillips sale in focus": 1795585680000,
-  "brent crude near 90 oil traders eye opecs next move as iran tensions clash with supply surplus fears": 1795585680000,
-  "how the iran war turned russia into indias and chinas biggest oil bet": 1795584799000,
-  "oil slips over 1 as supply glut prospect offsets middle east disruption fears": 1795584603000,
   "מלחמה שקטה אוחזת באיראן וכלכלתה מתקשה לעמוד בלחץ": 1795707846000,
   "מלחמה שקטה אוחזת באיראן בעוד כלכלתה מתקשה לעמוד בלחצי המצור האמריקאי": 1795707660000,
   "עשוי לשמש לגרעין המתקן החדש שנחשף באיראן": 1795707540000,
@@ -12407,6 +11996,140 @@
   "broken record trump is back doing tariffs again": 1795849267000,
   "trump is only going to make it worse with promises to escalate the war and of new tariffs frank pallone on inflation in us": 1795843234000,
   "trumps tariff war faces resistance from own turf after midterm loses  the morning standard  newspaper": 1795842148000,
-  "thanksgiving costs are soaring van hollen slams trumps tariffs and iran war": 1795840441000
+  "thanksgiving costs are soaring van hollen slams trumps tariffs and iran war": 1795840441000,
+  "מכה כפולה לכלכלת איראן אינפלציה של 86 וקריסה היסטורית של הריאל": 1795954957000,
+  "איראן דורשת מסבאא לגנות את התקיפות במתקני הגרעין לפני חידוש הבדיקות": 1795954934000,
+  "strong us labor market puts feds inflation fight to the test": 1795954504000,
+  "הדיפת מתקפה של 1017 כטבמים אוקראיניים בידי מערך ההגנה האווירית הרוסי": 1795954386000,
+  "השימוש הצבאי של איראן ברשת סטארלינק מעורר את זעמו של אילון מאסק": 1795954256000,
+  "הם בפאניקה השפל ההיסטורי החדש באיראן הנצורה": 1795954002000,
+  "us federal reserve cancels moneysaving perk for canadian snowbirds on december 4 global affairs canada update": 1795953921000,
+  "nvidias huang trumps tariffs and ukraines libya strike test global rules": 1795953605000,
+  "will us jobs data ease calls for higher interest rates": 1795953600000,
+  "saudi houthi missile attack missiles aimed at riyadh": 1795953093000,
+  "houthis claim hawiyah hit as coalition intercepts missiles at riyadh": 1795952883000,
+  "global central banks pushed back into rate hikes amid energy crisis  daily sabah": 1795951976000,
+  "דיווח חיזבאללה אימן מורדים בקולומביה בשימוש ברחפני נפץ": 1795951901000,
+  "איראן מחזקת את הגנותיה ומתכוננת להתמודד עם מבצע קרקעי אמריקאי": 1795951897000,
+  "the trump tariffs round iv": 1795951863000,
+  "opec set to keep oil output unchanged as iran war capacity rifts persist": 1795951757000,
+  "several republicans vote with democrats to pass ukraine aid russia sanctions package  abc news": 1795951701000,
+  "trump expands tariffs as democrats win congress": 1795951152000,
+  "חברת קונגרס אמריקנית יש לשים קץ למלחמה נגד איראן": 1795950740000,
+  "saudi arabia intercepts cruise missile multiple projectiles amid houthi attacks": 1795950664000,
+  "crude oil futures volatile opec decision  supply risks loom": 1795950593000,
+  "why unrest in the strait of hormuz is leading to rising oil and gasoline prices  abc news": 1795950475000,
+  "דיווח מדאיג איראן השתמשה בסטארלינק של אילון מאסק במלחמה": 1795950464000,
+  "fed paper reveals big ai spending but limited p": 1795950317000,
+  "נתניהו לפני עוד מלחמה עם איראן הצג את הראיות  דן פרי": 1795950075000,
+  "will shoppers receive any savings from tariff refunds experts explain  abc news": 1795949326000,
+  "fed likely to raise rates again in december pr": 1795949113000,
+  "איראן בצרות האינפלציה מכה חזק  הר שטרות בשביל עגבניות": 1795949040000,
+  "the federal reserve just exposed a major problem with the ai boom is this the knockout punch wall street feared": 1795948982000,
+  "בידיעת הצבא חיזבאללה הקים מוצב בתוך שטח ישראל לפני 710": 1795948918000,
+  "any future coalition will fail houthis react to pakistan troop deployment in saudi arabia": 1795948649000,
+  "saudi flight suspensions extended by uae and indian carriers as hormuz tensions and houthi missile strike persist  avigo": 1795948493000,
+  "בלי טילים ובלי חומר נפץ המערכת הישראלית החדשה שתפעיל רחפן המפיל רחפן אויב": 1795948448000,
+  "saudiled coalition confirms military strikes on houthi assets amid escalating attacks": 1795947727000,
+  "saudiled coalition launches fresh military operation against houthis in yemen": 1795947644000,
+  "חדשות 04  רהמ נתניהו יכנס הערב את הקבינט המדיניביטחוני על הפרק איראן ורצועת עזה": 1795947545000,
+  "איראן טוענת כי שתי מכליות נפט נפגעו ממוקשים במצר הורמוז": 1795946710000,
+  "pakistan sends soldiers to saudi arabia to tackle houthi threat  daily sabah": 1795946700000,
+  "houthis threaten to attack all saudi red sea ports following alleged ras isa port strike": 1795946594000,
+  "trump is not a clear thinker dean baker warns new tariffs will backfire": 1795946455000,
+  "trump agrees with elizabeth warren this time on credit card interest rates": 1795946400000,
+  "מתחת לשכונות מגורים חיזבאללה הקים בונקרים סודיים בלב ביירות": 1795944998000,
+  "president donald trump recently proclaimed that inflation is solved  but economists and several economic data points strongly disagree": 1795944710000,
+  "דיווח חיזבאללה אימן מורדים קולומביאנים בהפעלת רחפנים מתאבדים": 1795944600000,
+  "iran says us terrorist drone strike on fishing boat off sirik leaves one missing": 1795944000000,
+  "איראן מואשמת בשימוש בstarlink כדי לתמוך בפעולות צבאיות המכוונות נגד כוחות אמריקאים": 1795943939000,
+  "הזעם באיראן גובר קריסת הכלכלה עשויה להביא לחידוש המחאות": 1795943832000,
+  "מספרים חסרי תקדים איראן קורסת תחת הלחץ": 1795943649000,
+  "oil prices rebound as shipping risks persist": 1795943442000,
+  "analysis three strategic messages of iran reviewing its missile range": 1795943220000,
+  "saudiled coalition strikes houthi targets in yemen": 1795943184000,
+  "iran allegedly used elon musks starlink to launch a drone strike that killed 6 us soldiers": 1795942800000,
+  "saudi coalition downs 5 houthi missiles as alerts sound nationwide": 1795941763000,
+  "ההיגיון הנכון של נגיד בנק ישראל": 1795941403000,
+  "pakistan will send troops to saudi arabia to bolster defenses following houthi attacks  abc news": 1795941049000,
+  "trump wants to put an end to opecs influence on the oil market": 1795941000000,
+  "דיווח איראן השתמשה בסטארלינק של מאסק כדי לתקוף מטרות אמריקאיות": 1795940400000,
+  "ממשלה בתוך ממשלה הפילוג בצמרת המשטר באיראן": 1795940340000,
+  "president sees naval power as key to safeguarding irans strategic interests": 1795940259000,
+  "בכיר לבנוני מזהיר בחריפות ארהב לעולם לא תוכל לגבור על איראן": 1795940139000,
+  "הוושינגטון פוסט איראן השתמשה בסטארלינק כדי לתקוף עמדות אמריקניות במלחמה האחרונה": 1795940138000,
+  "גיקטיים  דיווח איראן השתמשה בstarlink נגד ארהב": 1795940079000,
+  "saudiled coalition strikes houthi assets after missile drone attacks": 1795939508000,
+  "דיווח בארהב איראן השתמשה ברשת הלוויינית של אילון מאסק במהלך המלחמה": 1795939440000,
+  "prediction markets price 95 odds of december fed hike": 1795939419000,
+  "המצור האמריקני חונק את כלכלת איראן  אך האם יצליח לכופף את המשטר  פרשנות": 1795939287000,
+  "the federal reserve cuts the federal funds rate during recessions": 1795939146000,
+  "ינון מגל תחת מתקפה מרון נשר סמרטוט רצפה צבוע": 1795938628000,
+  "איראן מגיבה להחמרת בקרות הגבולות של עיראק": 1795938158000,
+  "polymarket prices a 95 chance of a december fed rate hike": 1795937808000,
+  "southeast asias robust growth masks the costs of hormuz": 1795937788000,
+  "trump tariffs breaking news on reciprocal tariffs economic impact policies  more": 1795937728000,
+  "saudi air defences thwart houthi missile attacks targeting riyadh": 1795937569000,
+  "איראן השתמשה בסטארלינק לתקיפה אך מאסק זעם דווקא על ארהב": 1795937405000,
+  "בשל בעיות רווחיות יזמים שוקלים לנטוש שיקום מתחמים שנפגעו מטילים": 1795937040000,
+  "איראן 32 הרוגים ומאות אושפזו עקב הרעלת אלכוהול": 1795936708000,
+  "pakistan prepares troop deployment to saudi arabia as houthi attacks intensify": 1795936602000,
+  "ông trump chỉ đích danh núi pickaxe israel đề phòng iran tập kích bất ngờ": 1795936347000,
+  "בצהל התריעו על המוצב של חיזבאללה  הדרג המדיני בלם": 1795935960000,
+  "eskoms r16 trillion nuclear plan and trumps new tariffs under siege": 1795935600000,
+  "60 מתים בהתקפות אוויריות של צבא מיאנמר ביניהן מתקפה נגד חתונה": 1795935372000,
+  "איראן השתמשה בלוויינים של אילון מאסק לתקיפת כוחות ארהב": 1795935240000,
+  "אילון מאסק זעם ופיטר בכירים איראן השתמשה בסטארלינק לתקיפת ארהב": 1795934691000,
+  "עולה חשד שאיראן משתמשת ברשת סטארלינק של אילון מאסק כדי לתקוף כוחות אמריקאים": 1795934635000,
+  "report iran used musks starlink to help wage attacks against us": 1795934315000,
+  "illinois governor jb pritzker says trump tariffs hurt working families small businesses  hindustan times": 1795933674000,
+  "איראן טוענת כי הפילה רחפן בהורמוז ושלחה כוחות לאורך הגבול כדי להתמודד עם ארהב": 1795933615000,
+  "mint explainer  why the new us tariffs are much more than structural excess capacity": 1795933359000,
+  "איראן מייצרת סדרה חדשה של רחפנים שחלקם דומים לאלה של ארצות הברית": 1795933190000,
+  "האם איראן השתמשה בstarlink של אילון מאסק בתקיפות נגד כוחות אמריקאים": 1795933068000,
+  "איראן מציבה כוחות לאורך גבולה בציפייה למתקפה קרקעית אמריקאית": 1795932953000,
+  "wp איראן השתמשה ברשת הלוויינים starlink כדי לתקוף חיילים אמריקאים": 1795932952000,
+  "דיווח איראן השתמשה בסטארלינק בתקיפות נגד צבא ארהב": 1795932547000,
+  "מאסק זועם איראן השתמשה בסטארלינק כדי לתקוף את ארהב": 1795932142000,
+  "iran reports us drone strike on fishing boat": 1795932060000,
+  "מאחורי הגב איראן השתמשה בכלי של ארהב נגדה": 1795930782000,
+  "war in the strait of hormuz the damage an oil price cannot measure  idnindepthnews": 1795930769000,
+  "דיווח איראן השתמשה בלווייני סטארלינק לתקיפת כוחות אמריקאיים": 1795930071000,
+  "דיווחים בתקשורת האמריקאית האם איראן משתמשת בstarlink של אילון מאסק כדי לתקוף כוחות אמריקאים": 1795929817000,
+  "דיווח איראן השתמשה בסטארלינק של מאסק בתקיפות נגד ארהב": 1795929480000,
+  "איראן חושפת ארהב תקפה במהלך הלילה": 1795929254000,
+  "איראן חמאס וחיזבאללה יכולים לחכות האיום עליו מערכת הביטחון מתקשה להשתלט  אבי אשכנזי": 1795928460000,
+  "צבא איראן שני פצועים בתקיפת כטבם אמריקני נגד סירת דיג בדרום הארץ": 1795928037000,
+  "מאסק גילה מה איראן עושה בלוויינים שלו זעם  ופיטר 2 בכירים": 1795927643000,
+  "טילים על סעודיה מתקני נפט נמל תעופה ותשתיות אסטרטגיות תחת איום החותים": 1795927118000,
+  "the 100 ceiling supply fears push brent to threeweek high yet 100 remains out of reach": 1795926508000,
+  "ההגנה האווירית הסעודית יירטה שני טילים בליסטיים שכוונו לעבר האזור המזרחי": 1795925815000,
+  "democrats face hurdles in reversing trumps new tariffs": 1795925784000,
+  "גורמים בצהל ידענו מה חיזבאללה בונה בשטח ישראל  ולא קיבלנו אור ירוק": 1795925560000,
+  "opec braces itself for difficult 2027 oil output talks": 1795925400000,
+  "democrats prepare to challenge trump tariffs in congress": 1795924508000,
+  "מדהים כך הצליחה איראן להתגנב לרשת הלווייני הריגול של מאסק כדי לפעול נגד ארהב": 1795924418000,
+  "trump administration set to unveil new tariffs after probe on excess factory capacity sources say": 1795924335000,
+  "המשא ומתן נתקע ארהב ואיראן עומדות בפני סיכון של מלחמה מחודשת והסלמה של הסכסוך": 1795923911000,
+  "us tariffs test the foundations of transatlantic alliance": 1795923793000,
+  "trumps tariff policy faces risks": 1795923699000,
+  "דיווח איראן השתמשה בסטארלינק של מאסק כדי לתקוף כוחות אמריקאיים במלחמה": 1795923420000,
+  "us proposes new tariffs on china a week after trumpxi summit": 1795923000000,
+  "iran exploits elon musks starlink to strike us troops": 1795922083000,
+  "democrats face hurdles in reversing trump tariffs": 1795920638000,
+  "president trump defends his tariff policy after his midterm election defeat": 1795920182000,
+  "elon musk furious to learn that iran used starlink to attack us troops report": 1795919160000,
+  "saudiled coalition says it intercepted three houthi missiles vows response": 1795918071000,
+  "רוסיה מספקת תמיכה כדי לסייע לאיראן להתמודד בביטחון עם הברית בין ארהב לישראל": 1795913920000,
+  "republicans rethink tariffs leaving dems open to challenge trump": 1795906620000,
+  "saudi arabia intercepts missiles as houthis claim attacks on riyadh airport energy sites": 1795905812000,
+  "trump administration proposes new round of tariffs raising risks of price hikes across texas  denton recordchronicle": 1795896000000,
+  "washington blocked venezuelas opec dues in covert campaign to weaken cartel report": 1795890410000,
+  "coalition strikes sanaa houthis target riyadh nov 28": 1795881504000,
+  "איראן מאיימת לפרוץ את המצור הימי  בסדרת פעולות צבאיות": 1795879660000,
+  "oil prices rise after houthis claim attack on saudi refinery": 1795875499000,
+  "bitcoin falls below 74k after hot us inflation fuels fed rate hike bets  solana ethereum xrp hit harder": 1795873741000,
+  "trump says lower the rate or us will stop trading with deficit countries  its better than tariffs": 1795871153000,
+  "citi cuts brent forecasts as usiran mou points to strait of hormuz flow normalization": 1795870863000
  }
 }
