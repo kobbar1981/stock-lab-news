@@ -1,35 +1,35 @@
 {
- "updated": 1798250576629,
+ "updated": 1798274830224,
  "feeds": [
   {
    "name": "Google News EN: Trump/tariffs",
    "ok": true,
-   "n": 52
+   "n": 47
   },
   {
    "name": "Google News EN: Fed/rates",
    "ok": true,
-   "n": 76
+   "n": 77
   },
   {
    "name": "Google News EN: Iran/Israel",
    "ok": true,
-   "n": 74
+   "n": 72
   },
   {
    "name": "Google News EN: oil",
-   "ok": true,
-   "n": 53
+   "ok": false,
+   "n": 0
   },
   {
    "name": "Google News HE: ביטחון",
    "ok": true,
-   "n": 93
+   "n": 70
   },
   {
    "name": "Google News HE: כלכלה",
    "ok": true,
-   "n": 2
+   "n": 5
   },
   {
    "name": "Globes",
@@ -43,17 +43,1865 @@
   },
   {
    "name": "Fed press releases",
-   "ok": false,
-   "n": 0
+   "ok": true,
+   "n": 20
   },
   {
    "name": "Yahoo Finance",
    "ok": true,
-   "n": 15
+   "n": 20
   }
  ],
  "ai_enabled": true,
  "events": [
+  {
+   "id": "15TXnNeX16Ug15HXqNem15XXmy464140",
+   "ts": 1798274340000,
+   "title": "הלחץ ברצועת עזה גובר - וישראל מציבה דדליין לפירוק חמאס",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001569041#utm_source=RSS",
+   "source": "Globes",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "d2hvIGF0dGFja2VkIHRoZSB1my45x0so",
+   "ts": 1798274013000,
+   "title": "Who attacked the US base in Kuwait on Christmas Eve? Iraq's Kataib Hezbollah says it did - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelZoMUQ3Rk5TMFFmdFlLcDFLOTc4a2JZMF9mekt2UHBIMFBKRUp0UnhzT25pMVRDQnRXWnZ1R0FLS3BBNkFxam5BT0psSnd3dGdHcThhUGsyUExBbDdCVExUQ0dsT1NmaDdWSzlhRS05MXV3SW5FTTVkRzg2OUNCSWNVbXlTTmh6X0dDWE0wZVFCRUpqQ21rU3hMUTFQX281Y2F4NFRmbGJJZ25k?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15fXmdeW15HXkNec15zXlCDXmy45my54",
+   "ts": 1798273543000,
+   "title": "חיזבאללה: נישאר ברחובות כל עוד יהיה צורך - Tasnim",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPdVpqSlRmNTY3SXk5SzhtSHlJaWZ4OGduYjMyRVRYWFJKWktRZWZ2TWZMX0JJSEpHQ3hMbGlxZnBhQjBxVWplcDRjX01BNFBfUHpQendtQ1VZWGlBMWlrMFlyVUtZazhldHNMTEc2c0VMbDljamx1TFU0MWprMHBLdGh6NzhURVRyYXltZG93b1RfNm5kNTJsV0lZMW9Sd3ZrS1BKRklzSG9wZm9YS3h6UzVsQWxtR3pwT01haVlkRnNVZklMTzB4ak5BTkxYSzFYSzFpQ2Yzb3AtYUV5dzAzaXdHM29pZC14bXA5NEx2UWlrYjZ6M3A0U1I0dWlHV0xhV1hqQldPMmJVa29mcUN5cngtOXhwRGNfV3Y0Zlc0djZ5NmJ2ZW1tTEIwRXg2TTJ4bGpwTGVROWJOM0tfWlNVbnVuWjRlUUdnVzBKa0lWRHVlZy1MWV9DN3ZJSHp0TEpDdmZWOWlrRGF2cVdwRGZCODUwb9IB-AJBVV95cUxNaUFjMGV1YTR4cjA4alByYlgxWTVkREkxc0RZVHkwSzhUdEZFVm5EM1prMTlpWnpHWk02Qmt2d2F1a3hFRGVrdE9RNG9LZWNOUTBTc2c2LVhFeHg3ODFlUmRDVGZ4Yi1tN29DSk1jMC13dU84VFhuZUp3ZDlxX0MtRUZ1Ry00MnZlZWVaTlFwY1ByaVkyLUs3cHNlOFN1TU1OamcyZ29BNWhnWTNEODYwS01QeW03Z3NPNUhDSHNfWlFyM3RPNk9QS2UtWldWdlRQTUxZYnAxR1BtYlBpTUFDMTRSbDZCMTJOaGtFZkpCN0s0c1pzR1dJZk1jd0RBUnBiak0tZ3RJTXZCRmhkVWIwY01wOXZ4N1h2MlBCeVhVVEoxRVBvWHlOQWVLeUwtZVpHdkNuaWszMHpGaWgtM0VtdTdhNm9XX29yZkdhaVZydXVPNjVWY2c5MTk0SHA5Z0RqZFBVT1RRZWllUTNpanhORmNhQUZndUct?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "YW5vdGhlciB2aWV3cG9pbnQgmy44pvk0",
+   "ts": 1798272000000,
+   "title": "ANOTHER VIEWPOINT: Fed chair looking out for Main Street - The Facts",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbEVtNkxRU2U3WG00c1JXUkcyWDRVdWhkZmhwYkI4aXhQVTJfVXdDc0FaaFBVQ1lWalBVQndoSU4za1JXZ0QzNGlwM3RLZHdENTBVaWJYdjRFWGN6TmZ4aG84eTV0ZHN3eEgxclM0STNzcEFwU3NrVGtlNVppaVhaUVRFc052S2NETHV6NGN0eXQ5Um84TkFJT1hRd1cyRmNwVG1VT1pPVkhYUEc4MXc5U09fUzNkN1FJSm1iSjg5bXA0eVJ1bENZTHVTa0tqVnM?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "rates",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "JPM",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "XLF",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "POLI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "DSCT.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "cnVzc2lhbiBtaXNzaWxlcyBzmy44oz5c",
+   "ts": 1798271958000,
+   "title": "Russian missiles strike Kyiv as Christmas truce ends - The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMU1jOERUZDJvaThEU3pLY1lMQlpJdHpfR3EzSk5kamV0OC1NLVhib3ZzZ05laFFIOGVDQmtJTkNlWFczUVhXdVo1RnVHVTFLU0M4bE9PNjdaaTNrd2xkMjBCajI2ejczZ3p3SFJDeVdHLWliZVZZRmp6YmZLeGlYNGNHbDFrRUxzeGx30gGQAUFVX3lxTE83WjNkQlNWTVVMak16WTFsbGRkY3JKRjhzd3E2dHBVaTVxYUtqSHJIajd4VTBtZEdnV0cySUd2RnVoNExDWUFYcXFIWUhRc1hVUHc1cEdtQ1VuRUI0c05WcFVnSHpuTmFiVHJVR21IWjhnbEtSWjdaN0twdjhoLUVmdzRVMmYyMWk1ZTVqT3hvUA?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "ZXZpZGVuY2Ugb2YgaXNyYWVsmy44fb5k",
+   "ts": 1798271507000,
+   "title": "Evidence of Israeli Banned Weapons Use in Iran Emerges - Politics news - Tasnim News Agency - Tasnim",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTzNNYVB1NVJicGhYOE5fcGozVTU2R2pnWlFiSGwwOVp5cVcxaGRCX3pPYXVoQm4tUWJkR1YzNmRyVmFJa2FHSG1lcGxvWmFBS0M4T1FtR3lhSm5RWkpYZWVjdlRhZDRib0RLZjRpTHNaNHFIYkhzdkVXaTBfdkd1eDhaUFBCWUZ6Z2lwVzJBMUpENk5Sb2VpdWJJbGpYZ19jUU4yS3B3eE1tRXM?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15HXnten15XXnSDXntek16LXmy44ascg",
+   "ts": 1798271296000,
+   "title": "במקום מפעלי תעשייה ובניינים שנפגעו מטילים: השכונות שמתכננת המדינה",
+   "link": "https://www.ynet.co.il/economy/article/r1pla1tbqg",
+   "source": "ynet economy",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15TXldem15DXldeqINec15TXmy43jp1c",
+   "ts": 1798270032000,
+   "title": "הוצאות להורג, עינויים ורשת מרגלים: כך המשטר באיראן מדכא את המחאות | עדויות נדירות - YNET",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwNHR1MHhoYktlUUZLcEZFb1c2d0l6WkpaME4tbzUydjZadXBqOFR3al8xWkR3WXlpM2FKcGIzS2VKOHlSMG1DUGhBbEV1ejgyWW9SWVoxelgwUQ?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15DXmdeo15DXnyDXnteV15PXmy436ktc",
+   "ts": 1798269420000,
+   "title": "איראן מודיעה על פיצוצים בשתי מכליות נפט נוספות לאחר שפגעו במוקשים ממערב למצר הורמוז - - شبكة يافا الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSYzBqU3h6alREMUNvTzVLVWpJUURnRkVfdHBFSl9FM1hDemk1QlhYOEc3eFpMNDFsNnl2WVFwTmxWd1ZRMThrU1FpSks2S0st?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel,oil",
+   "themes_he": [
+    "ביטחון/איראן/טילים",
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "aXJhbiB3YXIgdXBkYXRlcyBpmy436ii0",
+   "ts": 1798269417000,
+   "title": "Iran War Updates: Iraqi Group Claims Kuwait Attack; Qatar Condemns Tanker Strike - India News Network",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkpsQk94WGlqQzdrMmVQNzE0bVE1cGllQXlrek1mOW42UE42bkMwUUY0dElsUlpaU0NvR3RhMHJUbVZEZmJiZUZEWHBIQTgyTThndWRMYm5DS0RMeHpHRm1mbzVBend5ZkJIYlVxbWZ0YmIzWnItRGpjS1lrT0gzbFI2dG9RcVpkbnF0Vy11d1ZMNjVyRXJVU0tueEw1NlZ6ei1ZOHNvbWJvTlpoWlFQeGh3YkJ4ekw5aHVPYjh2ZWM?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "aXJhbiBzYXlzIHR3byBtb3Jlmy4344uo",
+   "ts": 1798269306000,
+   "title": "Iran says two more tankers hit mines near Hormuz as strike rocks Yemen’s Ras Isa - Il Politico Web",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50Wjk5bDVXVjBONkxZMEYyQ04zeE5xaEhPbU1IeUtuMlE0MXRVUk1VOGZqaFk3MGxyMEM0eVBSS09IelhWS2l3N2d6TURWTDRTUWR5dkJyU3lKWVdlMzE0Q3FMazlEM2JtdGpJUUM3RWxrd0w1?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel,oil",
+   "themes_he": [
+    "ביטחון/איראן/טילים",
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "16LXnSDXlNeh15nXm9eV158gmy4326mw",
+   "ts": 1798269215000,
+   "title": "עם הסיכון הגובר לחידוש הסכסוך בין ארה\"ב לאיראן, מהם המכשולים הגדולים ביותר למשא ומתן? - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeG82dlZLTGxMbGhVS3pTSWhBWk9UWDZWcFl1UXVxNDNiSjBYeFl2cS1sTXp5aHRsV05lcktnNS1ZaHBCdDNsQkhMc0ZVbkJacTdzampoX29ZNkp2TmxtTTZIaGFRUGlKZUVTby1mWml5cm5QWmF2UmN5cVE3Tld2UEpnNy1NX1ZsMGVhN0UxQTNMeVhYRGUtUTNzYlRqb05UWEs4NGNZcUg?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15TXnNeV15XXkNeUINep15wgmy42yv1c",
+   "ts": 1798269060000,
+   "title": "הלוואה של 100 אלף שקל ב-7% עולה 18,807 שקל ריבית: המחשבון שמראה הכול - ביזפורטל",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpUnhoNXZkOWlwRm96bC1oUG11TkNyNUluZHpvMmRDTUZsTHE2Y1VfLWRDMi1CSWw5RjM0TXIwYUVvcFFidWNZbzZTVlNMcEk2Tlh4YlRhbE95a1FaWVlDQ2hPaGxlVnlMUXIyZVRsQkdBQnQyWmdUbU53?oc=5",
+   "source": "Google News HE: כלכלה",
+   "theme": "rates",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "JPM",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "XLF",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "POLI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "DSCT.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "bGV0dGVycyBvZiAyMDI2IGlymy42milc",
+   "ts": 1798268484000,
+   "title": "Letters of 2026: Iran, tariffs, midterms, roads, vaccines, housing, more - Newsday",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnVGQTMtaTN3YjgxQnZ4VmpqUVVXVUZpVUhoNERKdjBXdnhXWnNyMkhZcXFKSlA4SEd4aldPSTI0SkVkZVhET1ViSVRtQmhBZUlGMUo0U0NmLXpoMFM4N3oxbGFKakV2MUZ5WE1uY0M2d2lsUU10Y2ZHdGhTYnBLa3JVX1pTZHBWcElNRWwxSDl0QU52b24ydThYMWRhdw?oc=5",
+   "source": "Google News EN: Trump/tariffs",
+   "theme": "security-israel,tariffs",
+   "themes_he": [
+    "ביטחון/איראן/טילים",
+    "מכסים/סחר"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15DXmdeo15DXnyDXnten15PXmy429edc",
+   "ts": 1798267872000,
+   "title": "איראן מקדמת שיתוף פעולה אזורי ומחזקת את יכולותיה הצבאיות. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObEhFM2xEVUJtdzlWcm5DakJBZHJRWEl3TTNZNkRoMTR0SjBHUkduWElFakswaVcyWW9wcDJCamZTQUh6ZGZ1d0NPdkRaX29EV2MzQXBOUFNwZGdDU1lfamVxSmNnN2hXSERvSTYwZ3ZHUl9rZGtVcTBTMHg0S3lQd1hjMHQzNGZvbUxj?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "16TXqNep16DXldeqICDXlNeQmy4267eg",
+   "ts": 1798267723000,
+   "title": "פרשנות | האם צה\"ל צריך להקים חיל טילים? - Israel Defense",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12S0hTcjRzeWJGLVljU0Z0bHk2QU9QeWp4LTBURnFyLVB2ekxpTHF6Qko0OFYwQjJ2ZTNQX1JOeTFSQWp5SG1fYzNYVXczWkduV2NIYQ?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "c2F1ZGkgY29hbGl0aW9uIHRomy424ho8",
+   "ts": 1798267643000,
+   "title": "Saudi Coalition Thwarts Houthi Drone Strike Toward Riyadh - Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeUVSNkxPemRJT2lYelBka3k4US1hNUFLRUFZQXlzd2x6M3o4Vm1ENDM2VTdvRkFULU1PdlZBb2Z5WFlCSXRQa3BFZ25vLXdkdXdzNkl1LXZvTThmVVMybG1xLVdzMjNBR21YQVl5aG82NC1HOUxSNXNFTkZVYWVaRzhSMVh4UmFWOXB4UDB1bVA?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "ZWlzZW5rb3Qgc2hhcmVzIGlymy421ntk",
+   "ts": 1798267511000,
+   "title": "Eisenkot shares Iran strike plan with cabinet | The Morning Standard - newspaper - Magzter",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUFtWUgzNF9wWS1mX3hiMXduSkNuNzF6WVhNWlNLRGY2VFlQX2Y4WG5xdlNCN1k5dHFkNU1uQ0MwdHdPVmlZZFNvR3lJLTNmNFNmek5MRTdhcTJVLXFGRVJLa1NvdFR6LUZxZXc0REpwTk9FYW9udnZGQ0xlR2xfOHZFRm1UVkpNcVNxQTVLNGZiUnp0TFE0eUM1U3huS1Z3dUhmRkVjczJ3TFhl?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15vXmdem15Mg16LXmdeV15XXmy41zk7c",
+   "ts": 1798267413000,
+   "title": "כיצד עיוור מפקד משמרות המהפכה של איראן את עיני המודיעין של ארה״ב? / מה הייתה משימתו של גארק؟ - Tasnim",
+   "link": "https://news.google.com/rss/articles/CBMisgVBVV95cUxNVGs2ektrdmVmM2wyRjlZVmVTNlpPRGNJRTFCa0tOc1dDTGczNHNOaGVxSnBEbDlvWWNxYUg3WUNfNEtxbUxXakJrMjJyX0xjSS0tNWRSWC1pSG5QcHZXd1VheTdQaXV4Z3hkY29MNGtqWmN0ZXJYdlAzZF85WVZHUWo2ZVpsLWtmTWdEdzRpb0VzdklPZE1XcjV6Ym1oUHp3djlZYjZtZ1ptaEgybXUxdC1kZFBnRWlNeVRRUERyUzV5blhCZzk1LUtIS3Yxellyazctb0J6RWN4Z3pvdExTVHZTMVhfdXZGaEN6MGIzdkJrN2VVYlNScFZvcUVLRm9SaV9zZU9YX0tYemRPQlBveWRFX1IwU3ZWblhoQXZKWXdEVUY3dGN6M09qekt4Y3pldHNkaFZsYUdrZndnQnhodWRycUh2S3FUZGtHNlNManktb19WOFpJWF9jTWtGeElxTEFEWkpscWgtWnNhSXp1eF9faUx5NkIwU0JFSmdXLWJ4amJNdjZHN1J0VVhtTUM0VVpGV2l0YVhETUlRNVdNOTA1Z3F2N2hxU20xdUR6QWhXTWJlWGhuVlRFeUx5Q0l6TFpGbDJOWUo4aGx5bEcwVTlubU1nZ1FaZFlCWm1SU0poRXNCT3pYTFBRN1BPVEt0UlZ4V2dOY1BkSGZXVnN3R0JibUlYVVQ3TERtelN4a3IxOGdMZE54ZFlhNFVGRXcxNlQ5TERGbkU1TkZLOVRrZFJ6dHk4T09tM05YWDdBUXQxX1N1WDdRMGtpb2x2REM0b3czazlJZGJnN2FYS2JSU2NxVTk0dWkwXzFtVUl3dDFkOFB5eGgtZ2FWM1BuRlpZRUY1dktUdXVZVkJfdjBzb19hd0ZFeXMtTVZOQmc1X2lPVTJIYmpOU0RnSVF0ZzdQc2fSAbcFQVVfeXFMUHVMdVR0OGM5LU9uN1RhTzRrNDl3X0VKNnRFRE1jdFpNUWxjSVNmVXpHOEVQcThmUmhldmYtT2piUk50Q3hsVS1WdW1KTFc1djR5anlTMDFEY3docnFTZzNuOWRPeEpEc214a3U3M0swbVJjUl9LUENIcTVlRjZCNWRxc082cURIYlpjR1dYWHBScXNsb0c5N3JzU0poUlc0c0dHYlpCcWgtYXVRQzJyY21GNEhjNFoxMzY5YjZYTmhhRlBfMDVWNl9PaklBMVZtRXJHNDZYM1hHMDR5NXczckJzb2tCdG1rd2tZcExNdFl2RE5hbFJnUENlNUNIOXo4UlJ1VUE0RlBFTUprcTlCa2k2WGZjRTE5U0phX0Z2QUFMcDgzTkpDVmxVTDhQckg3WElzNW80YXUyNHFGNmlYVHR2YnlkOTZRQWdfQWlBUTZYaVpiVV9qaUgzM2xqT09Cb0duOHJfdEZreEZlVFJTVlVjRUt6M3YtQ1FYeDBLQ2laRVAtdVlQeXBQUXhGd00xX0UxZlB1elNkMmVjbVZOTDU5N2FsQ0hsSEtyM2NOSTdzV3o0bkRpTjRnR1huWjNISjZ2YTQ5N2Y4cFRreVdOZzJkcm8ydXloQi1rVk9xazc0LUptRFhhemFMUDF6djM4SG42OHNuTU9Lei1Wa2ZobzdPZzk0ZjQxVlNLT05DN2Q5TURrY2NtOWE5QUZJTDdOV3Rxc2ZtZk9VSGZlUEE3Zm5WdjE1ZEM1dWFqYmVneXhYYS1YQ0ctZVhKMzZ1NDlsYkMwcU05NnZ5R3NsX2xzbWNPemJNNXJnNmRPZ21GRWZSNUkwNTNpMlpVY1lCVnZEY18weEhJa21UalZYVWtmVnlrWUtDQnVkTzBZQ1RzWnZ6RUo3eDRsc2RwLUlQZVYtZ1pLcjh1Rk0?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15DXlteU16jXlCDXl9eo15nXmy41zh48",
+   "ts": 1798267409000,
+   "title": "אזהרה חריפה של מפקד משמרות המהפכה של איראן לארה״ב ולישראל: אל תעשו טעות בחישובים - Tasnim",
+   "link": "https://news.google.com/rss/articles/CBMi_gRBVV95cUxQNVMtY05sZ0dSNEM1Ynoxc3J0X0hwR3hvNFNvdURxaWFuOGhsR3FXUS1aV00yUHlzNDZiMW1CdlhEZC1lNFUwcDFIcXotbmJDWGg1WE5lckRTTURTZ2V4el8wYVpiT1VwWHNCMWRzc01VMEo1RTV4UHl6cUk2ZFBXY2RDd1cwQkxCeHBRaGQ4N3F3Sms1OFh2aUFRYWRadnVPMWdNclZ3SHV1d0xjODBzMXBPdkJzY0pldGc2dE1DUG1ZZU1jeDM3V0w4TUZTLWgtNl9JdVNpRFBVOXBtTFZTVGZwODdnZVRVYjZGU19scmVWOFRJQ3NLNWxSV0JmOWY1UW5HMlVyRjZIWjYyU0czZmw4aE9leEc0Y3QyNjBJbTVoRXE0RmszR3ZqM0pkQ1hFRmlZRDlnT0EyaVBFUjJYN05YSzdDYWYwVEFyUUQ1Z2NLcWtwc0o1SVN1bk5fUVR6R0pvMTJiMnlBdFNaV3d2aXdLVnJVTHctTktPTzN5b3BWdGsta084QlV1cnFkc1k0WDZSdEFWbFdISjZXZ0x3S05MbkhkajVWa3dHRkFRWVJHOXhuejN3OGJ3ckxhRUlJU2JUT29LY0h4bkFGcnFHbTFYcHFlOFVhREN5YTBXYk5fNTB3enYtaU5zMWY5WDBFaHVKVExJYWdNR1dLMkFRcFBsX0RXbXBZMjRUU1Rock1GNkE2dmVlbHBTa1R0ZHg4NUpocWE4WEw4UjBNblVHbUFtbXN1bWhLcnVNcHBHRHRMVnpRLTQtajJwSmhDZWEzMWxMUHBfNDV3N0c1cTdMLXpqMGtpaHZQTW5LbnIyRDdqWkJWbmVfSmhZcUFMZ9IBgwVBVV95cUxOV2RtY0dqa3Z5NGNVN0tRV0syUFpvWHJfUjY5MTctM1N4OEwtTXl5c2J6TGNDczA1TDJHVVJNNTF1bG9SNlhsUDF4dGVwRnR6N01LV25QVUNlM3FmT1F1YkE4aGRBcHdGVm1ocDhaSS1GV0tsX2JjZ2NibTlhUHJtRnhLV3dNdW1oRUtRVzZwaDR0OHhRVExZRjk5b3phR1AzNkFsN056M2xrWFZFUkJoMFBXTWNhdnk4ZWZnLXAzLXNhc1Z5enFmMGtkY1Z6Q2pKdV84U3Vzclo3ZUlHRFBaVVFhWUhZb1BpOGRJMzFPaERCYlUwM1JJa1RoRWdhZG51R3pxWk5McmlzWVlDdnNZY183Y3dYOUI2WGtqT2pXdVVrcHRKMDNJbEpPdEVPNThfNHBYT1RzWGdZYzFMYWRrWUVESDdCZllUVUdZLTJ0WkRtcm40Ujd2ZVNkazF1cFVfYzhlMXB4VzlQRTNhVFZRazlubnlMVndfSUpxZkJHZExjeEUzcmZSc0NfTXpqLWJRNUpFUUxfSU1IV2lwWF9EVkNGUkZaU2JZeWgzX3lkR3VMUFRVMUtib3RfT1pIMXBPdWNpRU1fQy12a09SU0RSeTk5OE5jR2FobE5UTklrWE0zTnJwSkRiU3dsV0JiRnBFTkMzWXBlLTdQVkJfUnlJNDlNN3h0ZFJlWDY2bHdvajFLUjRRVXUzZmpPRjFlanhCbzRiUHVRcWtCMVJlTU45dFMzWHlyekpmMnJYQTliSnU0eEkwWUQzbjJYV2s0V25IMVVMVzJaUnBFUTQyWm1CX3RvaGIxc0NXUnRLVlZDaEg0UDlRR1lNYUVxMTVSbVYycXJN?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15TXnteV16LXkyDXlNeQ15fXmy41i4w0",
+   "ts": 1798266600000,
+   "title": "המועד האחרון שהציבה ישראל לכאורה לחמאס לפירוק מנשקו: 15 באפריל 2027 - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQa0N4am4wUVVsalZEWEUyLW1RYkZZampxSy1HOUx0NlJLZ3RoLTVibEhtMFhkRWlIeUZ0QjdBNnNJS2hBYU9tWFZkSEo1RU5PdENORWxQN1lQc1FuMGxBcU9QYWVORzc4aEduRTNmSi1VWjNSTlcySTR1TVB3MXBZbXRNUVd0Y3lkTjdYT2g4blNvVy04RDZDZ09UQUpEdzROd0lwUTFBbktZbW5LTXhreUhBWDl1a2JqY0dwVGlxb0kxM2VMaW1XRWtKSHBkeTFpY1Ayb0JxdXRReHIzMWREWGdCLWNVeGZ6bWEyeU1pR3YyNWVqSlc4M0JHUmhiTEw3emYxN242ZTFjV2RNRGlvdXJQRVh6OGJiM1Fzd3IzaVZ3Qmlid0FXZHc3X0c5NnBPSEw2VjNxRzlfMHd3Um9oRUMyTDRuS3RjbExieHdMSU1Id0lNRkJ4azBpZ0paazJUREQtWW1SR21XS0tyeTVpb0V1Q0YzNHdEU2ZyWnhDbGVNYVg2UWxWUTNRTkFXWlZUVHlEaVFPbVJUbWNMeXl3WHllb3AxRHVJXzBoamdnRWtQRFBQVXhmQnBDdVU0R3lLLXBKMUU3R1ZLaEc2Vkd0OFQ4VjZ4WDhQdjdUUkVjdGo3UXdVLTE5UXVUSTljNmdQ?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "aXJhbiBkZXNpZ25hdGVzIGF1my40vs3s",
+   "ts": 1798265557000,
+   "title": "Iran designates Australian navy a terrorist organisation - https://www.newsage.in/",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RREZUV3l5VTBDUks4TEZTUjQtNk1GbFlXbUU4Vnhqal93YnUtVVNDN1hfYlBXRnFOUUpUZmlwVURTM3YzVEpCa1BxbWxVU2JCbUNFN0ZtRDhkT2loQmh3SGo2YW9aaUtNWFVSdDVBQzQtOXFT?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "c2F1ZGlsZWQgY29hbGl0aW9umy40tuns",
+   "ts": 1798265467000,
+   "title": "Saudi-led coalition says it struck Houthi missile and drone workshops - https://www.newsage.in/",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ib20tbXNvci1BclREN2ZBeFBfYm9lbDY1cjZZXy1RVzdLTjVaMV9QTF9rY2lXSkFsN2pBbUJacmxWX1ZyS3RBSUw2QlBxbVM2S1paTGpEaHJLOXNwNEYyRGh4SWYtRE55bUdqRmdJdzZTQlkt?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15HXktec15wg16LXldek16jXmy3zw9k0",
+   "ts": 1798263900000,
+   "title": "בגלל עופרי ארד: כך טורפדה החתמתו של שחקן נבחרת איראן - וואלה ספורט",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNYjFFZFhPQ0k0aTVHLU1TQU9QNFV0THgzdWYtNDVfOXRMZUFNLUl3RWFtV1lpdnplcGhuNlp2TGpyX0htSUVPYlZGU25qUk1U?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "dGhhbmtzIHRvIGV4cGVjdGF0my3zkmko",
+   "ts": 1798263357000,
+   "title": "Thanks to expectations of a Fed interest rate hike, the US dollar strengthened significantly this year. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTVvRFRuQmJuakI0Nl9OV25ibXU1TV9oNUFEby00RS1RajJBc3REYmpPU0ZOZkJwOURjbkI2ZkxjMHFsaEpNZUZBcGJHZXFhRUNBUXV3NFNpLXRrb0dwdE54dDhtbVVlYmdxdTNRVENfRDhBY1B3UTI3NnF4ckNwa3VOaEZWSDFUTG8waQ?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "rates",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "JPM",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "XLF",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "POLI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "DSCT.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "dGFua2VyIGNhdGNoZXMgZmlymy3zc8vk",
+   "ts": 1798262966000,
+   "title": "Tanker catches fire off Saudi Arabia as Houthis say Yemen port strike killed two - 3News",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBncHZxSUtRaDB1WUpjZVlGbnF1aGh4ZkJmRFFUMlA1Z2FUbDNZTDlzWkJnUktmZHgzSHFZQlE0V3doazdFdkc0V1c2eUdPU05fZEpxME9PZ09scTRvTk5Yc2wyVFdVNHlxSHRJUkgxTkQzc00tVkJIQnA3M3Q1VVU?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "16fXmNeoINeR16TXoNeZ15nXmy3z4kn4",
+   "ts": 1798262608000,
+   "title": "קטר בפנייה חריגה לאו\"ם: \"תקיפת מכלית הגז על ידי איראן היא הפרה בוטה של החוק הבינלאומי\" - רשת 13",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TZVV4bEJtYjJJUzF5S09XSXZWMDVZdE1nMUpWdk00bWZiYm1TSHIwNmk4RVExV05nU1BYcE1LUXZZRVdhLUQwQUpBbUxkaUkxMFBLNEY2RUpVX0NMUUtLNVFXVFNlUU1EX2FVWHNnU1g?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "aXJhbmJhY2tlZCBpcmFxIG1pmy3y4abc",
+   "ts": 1798260915000,
+   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - The Business Standard",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb0RieHF0UzVHcUFvRnpnSnI5Z2JuZGkya0NTQ2NYRXEwUGpWUjZoRkRGX0N6aGxaNWNKYVZMVkthT2dqWW8yXzlVZFZ5V1JNcnlnaXBlVFg4MHJrR2ROcWdWUEh5WkxtVURXQ1BsVm5udlFxcGJzVzJLeU1TTTdDMVNOZ1Qxb01qc1pWNEcyUGRhdHRyTVlSaDNTeEpMN21XTjRWZkJlTXdoQXJfZnc?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15TXqtek16rXl9eV15nXldeqmy3xgd7c",
+   "ts": 1798259799000,
+   "title": "התפתחויות בסכסוך בין ארה\"ב לאיראן ב-12 השעות האחרונות: זינוק של 120 מיליארד דולר בעלויות דלק המטוסים, וחשיפת היבטים חדשים של העימות. - نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMinwdBVV95cUxPNWNHMDRZVWM5cGZBQUhQY0JSMEFETENaSnVacHZEV0wwVDVrYjUtUHhzVlZZcHB0QW5GNXl5OFZZOXBaYUVldWpQZExIOUNKYnBmZjRIa3pOUGZtMnJxUGRvdnNvdWljMW1zLVRIbTVxd3o4YmJHYmlzRkFvRjM5ZENXbGpETE1MYzEtODJXczV5bEJxU09TTzUyT2oteklKZHZlQkNYWXE2c0hZNE80RDQ3bVpVaGdpaV9OQy1WSlFlemxPNlF1aWdKamdfRWc0ZW9faVpKRFFfNjlIZzlTVVF6cHJBSlVCZG94MlMzOHRfMElxZ085eklycUlYODVCOS12aXBKQjN1ekpIN2hRTktWQVNPZ3hLNHo0bldhOGVsWHlLaElORFVrNmtQbkRFc3l4bjFZbndJRllVTU4zX1FVSmFibjEyNWtUdzcxbnpFVXJ0Vi1SS1duNUpvVGtwWTFHblVxQkdvU1NIakR3SWFYTGc0RzFvb2VRSng2M3kxR3Myb2k1dGxFUGRwZ3lvZU5kZXpBbVBhdUVjRnJlR2VqVjhLZEdWQ0dvWjJTbGtiaUpuNEo5Q1QzMUpVdWVVdHBqSllhN3hkS1lDeUxvaHBPMlYzY0N6bU9xQW93dTJYa2RQdFFHSUhqSXNqS2t5VlNKd0hOM0xhazJVWUVNb3h6R2hwVC1rNUtjWE5xUzBvcllMQnFuSHZLVmEyR2Y2bnkzMDhQYW9BNFMzbzZaTjJFSTkwYWIzZGRWWklKRjVyalltbkhHaERsVXhfRmR0OF9BT1l6OXRJWG03NHczRUxYd0pkRElhYUcybHoyV1lNRUlQUXFacVktZnE4bGo5TlNQamRuREhrU2hfX29ZWkFiNUJ1TW1LbzZxRFhfX29jM2wtVlBIVUprWUtpdW9tVHpVeVV2c19ua2RBSGN5Y09VRzFVMkhnMzVZdEt6Q0c3ODR0ei1oN0xyS2dmSTlqcVpmTUtxLWJzSTFubFYxaXZpRHlJdXE3bHY5MHUwaGJVNlE1eWJYWEZiYU9JeTY5Nk94ekRDak5xa1c1RlEyN094R01uRi1Tbjk0NC03QnJwMFBNNVBMRzNZckZRd2Nhd1F6WnFENW94RnQ4MVNWbjhvdlEtVW5qZHJfNjBpRFpTOVM0UVNhVGpyR09RbDcyYnZqVkFPMVFCTG1oMUdGcGxlR2drX0dwdjUtalM2UEJmUDhraXk1SDZ1cWJKSGM?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "aXNyYWVscyBkZWZlbnNlIG1pmy3wr50w",
+   "ts": 1798258622000,
+   "title": "Israel’s Defense Minister Seeks Criminal Probe of Netanyahu’s Iran Strike Order - The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLXFTby11VnhWekp5MXFubWttd2ZrTHNRUUpfYnU0cWFYa3RyaGFEOEJsUEtmbThnc3dzSnh2ZllXcHc2UHNSYUFvUDNsUmFhTi1fOUkwMk5HeXh1THRaVzVXVmZreGczdGVNWHpOOFdjQ3Z2Y05lYU1HeUpKOGNrRER4NUc0U1FhUE1hSkFCRG9SOXBkMmxtT0xwUkU1Q3VNZm9HQ2J1ZVRUU183OEpIOGV6bkNBT1U?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "a2F0YWliIGhlemJvbGxhaCBjmy3wr50w",
+   "ts": 1798258622000,
+   "title": "Kataib Hezbollah Claims Drone Attack on US Base in Kuwait - The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON1F2T2lBNHF1VDdTWk9NeWgzcnF2RjQ5VFVHSU44bTFIZ013M0tGc0JHSEtYVXZZMklqLWZfR2poaTNqTXZRMGY4Y1dGT1BNQVl5WmNUV2htYzJDek44RDcyQi1nVlo4SVpyQ09BcVhJUmxlMDRSMFlvTkkzMWROREhlU0FXQUpiVlZnVHFVQW4yenZkQUExaEhfS0E?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "bGl2ZSAgcWF0YXIgdHVybnMgmy3wjtwo",
+   "ts": 1798258281000,
+   "title": "Live - Qatar turns to US gas as Iran war halves its LNG exports - Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2Rzg2Y2dnOU14UjhTVjNPWFpxcHlsNjRsaVJMdVI3OWJWMnQ2VnVSRlg1WGh3R0FVR1BNTVdZRGtVWUFRVUUwcUVZRG8wNUlTTXlMUTZXaVhvY2R0ZGc?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "dHJ1bXAgaW1wb3NlcyBuZXcgmy3w6tjk",
+   "ts": 1798257674000,
+   "title": "Trump imposes new global tariffs, drawing protests from trading partners - DD News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR0NjTmp1aFctaUVTVTdVRVRKc05TVVFmQ1R0bFhsdUtTME45em5rRDZSNFNqeWMyclJZNC11UXV6ZjVwbG81OXM2c1phQTZJclpGVGV5dl9NWHI0c0R2UERQR0Q1VWpXdW9maHJLc3p0cVhUZS1RYmYtQTVBalA1N0lLdjhxZGlHQjZWZmlaNnlYRXN4TjRBQnJxSmtoQQ?oc=5",
+   "source": "Google News EN: Trump/tariffs",
+   "theme": "tariffs",
+   "themes_he": [
+    "מכסים/סחר"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "NVDA",
+     "direction": "down",
+     "why_he": "מכסים/סחר"
+    },
+    {
+     "symbol": "AAPL",
+     "direction": "down",
+     "why_he": "מכסים/סחר"
+    },
+    {
+     "symbol": "TSLA",
+     "direction": "down",
+     "why_he": "מכסים/סחר"
+    },
+    {
+     "symbol": "AMD",
+     "direction": "down",
+     "why_he": "מכסים/סחר"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "16nXqCDXlNeR15nXmNeX15XXmy3vaowo",
+   "ts": 1798256175000,
+   "title": "שר הביטחון של ישראל קרא לפתוח בחקירה פלילית נגד ראש ממשלת ישראל נתניהו בחשד לתוכניותיו לתקוף את איראן. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDRCOGxHOW1YM3BxV1pVSGJtR1FZUmpGcmJaaXkxLTFZSGlvck16NU5XZ2k3Wmk4RHhXOXEtbkxjMWtrSTBYM3VJQUU2MnRiQU94QU1CRDBpVTZFWktCeFMtRXZhLWdHUVJ0ZnBzNnhGQ0JLaEg5c0l3Ri01cS1faEU4UTF0ZllvT1F2WTBPNDZuLWw1ZVdoeDFzUmZzU0JpemJUZWJoWHlJeG1IdGxvYmxydHQyZVJpNnlNb05Oc21yNEE?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "bGliZXJtYW4gc2Vla3MgcHJvmy3vaevk",
+   "ts": 1798256162000,
+   "title": "Liberman seeks probe into Netanyahu over last-minute Iran strike order: Ynet - Roya News English",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEtOdmJHN0NVeEVLTnAycHhUcFN5S2J5aE41S3NTR3ZCSDhQN2pNdTdDbGdXekFEa2hSZkE3LVUyQ1AxdzVfQ0otdm82WEtQN2phRTlDaGNmcnF5ejZKVy16QlluUzdNNVRoZUJqZXFPSmFtbkJvX3NHeWQtZ0VkbVhnVGNhMHhhRFRHQ1c2N012MEhRLTc2VFdPRGpsak1TWGlkaWF1OWFua2N5dUt4M3JB?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "aXJhbmJhY2tlZCBpcmFxaSBnmy3v9on4",
+   "ts": 1798256128000,
+   "title": "Iran-backed Iraqi group claims drone strike on Kuwait base - Daily Observer",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yX2FubF9mdEhERkJWeFQtSFBhTmtObGRJTThDd1hwdkNyX2dtQ2JScU9aVXRfYlhCOXJtN3FaMjJicU5tQTN4NVRB?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "dXMgY29tcGFuaWVzIGtlZXAgmy3v31g0",
+   "ts": 1798255818000,
+   "title": "US companies keep raising prices, adding to inflation pressures on Fed - BGNES",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUlRWWEtUajZzcHpnZjg4TWNveGs5SnFHcFZVRHItZUxMSjlHbGxCanJ5WGhnOWRqT0tVOXV0RTlMVEFIUWZvZko0S2xHNC1xWE5pYzJ1dHRHS2o3NnQwdmZqZDJuSzQ2clFISllJa0pPaXRCQ3RtS3FrRTR5NGNwb3hId0EyVnk2dXZvU1dZSEcxVlFyMEtVajZKVWhUSTk5?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "rates",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "JPM",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "XLF",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "POLI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "DSCT.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "aXJhcWkgbWlsaXRpYSBsaW5rmy3u56b4",
+   "ts": 1798254238000,
+   "title": "Iraqi Militia Linked To Iran Claims Attack On U.S. Base In Kuwait After Deadly Pentagon Strike - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQOUxMd19fZ1BvZGxPaHZxSmZWOEp5QXByM2JJUmJBVXlFVk5KUmo5NDR1WGw3M0xPZ05tcThiQnFoN2VRZC11dDN5R1NuaU1PVUd3dTROYWFOcjhEa3lvd3Q0NGJaeWhEWUJqODNTODVpSDJEN3UtOGt3Z3VVZFFTc3RUa2RXeEZOVFZ3cjRCUHRYT3FWN01xYjF1QjFob1JDTHN3TlZURm5fbzdycHpjWHFxa012c2lOYlRDQlNZcWQtZnQ1S3IzMnlZNU1Sa1hoNWpWejVTeEk3SERPbUV3NFBKdjI1SXktUHo4cVp2ZzY3WlZZcHRFeUR5MHFGLTJTTzNic9IBigJBVV95cUxOQW5LZjdlaUFJMEtWNzNxcWtDcmhqOXNRbzlWSmtyZWFsV2ZUZXJfUlhjSlROdnFEVl9XSlVtY3NDRktMU0g5NmR1YVh1bi1BX3YwVVFoZ1VOVDctOXpCbXJJWWM5eHh5a0hFRmJEMzMwYmctQ3RvUjFtclIyakNtS3N5ZmtERzV1dVNSYUx1UkFDRUVHZmRfWnZ2OWFGYnd6bUFGT2tuYjluX1pBVmFQVnlLN2x4bkJ5SUtjaFhFMmpoT09UWFlpQlpjbEJHeHU3QXpzVnM2QmFmN3V0YV9HRkJad3lJRC1oWXR1cmk1cWd3SlpKei15ZVBDR3ExZlVTMExRX09KNkZlZw?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "15zXp9eo15DXqiDXnteq16fXmy3tnktk",
+   "ts": 1798253417000,
+   "title": "לקראת מתקפה? ספינת מלחמה אמריקנית תועדה מול חופי קובה | צפו - היום",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOb2NCVDBoUTVoV2JyM05wZ0hpUEM1Z25fNE1MT2NsUkZwNkdTcWR1djVaZGktTkRxSlhDbThHbWVveFNjZEl0ZVphZVJPeXQ4NE5Ua1R4RzZoVmtUQ2ZTd3MxOFczcWM4cVVyMm1MRzJsYWta?oc=5",
+   "source": "Google News HE: ביטחון",
+   "theme": "security-israel",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "ESLT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ESLT.TA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "ITA",
+     "direction": "up",
+     "why_he": "ביטחון/איראן/טילים"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ביטחון/איראן/טילים"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
+  {
+   "id": "ZmVkZXJhbCByZXNlcnZlIHRvmy3pso1s",
+   "ts": 1798246936000,
+   "title": "Federal Reserve to Reshuffle 2027 FOMC Voting Roster as Four Hawkish Members Lose Voting Rights - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSGxvd09qV0dqTW1Ed3dVcnROTWYxQ29CSWtDY0JtakYtOHYtaUE2OEY0Yi13YXBRT3Rkb3NXRlA3Zl9RNjh2bUNIVTFpNnBnVmFaeFhOUF9lNDY1dFNwTTRZMlV1OU9mY0tFMXk5M19ESmlWV0tra3hNLVhWckdCdTFUUk5hdzNjaGM0b1FEQzFqR1NydXU4LXFkUmx4UkxnU2ZQeEM2bnVIQXlvbHhrUlBPakhfdjFZZGVHWWFfRFppV2RKV0p5Q3BiamE4TjRTRTNTTTlvVDJpQUhNQzlOb19wQXJiY19tbWhRVk9Haw?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "rates",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "",
+   "tickers": [
+    {
+     "symbol": "JPM",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "XLF",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "LUMI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "POLI.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    },
+    {
+     "symbol": "DSCT.TA",
+     "direction": "down",
+     "why_he": "ריבית/אינפלציה"
+    }
+   ],
+   "confidence": 0.3,
+   "analyzed_by": "rules",
+   "high_confidence": false
+  },
   {
    "id": "dHJ1bXAgZmFjZXMgbmV3IHllmy3rd2ww",
    "ts": 1798249568000,
@@ -10065,1604 +11913,9 @@
    "confidence": 0.86,
    "analyzed_by": "ai+rules",
    "high_confidence": true
-  },
-  {
-   "id": "Z29sZCB0aWNrcyBoaWdoZXIgmy0payc8",
-   "ts": 1798064711000,
-   "title": "Gold ticks higher despite stronger than expected PCE inflation reading (GLD:NYSEARCA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSnd0TXhtMXRTWURUelh3WXY3cFBlSF9nQ0Q4Z3VMSDRfSDJIRUhXamJmNnpwQmM5M0xtSmVCb04xYmgyVEVHX0QxMGJ6WUtQc3c2SmJFUmh6YUpwMzlwQ0JqTV9zQi1OLVl3QW81Yk9memYwMGJWMV82Qmt5SExPNm5OZWJVUmdTc3JIM3VZck54dXhVOUZUYnpDRC1wQnhjQ1ZnaURQdnc3MTc4ODJYR2Rjc0xsbXR6dDk0cFZVUWlsdFNTX21V?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "Gold and PCE inflation",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "מחיר הזהב עולה למרות נתוני אינפלציה גבוהים מהצפוי.",
-   "tickers": [
-    {
-     "symbol": "GLD",
-     "direction": "up",
-     "why_he": "מחיר הזהב עולה למרות נתוני אינפלציה חזקים."
-    }
-   ],
-   "confidence": 0.8,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "c3RvY2sgbWFya2V0IHRvZGF5my0p3te8",
-   "ts": 1798064378000,
-   "title": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-dow-tops-50-000-nasdaq-surges-as-falling-oil-prices-fuel-a-holiday-market-rebound/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "theme": "Stock market rally and falling oil prices",
-   "themes_he": [
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "המדדים בוול סטריט עולים ומחירי הנפט יורדים על רקע אופטימיות בשווקים.",
-   "tickers": [
-    {
-     "symbol": "^IXIC",
-     "direction": "up",
-     "why_he": "ירידת מחירי הנפט והמשך ראלי חג המולד דוחפים את המדדים כלפי מעלה."
-    }
-   ],
-   "confidence": 0.88,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dHJ1bXAgZXh0ZW5kcyBjaGlumy0oyvxc",
-   "ts": 1798064148000,
-   "title": "Trump extends China trade truce 6 months, keeping lid on tariffs and rare earth curbs - Inquisitr",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWdEcxYVN6djY5NUtiYllSay12R0MxTEJ6RURUdkJJcFNaWmFBb29fREhKakZsc1U4c0M4eEJIMy0wRnFBTUFiZ1lJYTZlLTQwRUZDX1ZLYWc5VTRFcWVQbW04N2R6aVVsWHc?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "US-China trade truce extension",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "טראמפ האריך את הפסקת האש המסחרית עם סין ב-6 חודשים נוספים.",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.82,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "Z3VsZiBvaWwgZXhwb3J0cyBymy0ou000",
-   "ts": 1798063920000,
-   "title": "Gulf oil exports recover despite tanker attacks — but Hormuz shipping comes at a price - Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMDBKQUxfOGpXWXNLa0YzdEpSd2lqQWFhUnJha19EV0JMV1NjUDU5Vk9rcXc3NHd4d0stMjNZWW9YTFBSWXlvX3lVMEc1VXFmc3kxRWh5NEIwUk0xNFZ1UDF2ZUdtMXVDU3F6MzJiR2kyMjRaem1rWXdodUZ6S3UwY2FvVkZSWjFLQnZRYWZOQ2NZMnRNcFdfejljc2pJX0V6aDhmUk1oNjNMbzZTMFJlQXVJSGozZTVBMmlBVl90Z01aM3RlRzZuMm5WZFRMQdIB4AFBVV95cUxOSGhxaDdKMjJZNmFEMXJpVkhGRWRrcDJpX0JoMXR3U2g1alhCc1lSUVdLMmhKczd4SFdaRGk4TmtmaG9pYncyLWpPSDRDMHF6ODBoZk5HQjg4VFR6cUp4Q2NLblVhcV9vb2lqQm1yWjJXTzNEZ19LZjUwU1RrbTBYTVJNUzJkVF9aV2J6TFZCb3pVVDFUdHBXWGtLZkxsSzg0NjY1ZHNhTlA5bUNndWt6OFVITm13ckwtRk1wNFVvdEtEREpfS0o5TDl0WUZvRFRmdkdndm1BUlMwTkhaZUtCTA?oc=5",
-   "source": "Google News EN: oil",
-   "theme": "Gulf oil exports and Hormuz shipping",
-   "themes_he": [
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "יצוא הנפט במפרץ מתאושש למרות מתקפות על מכליות והאתגרים במצר הורמוז.",
-   "tickers": [
-    {
-     "symbol": "XOM",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "CVX",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "OXY",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "DAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "UAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "AAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    }
-   ],
-   "confidence": 0.85,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dHJ1bXAgc2F5cyBzdHJhaXQgmy0og400",
-   "ts": 1798063272000,
-   "title": "Trump says Strait of Hormuz oil exports exceed pre-war levels - scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNODBTR1MtdmhWT0RMc2dzeUE5RF9TNUIwakZXd3BmeWxrLWJqa3NRN3M5Sk1XUmVRbUdlN1pDVTVQRGVSNGdjTlp4SFBlVlBOZWtDN09hQ09DQTlOTVhGY0J5clF5MmhUaUF4SEJwT2FKT1ppMjNEOFVST2V4RkxnV2E5WTdvQTJ1MlhhQkhaYTZnS1NEUm5MVjJ2MF84YkU1ajFKTmRuTEJ1YUVDRGFlc3FB?oc=5",
-   "source": "Google News EN: oil",
-   "theme": "Strait of Hormuz oil exports",
-   "themes_he": [
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "טראמפ מצהיר שיצוא הנפט דרך מצר הורמוז גבוה מהרמות של טרום המלחמה.",
-   "tickers": [
-    {
-     "symbol": "XOM",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "CVX",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "OXY",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "DAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "UAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "AAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    }
-   ],
-   "confidence": 0.85,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dXMgcGNlIGluZmxhdGlvbiBzmy0o9qu0",
-   "ts": 1798062975000,
-   "title": "US PCE inflation slows in November but core pressures remain elevated - ColoradoBiz",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1c1ZWtaTVpBcWprUmxHRjRtcklxSDNTSXFtMXgzMVE1RU13bDA2ME1CVmZ5NlZMQkRWdEFlUlFlWXg3V2R5cEwzcUFlclZDbGlUMmNMOGVtc01KS0I3ZkkwRF9CWFJyMEh0TGN6M2hwMkwxaXBib0R0OWdNOXVLaENBdEEyLW9NNHp4eFg1TVFnN25ybW02M2xB?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "US PCE inflation data",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "מדד האינפלציה המועדף על הפד בארה\"ב התמתן בנובמבר אך לחצי הליבה נותרו גבוהים.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.83,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dXMgc3RvY2tzIHJpc2UgYXMgmy0o3rk0",
-   "ts": 1798062696000,
-   "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGJVb081WDNBazR4R2h1TTB4UEY5QW1vcmVfX3JrN29PNHZNSWMwQ1FYeTlsQTRuc1BOZW9aOERkc2haQkIyVXNLaEZMSGJrYmQ1OWJieW1TdjZpZURZTGEyZWJyN2NuZnZCWGRMSnZfNzVRMWh6SjNJVmFaSFBGeFQwWTZGMTg0blVUMkprOEJick51cFpUSWlYNmV2N2xEVkVNek9ZS1ppbmpEVks0TzJQZ1lPUQ?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "US markets rise on inflation print and Nvidia",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "המניות בארה\"ב עולות בעקבות התמתנות נתוני האינפלציה והתאוששות אנבידיה.",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "up",
-     "why_he": "מניית אנבידיה מתאוששת ותורמת לעליות בשוק."
-    }
-   ],
-   "confidence": 0.87,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "d2FsbCBzdHJlZXQgZ2FpbnMgmy0nszfs",
-   "ts": 1798062193000,
-   "title": "Wall Street gains, oil dips after US inflation report - marketscreener.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTZhbi1yclFUX1lQNVVmSHdsR0s2SlVUeWRTLWd1bk9mdUFvcmVKQkp5RUhLWmFha1VhY3prZ290SnRqTERicVMzT2k4c19HU2tTTkJaRExRRE5uVGl6dU8zcUlKQVFHRHhYUmhfZmFJOXpZVlBkd2NFTUt5SmF0NXFBeWlIZVRVeDlBbEphWUdjaWd5VVU1R1V1ZVl0cWVKS1QtMi1iZl8?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "Wall Street gains and oil dips",
-   "themes_he": [
-    "נפט/אנרגיה",
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "וול סטריט רושמת עליות ומחירי הנפט יורדים בעקבות דוח האינפלציה בארה\"ב.",
-   "tickers": [
-    {
-     "symbol": "XOM",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "CVX",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "OXY",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "DAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "UAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "AAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    }
-   ],
-   "confidence": 0.82,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "aW5jb21pbmcgZGVtb2NyYXRpmy0npwbs",
-   "ts": 1798062049000,
-   "title": "Incoming Democratic Senate leaders target Trump tariffs, raising hopes for Texas businesses - Denton Record-Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWVJ4TTJxemNxTTM0T0N0TW9oTmVfa0hzcW1KZENfQzZFUUlzZVR3dWRKWFZ0TkNRTnJrSHJiMkVKZ3lhdm1aUnloak9pT0lLMV8zbVRIYmJsX1hSZkpGZWd0eUJxVm9RVzBrSlBINHFzTXhXMlZldElZeFAwYm93STBsdzNVdFJYTTFDRXltclZPLXg0Y3hPX1NuVjVqZGNtQzRJN0tUelFfSi14RERPQi1FNl9RQUZYTFpsXzFLTEtpTHptWGVtXzJHRFNGcWNFMWgyZXNvTmdmUGc0ckEwVHdUOGtHRUZaZGc0eWR2R29sNnR3dklXVUM5UXQ5cTZBakE?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "Senate Democrats target tariffs",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "ראשי הדמוקרטים בסנאט הנכנס מתכוונים ללחוץ נגד המכסים של טראמפ.",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AAPL",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "TSLA",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    },
-    {
-     "symbol": "AMD",
-     "direction": "down",
-     "why_he": "מכסים/סחר"
-    }
-   ],
-   "confidence": 0.8,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "aW5mbGF0aW9uIHJhaXNlcyBmmy0nm9xc",
-   "ts": 1798061880000,
-   "title": "Inflation Raises Fed-Hike Odds; Markets Mixed - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLTczdkRBSmNaanJVOUdTWW9ZOXhmVHUtald4Z21WeGVJc2xjNDF1WFJXUC1QN3ZLQ0o4MW4wN092UXA1ZFJNNEpTVnpvU0ZJQ1RfOENSbUE2TkprZTJTaTVtTlFpVlhIV2VWTVFtYXEyWXZ5U2tjVXo0akpldTNPZHpLMEJZbTBvVG5RUFV3Rmw?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "Inflation and Fed hike odds",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "האינפלציה מעלה את הסיכוי להעלאת ריבית מצד הפד והשווקים נסחרים במגמה מעורבת.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.84,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "Z29sZG1hbiBzYWNocyBzYXlzmy0nff0g",
-   "ts": 1798061560000,
-   "title": "Goldman Sachs says Middle East oil exports withstand Hormuz disruptions - Oil & Gas 360",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2ZaRkhEN0ppcXVTVzlNYmlUMzRGd1RRdEgtdFRNLW5wbTlrNUVFUGtIcFpOekdvMHFZOWtrV1dSc2RDcjF4WExRVDI2QjFVclR1OXpsOTZzbS1pSFY2WjhuMVRvV0ZzaTJXRWlwb0xtb1ZfQ29XT3p1eWt3NElHMXB0RGVpWHpvcDh6WFY3ajFYbG9MM1FjOWJfdWxvX21yYS1J?oc=5",
-   "source": "Google News EN: oil",
-   "theme": "Goldman Sachs on Middle East oil",
-   "themes_he": [
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "לדברי גולדמן זקס, יצוא הנפט מהמזרח התיכון עומד בשיבושים במצר הורמוז.",
-   "tickers": [
-    {
-     "symbol": "XOM",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "CVX",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "OXY",
-     "direction": "up",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "DAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "UAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    },
-    {
-     "symbol": "AAL",
-     "direction": "down",
-     "why_he": "נפט/אנרגיה"
-    }
-   ],
-   "confidence": 0.83,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dHJ1bXAgc2F5cyBubyBpbW1lmy0n5k2o",
-   "ts": 1798061100000,
-   "title": "Trump Says No Immediate Plan to Strike Iran; Oil Plunges Over 3% as U.S. Crude Inventories Unexpectedly Rise - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Pa0x6bnRkalhYbnBqVEJsZXpaQ21uVVlveGlEQmZobjZHX0YxVE51V2Nkb1hLa2dndEFPTGtMTDkzLU5fSFB5SXJ5cVYyTW9vVkN4aGV6d29JOGw0SFEtWU10Vnh4X1VnYWRWelhSX08zbTZRRGc?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "Trump rules out Iran strike and oil plunges",
-   "themes_he": [
-    "ביטחון/איראן/טילים",
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "טראמפ שולל תקיפה מיידית באיראן ומחירי הנפט צונחים ביותר מ-3% עקב מלאים גדלים.",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dXMgc3RvY2tzIHJpc2Ugc3Rvmy0n0h7c",
-   "ts": 1798060863000,
-   "title": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation - Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRDE3NkFQVFpabG1KY0l0SFg1SHFvNFdqaHhBRjd0UEpxOTVSTGJMWWRiSk9FYVd1SGlmbkJpdzZ6OXdhTjFTNHlZVEZUVExkeWdmQ21UMzhUekx1X3VsM25aLTNEaWpxeFFWVVJjUDVFTFFUV251N3haZ0U3SkxjY1ZudVl3M3Q0?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "US stocks Santa Claus rally",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "המניות בארה\"ב עולות ומחזקות את תקוות ראלי סנטה קלאוס למרות האינפלציה הגבוהה.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.82,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dXMgZWNvbm9taWMgZ3Jvd3Romy0mou80",
-   "ts": 1798060320000,
-   "title": "US economic growth gains momentum. What will the Fed do in 2027? - MarketPulse",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFZhU09pRjRXOVBCU2Z2ZEtVV1RYZHdTVGpSX2hhMl9qMlJMNmYwVnhwVUxvTVhna1Vac1IyQjd3N3dCeGtzdFkxcXFJYms3d05adzdnaTYzUkpwaXlvTTdqbFd1VUJxSy1qamwtM1labTRsaFV2RFh0b3M3QjFGQ3VsVFJYUTkzRTBaY05CZXhFNFVy?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "US economic growth and Fed outlook",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "הצמיחה הכלכלית בארה\"ב צוברת מומנטום והשוק צופה את צעדי הפד.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.81,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dXMgY29yZSBpbmZsYXRpb24gmy0mflns",
-   "ts": 1798059889000,
-   "title": "US core inflation hits three-year high of 3.4% as Wall Street indexes hold gains - UkrMedia News",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZWdMeHItQV9vYkxhbUg0ZEg0S2h2bzBFUU9JODZ5NjEzV1NweVg3UTdQSUlfQ1lfV0t4LXVhclpBdzFJNUl4aWJCM1FDTk40aVV0RHo4M3N3YW5aQVIzVVJSclNJQnYxRXBIZHdoTEVXdEJvRng1dWl2WnNNNmZBamdSc29rQQ?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "US core inflation high",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "אינפלציית הליבה בארה\"ב מגיעה לשיא של שלוש שנים ברמה של 3.4%.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.84,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "bWFya2V0cyBzaGFrZSBvZmYgmy0mdmo8",
-   "ts": 1798059797000,
-   "title": "Markets Shake Off Higher-Than-Expected Inflation Gauge. Stocks Climb.",
-   "link": "https://www.ibtimes.com/us-stocks-rise-despite-inflation-chipmakers-recover-3811277?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "theme": "Markets shake off inflation",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "השווקים מתעלמים מנתוני האינפלציה הגבוהים מהצפוי והמניות מטפסות.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.83,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "d2FsbCBzdCBlbmRzIGhpZ2hlmy0md5p4",
-   "ts": 1798059775000,
-   "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "Wall Street higher on Nvidia and inflation",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "וול סטריט סוגרת בעליות הודות לאנבידיה, אך המסחר תנודתי עקב נתוני האינפלציה.",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "up",
-     "why_he": "מניית אנבידיה דוחפת את וול סטריט לעליות למרות זהירות סביב נתוני האינפלציה."
-    }
-   ],
-   "confidence": 0.86,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dXMgY29yZSBpbmZsYXRpb24gmy0mawog",
-   "ts": 1798059670000,
-   "title": "US Core Inflation Hits Three-Year High - Sada Elbalad English",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3MzNTNVJGZnVRZGgtWFhwdERELXNsU043WUt6MW1wWXNqWHBGUjVhbS1SNDlQbkQ1a0ZzWjk0R3BrVThDZVNIeGlwVXdhOEdES3BDbFVweC1xMGR6SV84Qno2WkVVQQ?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "US Core inflation three-year high",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "אינפלציית הליבה בארה\"ב מטפסת לשיא של שלוש שנים.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.84,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dXMgbm92ZW1iZXIgcGNlIGlumy0m2z6o",
-   "ts": 1798059300000,
-   "title": "U.S. November PCE inflation rises 3.8%… exceeding Federal Reserve target - 재경일보",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9jMWk2ZmlMbjRURVZYWVVFeDRiWklVeHV2YmdIZkFudVRGUWVuREktS0EyUTlmNFNCeUI1QTlrWVhQaHdMV0ZMeTJBN2ZpdWNEaDEzb2Z3b2xUcWtXQXZlcmZn?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "PCE inflation exceeds Fed target",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "מדד המחירים לצרכן PCE בארה\"ב עולה ל-3.8% בנובמבר וחורג מיעד הפד.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.85,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "aW50ZXJlc3QgcmF0ZSBvZGRzmy0lx1g8",
-   "ts": 1798059023000,
-   "title": "Interest rate odds: traders see 88% chance of Fed rate hike in January - Kalshi News",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zOWs2RWJEQk5na3h5TzhDdU83WXc5OFN3djFxUUljdlJPTWNvSldCUFpka3NRZ3lpd1FMcDIxdUxBblJXYnV1Y3ZRNktBUVFXMGhGLVdjVTFGZ3FFN3hXd3RHUDhTYWFKcFg1ZjV3?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "Fed rate hike odds in January",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "הסוחרים מתמחרים סיכוי של 88% להעלאת ריבית של הפד בחודש ינואר.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.88,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dHJ1bXAgcnVsZXMgb3V0IGltmy0lwwtk",
-   "ts": 1798059017000,
-   "title": "Trump Rules Out Imminent Iran Strike but Demands Surrender - Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalhCeGlERmZFU0FSNXZBUndlSWdEYU15R1BfQUhMYVIxNXhnYkkxZ0ZQVmVyc09nTmQ5akhnd0VMcElzVXFrLXQ2eC0zWWFzZDJSX090bmRoWnRwbDBsNmdHcTdMcUVjYl94SC1xUEtjeDY3cms1LVpKQUxYUWMtZmlqWjNHREZLQ2JDTUg4QkF2SUdZM0pJUl9OV1RPM3c?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "Trump on Iran strike and demands",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "טראמפ שולל תקיפה מיידית באיראן אך דורש כניעה.",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.86,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "15jXqNeQ157XpCDXldeQ15nXmy0lotxc",
-   "ts": 1798058640000,
-   "title": "טראמפ ואיזנקוט סיכמו: אלה הקווים האדומים מול איראן",
-   "link": "https://www.globes.co.il/news/article.aspx?did=1001568643#utm_source=RSS",
-   "source": "Globes",
-   "theme": "Trump and Eisenkot agree on Iran red lines",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "טראמפ ואיזנקוט סיכמו על קווים אדומים מול איראן.",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.89,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "15TXqdec15vXldeqINeU157Xmy0ld8hk",
-   "ts": 1798058099000,
-   "title": "השלכות המצור: איראן מגבשת תקציב בלי הכנסות מייצוא נפט - YNET",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UeFdEdExaTk5sd1o0YU1PTTdQQVZqd0NKVHdmOWxhdC1PVEFEZzVraGwycDVXWUR0Nk1JN052X0lDZEJLYmZBcXI5eGdrNkF2Q3ktbVgwTU8wZHc?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "Iran budget without oil revenue",
-   "themes_he": [
-    "ביטחון/איראן/טילים",
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "איראן מגבשת תקציב ללא הכנסות מייצוא נפט בעקבות השלכות המצור.",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.85,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "16TXqNeY15nXnSDXl9eT16nXmy0l6ts0",
-   "ts": 1798057800000,
-   "title": "פרטים חדשים: גדי איזנקוט הציב בפני טראמפ דרישה מפתיעה בנושא איראן - מעריב",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uU3hXSWhidGIzYm53ZElCT2VXcTdTZGRTUHU3dHJQTkFPYlJHelNidWxyQjVqS0JwRmxzSDdhT0UwNmNRR2FVMkJIazloRW9IaWMwM0JGcGtmbkFmNHcwcA?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "Eisenkot demand to Trump on Iran",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "גדי איזנקוט הציב בפני טראמפ דרישה בנושא איראן.",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.87,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "b2lsIHByaWNlcyBzZXR0bGUgmy0kv6so",
-   "ts": 1798057257000,
-   "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-   "source": "Google News EN: oil",
-   "theme": "Oil prices lower after Trump Iran stance",
-   "themes_he": [
-    "ביטחון/איראן/טילים",
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "מחירי הנפט יורדים ב-3% לאחר שטראמפ שולל פעולה צבאית מיידית נגד איראן.",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "bXVmZyBzZWVzIHVzIHR3b3llmy0kter4",
-   "ts": 1798057174000,
-   "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "MUFG forecast for US yields and Fed",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "מופג צופה תשואת אג\"ח שנתיים בארה\"ב ברמה של 3.75% ב-2027 על רקע הפחתות ריבית.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.81,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "d2FsbCBzdCByaXNlcyB3aXRomy0kp5z4",
-   "ts": 1798056976000,
-   "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeU9tdWVsaEtxRGpkQnh1VW5iY1hiM09CczBCM1E2MEFuanJsNm5fc2tMZWh0N2d3UGpKSGdPUjcwRHhLUVNYU0hsYnV1S2l5MlNaMVdtYXlfSGcxS2RwWlNKQ3JXdWVNcGV1aVc5QTlia3hhRDlDUk94QWJ1NkNfcWtYOU5TaU81dl9rVkw0X2dZOC02Y2xmcmliX0Jldnh4TEp6bWhFZXdCalBCQ1JlVUlITQ?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "Wall Street rises with Nvidia",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "וול סטריט רושמת עליות יחד עם אנבידיה על אף התנודתיות סביב נתוני האינפלציה.",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "up",
-     "why_he": "אנבידיה מובילה את עליות השערים בוול סטריט למרות זהירות סביב נתוני האינפלציה."
-    }
-   ],
-   "confidence": 0.86,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "Z29sZCBuZWFyIG9uZW1vbnRomy0kb5cg",
-   "ts": 1798056322000,
-   "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "Gold near low on rate hike bets",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "הזהב נסחר סמוך לשפל של חודש בשל ציפיות להעלאת ריבית בארה\"ב.",
-   "tickers": [
-    {
-     "symbol": "GLD",
-     "direction": "down",
-     "why_he": "הימור על העלאת ריבית בארה\"ב שוחק את מחירי הזהב למרות אינפלציה רכה."
-    }
-   ],
-   "confidence": 0.84,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "aW5mbGF0aW9uIG91dGxvb2sgmy0jklbs",
-   "ts": 1798055083000,
-   "title": "Inflation outlook 2027: What treasury yields and financial conditions are signaling - Silicon Valley Bank",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3A2RXlBQlZJUG9xajB0SXNqYzZ3Y2JOTmJwbnM0VGZPeWNoeGNqcElpa1Bia2xhY2ZkTi0wdktNdFRlWmxvRGt5VUZ3dHlSZ0R3dGRCNGVmM0RTTVlRdUN1R1laTWROUFFmRjNCYWJFVC10UTBJTV9DMWhVRWNPekprdkpaSTNjRkU2NzZRcE8zMHFYaXUzZ2N0bnNvU0Y5Mm9zUFVuQ1RlTkx4?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "2027 Inflation outlook and treasury yields",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "תחזית אינפלציה ותשואות אג\"ח לטווח הארוך.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.8,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "bWFqb3IgdXMgc3RvY2sgaW5kmy0jeiyo",
-   "ts": 1798054800000,
-   "title": "Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question - WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "US indexes gain, chip-trade bill in question",
-   "themes_he": [
-    "רגולציה/טכנולוגיה"
-   ],
-   "summary_he": "מדדי המניות בארה\"ב עולות, אך עתיד חוק סחר השבבים מוטל בספק בהשפעת טראמפ.",
-   "tickers": [
-    {
-     "symbol": "NVDA",
-     "direction": "down",
-     "why_he": "רגולציה/טכנולוגיה"
-    },
-    {
-     "symbol": "MSFT",
-     "direction": "down",
-     "why_he": "רגולציה/טכנולוגיה"
-    },
-    {
-     "symbol": "GOOGL",
-     "direction": "down",
-     "why_he": "רגולציה/טכנולוגיה"
-    }
-   ],
-   "confidence": 0.86,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "b2lsIHNsaWRlcyBhcyB0cnVtmy0j83hc",
-   "ts": 1798054500000,
-   "title": "Oil Slides as Trump Rules Out Immediate Iran Strike; Stronger Dollar, Inventory Build Add Pressure - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9STUN6czFyTEk3VTQ0SFh2WjBVcGlidnpuZjlySEk2aDU5S2R4d0hiX09FRmFfS3VEZ3ZDNVA2SmZjMWo4ZU1QTFpBSGZGRUg2Z0oxRGtwaGt3Sk8tSEVJTXpfWGRueU4zM0IwVEY4SmFJQmwzQnc?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "Oil slides as Trump rules out Iran strike",
-   "themes_he": [
-    "ביטחון/איראן/טילים",
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "מחירי הנפט צונחים לאחר שטראמפ שולל תקיפה מיידית באיראן ועל רקע גידול במלאים.",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "16HXldeb16DXldeqINeU15DXmy0j63q0",
-   "ts": 1798054407000,
-   "title": "סוכנות האנרגיה הבינלאומית: השלכות המלחמה עם איראן יימשכו עד 25 שנה - Tasnim",
-   "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxONkR4aEhjbWp3Nl8xeElvSkZkWU95UHdtRmdfYVVaeko1TVUwYlhISGs5SlVIenhVZGlhRHN2ODhmM211aFZ4TE9BTmZWZzNPUnJuTmlseDNpWHRYZDZ1SmRoeWVsMThQWlpmMUEzTTJ2bUpRVU1BNlN2SlVXNnRIek5kODJpOEhDUXVSdjV1VWgzOURTY1B0cTQzbHk2eG44ZUxqWnBJOEpER25QVk5TWllSRlVPT3ZMVGhabGFhdW1wVTYtUkNqOWl2YUdBSmhKMEVtLXoxanRTTXdSVThkTUc5WHFhVzJaY3B6NzNPSTJNRzQwN01mQ2h1UHU3SmVKR3U5WWh5RzJwWF9JTkRjT2FyUGNVX21IRUlrNE9aZDdMM21HQmRqWGZGcGNES0JrUHdUOFNEeW5ndGowWFJ2bEVzMGJBNjBITm1jQVVwRjFfQmZlLWRNcWRfRTRKRXNIYmE4MGJHVjctV0huMTB6NlRkU29Hbm9aQ0RYc3ZQS2haOTZ6akc3S0JRR3lmVThhRHc5b2FXNEdPemVIUW51QWZJam5ITWRyd05uTUJfY05LVlF6c211SEhmT3F6WUhLV2NHRUhBcGtFM2RyY2gwcVMtSG5iUnZaelBoSmFOMkE0eEl0Tk9CRjRaQmY4cHRRcmlIUnRXOHVkQ3RFVjcwUkRHQlFOelVVT1k3Mi1DeENtREl3U1BVdndYWdIBoARBVV95cUxNSlB6UkI2N3QxUEkzbHdpVHBIUWljQmtmakwzUzdIWTZkZWhsajExWDNJRUVtU1AwU21ta1lWdjh2MWFMenJGNnRpYTE3Y2dJU0c2djk3UHJXRklCazh3T1R6bG9SRjVWdExPcVRlc3dkX2xaYzktNmVYckNJNVF2N0ZtTXBoVjZfVF93RDVuWE1wRzBwOTQyeUo3Z29aS0RDYURkUnJURFRTWkFVYl95ZzVxLTJla2ZCX2ozMjN0WGl5SWFnZ2xZX29uNXFvR2ZRcTEyaTlULXZXb0t6SmNpWkVIdExldmNjdXhITmZMWVRqbER1MGdYOU96bXlrcmFlUWxiVWNuemxLQjVGVDByRmNpVlVnVUZHYXZIQ0FDRm9BZi1wV3hFQXlMb2VhSlFBNXk0NHFMUkRkWHVmaXNKZm92Z0NrX0JaOVNucnRUWHJsdlpKaFdTZ08tNlhQTHFDYjQ4VkduU1dEN2Fpbmd2Nk1ObUh0M0E2aDF1ZFBfQUV6QmNNUVBoTF8wTFk2X0szUUoxT2FzUEg2OWFXQ2xyaEtWSnMxY2dkWlNyZ21WWEFLYmxlemItMjJyNURQRHdhTlJpeTA4SFMwWDl4RTBPaUtybFYzUlQwRXhzWWhpQm5SRmd5R1hEQ3lfZ2lPTlBVd05qSWtuUkdOUkU1STB0ZUFTNURrZzh1eTJRWlg3RTZXZ25TVFhpcXFvMVRpRkVZ?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "IEA on long-term Iran war impact",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "סוכנות האנרגיה הבינלאומית מעריכה שהשלכות המלחמה עם איראן יימשכו עד 25 שנה.",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.82,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dGhlIGZlZHMgcHJlZmVycmVkmy0iot1c",
-   "ts": 1798053600000,
-   "title": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVG5Qa291bDE5dC1MYVZLVERsVjRuVzNNalBpRmFNMk5SejN2Q2RWb3gyUkZhT3dvdG1keG9yemwyRE9MY2s1UmZ0WHhFakxfTFl0aEd5c29ZNUZNTkNrMkhOajhULWtEM3RFTmVqcFJ5VUhlWGFwRFdabDZ1d0paWTNVS2JoSkhUSkc2Z1RrS0VCQjI4eHpyWUVlUWh2Y3BDcF9qMG81Vko1djlJSTctVW9iTDZOMVIxUmRj?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "Fed core inflation metric and rate hike odds",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "מדד אינפלציית הליבה של הפד מגיע לשיא של שלוש שנים ומעלה את הסיכוי להעלאת ריבית בינואר.",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.87,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dGhlIGlyYW4gd2FyIGRpZG50my0iniqo",
-   "ts": 1798053540000,
-   "title": "The Iran war didn't go as planned, and now Trump is paying the political price - Cleveland.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGlnQXkyczcwZ0htWVE2c1V5dDdBMjczZlNrakNLMU9FVlFBTFVUbFB4Q3VtbzN6TzQtRWNjdjZjNUlRd1hnU25PS0NDaDlmYVYwVlVQaWRMcjhMZHRxWGtDNU9fWU1wak1WaG84OHd5a3BuVl9RZ0UwcWZvc2NoWGIyQUhzSEFTZUFCcWVLOEZURGVfdFFuMVR4LVhnUEEzQTBNZ2p5VTdybVU2ZF9oRw?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "Political fallout of Iran war for Trump",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "השלכות פוליטיות על טראמפ בעקבות המלחמה באיראן שלא התנהלה כמתוכנן.",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.8,
-   "analyzed_by": "ai+rules",
-   "high_confidence": false
-  },
-  {
-   "id": "dGhlIGZlZCBpcyBwb2lzZWQgmy0f5hpc",
-   "ts": 1798047660000,
-   "title": "The Fed Is Poised for Its First January Rate Hike in 21 Years - Barron's",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTXNsZTF5ZEZ2QVZrb05ZaGhLY2dFdVZTdVg3OUtzNXpsMUVyeXJacGxZdVJmZ1NRX3B2ZXVoYnVRdUduazlkN1paU3doNzdBVkZ5NmJCRk1mZ3RYQkMyd1NObjB2eS1mSmJPOHp5NGdmS2E3WXdPdWlnUmhNUHpoUGhMcjVkalVwSlRTZg?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "Interest Rates",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "הציפייה להעלאת ריבית ראשונה בחודש ינואר מזה 21 שנה מעוררת דאגה בשווקים.",
-   "tickers": [
-    {
-     "symbol": "^GSPC",
-     "direction": "down",
-     "why_he": "ציפייה להעלאת ריבית עלולה להכביד על שוק המניות."
-    }
-   ],
-   "confidence": 0.86,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dXMgc3RvY2sgZnV0dXJlcyBzmy0f0ths",
-   "ts": 1798047442000,
-   "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "rates",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "c3R1YmJvcm4gaW5mbGF0aW9umy0ewuqw",
-   "ts": 1798047257000,
-   "title": "Stubborn Inflation Could Keep Borrowing Costs High in 2027 - cheddar.com",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNjJ6d2pZaVVwZS1XLU5BNmx0bExIOG42Z09tcmhXOVVxa1pDUlYzRHJVQ3pCVGIwNjhvV1RmaW0yQ1BqallWOGRBQlRyelF4UHYzakp3dkZ5ajBXRmxuekZmZ2JocU82NzVvMHNuUGZSUTl1eDEzajZ4OWFrSlFhM3J2SVdoRG5VY1pJ?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "rates",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "JPM",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "XLF",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "POLI.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    },
-    {
-     "symbol": "DSCT.TA",
-     "direction": "down",
-     "why_he": "ריבית/אינפלציה"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "ZWlzZW5rb3QgbWVldHMgdHJ1my0ew954",
-   "ts": 1798047229000,
-   "title": "Eisenkot meets Trump amid Iran rumors - TV7 Israel News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YTm9paENJM3lpalIxVklIMUU4N1h0em05U1J6aldURFpOZmpvUm1NYmFDZ3JWU2xUZ0ZFSGhFQnU5UHVGb0hQeE9MVEZiZnJ4anY5a1pLMDlWQ0JjQW9vT0RWWTJPRE5KUUZ4bEFhVGlUcW5aV3VV?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "security-israel",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "15TXotec15nXldefINeU15fXmy0eod6w",
-   "ts": 1798046861000,
-   "title": "העליון החמיר את העונש לחסיד ויז’ניץ שהורשע בריגול עבור איראן - כיכר השבת",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6aXY2S0xHcGNmcDBoc0RJUDBRVkdrRTE5TWV5elVxWUd4QUhXXzZnakhqSHF4TGo5TjZ0RmlNbjdvb0lzc2lUR0Q4dkdCOThtaHZXbEhNQk5YNWNobDlGZVlVRHRiZFNNR3U3LWJGQUlNTHNFbnVr?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "security-israel",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "",
-   "tickers": [
-    {
-     "symbol": "ESLT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ESLT.TA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LMT",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "NOC",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "ITA",
-     "direction": "up",
-     "why_he": "ביטחון/איראן/טילים"
-    },
-    {
-     "symbol": "LUMI.TA",
-     "direction": "down",
-     "why_he": "ביטחון/איראן/טילים"
-    }
-   ],
-   "confidence": 0.3,
-   "analyzed_by": "rules",
-   "high_confidence": false
-  },
-  {
-   "id": "15DXmdeo15DXnyDXkNeo15HXmy0envg0",
-   "ts": 1798046838000,
-   "title": "איראן: ארבע מכליות נפט עלו באש לאחר שפגעו במוקשים סמוך למצר הורמוז - וואלה",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DTWhubzIxQnhmc08yc0lJcWQteDQ5Qkthc1YxSkV3ejdLTkZObE55VHluSWhhVlNCUERYVlJnYkJseXpiMkhqMnlSWVdyOGI5N252dW5YbFEzYnAwckxaVnNn?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "Oil Supply & Geopolitics",
-   "themes_he": [
-    "ביטחון/איראן/טילים",
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "דיווחים על מכליות נפט שעלו באש סמוך למצר הורמוז בעקבות פיצוץ מוקשים מעלים חשש לשיבוש אספקת האנרגיה.",
-   "tickers": [
-    {
-     "symbol": "XOM",
-     "direction": "up",
-     "why_he": "פגיעה במכליות נפט במצר הורמוז עשויה להעלות את מחירי הנפט ולהטיב עם ענקיות האנרגיה."
-    }
-   ],
-   "confidence": 0.88,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
   }
  ],
  "seen": {
-  "iran targets americas patriot shield in kuwait what we know about the missile strike": 1797911183000,
-  "ליברמן חושף נתניהו הורה לצבא הכיבוש לתקוף את איראן לפני השבעת הממשלה החדשה": 1797909834000,
-  "netanyahu claims he ordered iran strike on eve of eisenkots swearingin says new govt cancelled plan": 1797909182000,
-  "iran claims drone strike on kuwait air base hosting us forces amid escalating regional conflict": 1797908776000,
-  "kuwait intercepts missile attack as irans guards say targeted us patriot system  abscbn": 1797908405000,
-  "oil prices trade in narrow range as strait of hormuz supply concerns vie with rising saudi exports": 1797908100000,
-  "iran update december 21 2026": 1797907788000,
-  "canadian dollar steadies as us dollar holds ground on fed hawkish outlook": 1797907366000,
-  "netanyahu says eisenkot cancelled massive iran attack right before power handover calls it a historic mis": 1797907301000,
-  "the fed informs banks of 2026 cap on gsib surcharges": 1797906985000,
-  "oil price today december 22 brent crude at 90 as traders balance fresh attacks and sharp exports wher": 1797906507000,
-  "gold hits near threeweek low us inflation data in focus": 1797905635000,
-  "netanyahu ordered massive iran strike day before leaving office claims eisenkot cancelled it  world news": 1797905621000,
-  "4 killed in drone strike in iraq as iran claims attack on us patriot system at kuwait airbase": 1797905189000,
   "iran condemns deadly us terrorist strike on iraq": 1797938138000,
   "דבר לא הציל אותנו מלבד צהל המנהיג הרוחני שמודה לישראל": 1797937440000,
   "gold prices fall as dollar steadies ahead of us inflation data": 1797937425000,
@@ -11715,118 +11968,6 @@
   "shafaq newsirgc iran fired 500 missiles in week": 1797929809000,
   "דיווח המדען שחוסל בפיצוץ מכוניתו עמד בראש פרויקט הנשק הכימי של איראן": 1797929446000,
   "kuwait said it was targeted by a missile and drone attack as irans revolutionary guards claimed a strike on a us patriot missile defense system at a base in the gulf nation  via anc 247link to the full story in the comments section": 1797929283000,
-  "אטלנטיק המלחמה נגד איראן הפכה לכישלון אסטרטגי של טראמפ המשבר בארהב מתרחב בזירה הפנימית והחיצונית": 1797929221000,
-  "asian shares mixed amid ai doubts inflation concerns": 1797929160000,
-  "oil prices edge lower amid renewed attacks on vessels in strait of hormuz": 1797929100000,
-  "10year yield remains above 5 as investors look ahead to a key inflation gauge": 1797928967000,
-  "איראן שיגרה טילים לעבר בסיס בכווית שבו מוצבים כוחות אמריקנים": 1797928685000,
-  "oil prices unchanged near 90 over persistent middle east tensions": 1797928172000,
-  "us dollar index price forecast rally stalls but fed rate hike bets support further upside": 1797928070000,
-  "irans irgc says it hits us patriot missile site at kuwait military base": 1797927975000,
-  "federal reserve rates expected to peak at 450 in march 2027  rabobank": 1797927819000,
-  "shafaq newsirans rezaei vows painful revenge after iraq strike": 1797927314000,
-  "oil prices little changed as rising supply in middle east offsets shipping risks": 1797926946000,
-  "drone strike in iraq kills kataib hezbollah commander three iranians": 1797926830000,
-  "global coal demand rises in 2026 as hormuz crisis pushes up gas prices": 1797926744000,
-  "us trump imposes tariffs on anthracite coal imports into the country": 1797926712000,
-  "netanyahus iran strike claim disputed as israeli military reportedly refused to prepare attack": 1797926670000,
-  "iran vows revenge for assassinations after iraq drone strike": 1797926635000,
-  "cfos expect to raise prices 44 in 2027 as inflation sticks": 1797926522000,
-  "strait of hormuz tensions threaten oil market as brent holds above 90": 1797926516000,
-  "us judge denies playstation 5 customers refunds for illegal tariffs": 1797926486000,
-  "central banks face inflation and ai investment risks in 2027": 1797926400000,
-  "gold falls to near threeweek low as investors await us inflation data  fana news": 1797926273000,
-  "trump hits 100 tariff on imported anthracite coal in push to protect us steel gives key trading partner": 1797926262000,
-  "deadly drone strike in iraq sparks calls for revenge in iran": 1797925958000,
-  "global risk appetite softens as us tightens china chip curbs": 1797925727000,
-  "דיווח המדען שחוסל בטהרן עמד בראש פרויקט הנשק הכימי של איראן": 1797925700000,
-  "איראן מודה שחוסל מדען כימיה בכיר": 1797925576000,
-  "תקיפה מסתורית בעיראק בכיר חיזבאללה ושלושה איראנים חוסלו": 1797925534000,
-  "gold hits near 3week low on further us interest rate hike expectations": 1797925418000,
-  "שר הביטחון הישראלי ביטל את הוראתו של ראש הממשלה לשעבר נתניהו לתקוף את איראן": 1797925122000,
-  "iran threatens painful revenge against enemies over assassinations": 1797924998000,
-  "רזאאי מאיים נקמה כואבת מצפה למבצעי החיסולים נגד איראן": 1797924944000,
-  "trump announces sweeping 100 tariff only a handful of nations are spared": 1797924934000,
-  "הרמטכל צהל השמיד את התוכנית הזדונית של איראן והרחיק את האיום": 1797924910000,
-  "המדען שחוסל בטהרן הוביל את פרויקט הנשק הכימי של איראן  דיווח": 1797924901000,
-  "global fx market summary  hawkish fed bets sticky core inflation  hormuzai shocks test markets  21 december 2026": 1797924723000,
-  "kuwait news today iran claims missile strike on us patriot defenses at ali al salem air base": 1797924675000,
-  "oil prices steady as hormuz attack fears offset rising saudi exports": 1797924623000,
-  "איראן מאיימת על ארהב שום תקיפה לא תישאר ללא מענה": 1797924330000,
-  "oil slips from fourday rally as hormuz tanker strikes and trumpeisenkot talks keep traders on edge": 1797924300000,
-  "דיווח המדען שחוסל עמד בראש פרויקט הנשק הכימי של איראן": 1797924116000,
-  "דיווח המדען שנהרג בהתנקשות עמד בראש פרויקט הנשק הכימי של איראן": 1797924060000,
-  "brent crude oil price today december 22 brent crude trades below 91 wti hovers near 82 as usiran conflict escalates check latest brent crude  wti oil rates today": 1797923934000,
-  "דיווח ראש פרויקט הנשק הכימי של איראן חוסל": 1797923925000,
-  "israels missile corps is an industrial test not just a military one": 1797923839000,
-  "איראן מאיימת בהסלמה דיווח ראש תוכנית הנשק הכימי חוסל": 1797923784000,
-  "iran vows painful revenge slain scientist reportedly led chemical weapons project": 1797923702000,
-  "saudi barrels cap oil despite hormuz fires  albawaba": 1797923671000,
-  "דיווח המדען שחוסל בטהראן עמד בראש פרויקט הנשק הכימי של איראן": 1797923640000,
-  "saudiled coalition intercepts ballistic missile and two houthi drones targeting saudi arabia": 1797923598000,
-  "דיווח המדען האיראני שחוסל בפיצוץ הרכב סמוך לטהרן עמד בראש פרויקט הנשק הכימי של איראן": 1797923567000,
-  "how did netanyahus order to strike in iran unfold and when was pm eisenkot informed  analysis": 1797923340000,
-  "dollar holds firm ahead of us inflation data": 1797923309000,
-  "איראן מאיימת להגיב לחיסולים דיווח המדען שנהרג הוביל את פרויקט הנשק הכימי": 1797923170000,
-  "euro slips as fed hawkishness weighs ahead of us inflation data": 1797923052000,
-  "oil prices edge lower as surging saudi exports counter strait of hormuz shipping risks": 1797922939000,
-  "axios us confirms dhi qar strike iran vows revenge": 1797922625000,
-  "australian dollar holds recent recovery against us dollar in countdown to us inflation": 1797921612000,
-  "איראן לא סולחת עונש קולקטיבי לאוהדות הכדורגל": 1797921600000,
-  "us dollar steadies ahead of key us inflation data release": 1797921534000,
-  "oil price forecast prices steady as hormuz attacks fuel supply fears": 1797921146000,
-  "ten months of war has world moved beyond hormuz or ground to a halt there": 1797920820000,
-  "report idf chief balked at netanyahu order to prepare for iran strike within days as new government was sworn in": 1797920803000,
-  "netanyahu accuses eisenkot of cancelling iran strike as us rejects claim what happened": 1797920677000,
-  "netanyahu says eisenkot dropped his iran strike plan us says unaware": 1797920604000,
-  "yuan holds steady against dollar as investors await us inflation data": 1797920448000,
-  "global central banks to face five major tests in 2027 as inflation debt ai and cybersecurity exert simultaneous pressure": 1797920183000,
-  "iraqs kataib hezbollah blames us israel for deadly drone strike": 1797920048000,
-  "מעל האוקיינוס איזנקוט חושף את תוכניותיו מול איראן": 1797919863000,
-  "coalition hits houthis in taiz knocks down missile drones targeting saudi arabia": 1797919780000,
-  "eisenkot denies scuttling iran strike says netanyahu omitted plans during handover": 1797919642000,
-  "gold steadies after 3week low silver gains why us inflation data matters  cnbc tv18": 1797919176000,
-  "oil prices dip as saudi exports reach highest level since february": 1797918349000,
-  "surge in crude oil brent crosses 90 petrol and diesel rates for december 22 released": 1797918069000,
-  "dollar steadies ahead of key us inflation reading": 1797917982000,
-  "kataib hezbollah confirms four killed in southern iraq drone strike": 1797917906000,
-  "kuwait has come under a new missile attack  iran said it had struck an american patriot system": 1797917640000,
-  "ארהב אישרה מכירת מערכת התראה מפני טילים לסעודיה בעסקה של 12 מיליארד מאת investingcom": 1797917527000,
-  "file photo federal reserve chair kevin warsh": 1797917476000,
-  "נקמה איראנית על החיסול בעיראק טילים נורו לעבר סוללת פטריוט אמריקאית בכווית": 1797917400000,
-  "iranians killed in car blast near tehran local media claim assassination": 1797916895000,
-  "משמרות המהפכה הודיעו על ירי טילים לעבר בסיס אמריקני בכוויית": 1797916670000,
-  "saudiled coalition intercepts houthi missile and drones as it strikes taiz": 1797916560000,
-  "inflation ai and debt will test central bankers mettle in 2027": 1797916020000,
-  "suspected us strike in iraq kills three iranians and kataib hezbollah commander": 1797915945000,
-  "silver falls as investors await key us inflation data for federal reserve clues by kedia advisory": 1797915774000,
-  "kataib hezbollah blames us israel for strike killing three iranians in southern iraq": 1797915610000,
-  "letter the fed and higher interest rates  letters  opinion  las vegas reviewjournal": 1797915600000,
-  "tom lee flags a massive disconnect between fed and markets ahead of key inflation report": 1797915600000,
-  "asian fx steadies as dollar awaits us inflation data won pares rally": 1797915430000,
-  "one killed in houthi strike on saudi arabias jazan industrial port": 1797915036000,
-  "איראן שוקעת בחושך המשטר משבית שוב את המדינה": 1797914799000,
-  "דיווח המדען שחוסל בטהרן עמד בראש פרויקט הנשק הכימי באיראן": 1797914735000,
-  "netanyahu planned two versions of iran strikes before leaving office eisenkot was not informed": 1797914725000,
-  "oil prices slip despite rising strait of hormuz tensions": 1797914660000,
-  "asian stocks under pressure as chipmakers retreat on us export curbs": 1797914541000,
-  "hormuz risk rises as 3 ships are hit": 1797914400000,
-  "אחד ביום לבנון נגד חיזבאללה": 1797914400000,
-  "africa markets eye us inflation as ai chip controls return": 1797914312000,
-  "iran irgc claims missile strike on us patriot system in kuwait": 1797913920000,
-  "crude oil prices fall despite rising tensions in strait of hormuz": 1797913823000,
-  "suspected us strike in iraq kills kataib hezbollah commander two iranians": 1797913672000,
-  "schroders see us inflation easing to 25 by mid2027 turns positive on bonds": 1797913211000,
-  "global shares are mixed after us approves chip exports controls on china": 1797913103000,
-  "איזנקוט בדרך לטראמפ איראן עזה והמבחן הגדול": 1797912777000,
-  "איראן עזה ונורמליזציה עם סעודיה הסוגיות שעל הפרק בפסגת איזנקוטטראמפ": 1797912585000,
-  "chinas yuan waits on us inflation for its next move": 1797912574000,
-  "ahead of trump meeting eisenkot challenges netanyahus account of canceled iran strike": 1797912260000,
-  "netanyahu i ordered iran strike before new government took office": 1797912000000,
-  "מלחמה נוספת באיראן אינה הכרח על איזנקוט לבחון גם פתרונות שאינם צבאיים": 1797912000000,
-  "drone strike in iraq kills several iranians": 1797910378000,
-  "drone strike in iraq kills kataeb hezbollah commander 3 iranians  almonitor": 1797909963000,
-  "kuwait responds to missile and drone attack as iran targets us patriot system": 1797909206000,
   "united states dollar index treads water as traders await us pce inflation data": 1797962434000,
   "israel us may decide on iran strike plan after scientist killing officials say": 1797962343000,
   "trumps auto tariffs to cost us 50 billion in 2026 study estimates": 1797962197000,
@@ -11979,20 +12120,6 @@
   "riksbank board sees lower risk of inflation spike minutes show": 1797931476000,
   "us eia hikes oil price forecasts again as iran war drains global stockpile": 1797931139000,
   "gold extends losses as dollar firms ahead of us inflation data": 1797930482000,
-  "hormuz claims may reach 15 billion": 1797928723000,
-  "iran targets kuwait military base as us drone strike in iraq kills three iranians": 1797928500000,
-  "trump sets 100 anthracite coal tariff no relief for peru china": 1797924660000,
-  "oil prices rise as hormuz shipping risks threaten supply": 1797924211000,
-  "pakistan making efforts to restore maritime traffic in hormuz bab elmandeb pm shehbaz": 1797923845000,
-  "נתניהו הורה על הכנות לתקיפה נגד איראן לפני עזיבתו": 1797923831000,
-  "oil steadies near 82 as hormuz vessel attacks and trump meeting loom": 1797922849000,
-  "federal reserve hits the brakes on liquidity reform wall streets hopes for regulatory relief dashed as tensions over us treasury demand come to the fore": 1797922620000,
-  "trump threatens car import tariffs in new warning to mexico": 1797919413000,
-  "letter the fed and higher interest rates  las vegas reviewjournal": 1797915600000,
-  "was an iran strike really canceled the answer lies behind closed doors": 1797915342000,
-  "oil prices surge near sixmonth highs on reports of tanker attacks near the strait of hormuz": 1797910531000,
-  "oil risk returns as iran hits us base in kuwait  what it means for indias import bill": 1797909111000,
-  "drone strike in iraq kills kataeb hezbollah commander 3 iranians": 1797908184000,
   "how the personal consumption expenditures price index measures inflation": 1797980633000,
   "וושינגטון שואפת לצמצם את נוכחות צבא הכיבוש בסוריה ואייזנקוט מתנה זאת בתיאום נגד איראן": 1797980523000,
   "dow jones futures market falls from key levels as nvidia anthropic ai stocks tumble fed inflation data due": 1797980460000,
@@ -12100,11 +12227,6 @@
   "middle east oil exports drop at least 60 as hormuz stays mostly closed data shows": 1797932039000,
   "oil set for weekly gains after us threatens indefinite blockade of iran": 1797931907000,
   "iran war erodes exxon chevron profits even as oil prices soar": 1797931329000,
-  "crude holds near 8132 on saudi supply hormuz risk": 1797927178000,
-  "oil prices surge above 80 as iran strikes eight tankers": 1797921914000,
-  "surprise exporters are still not eating trumps tariffs": 1797921656000,
-  "oil edges lower with trumpeisenkot meet ship attacks in focus": 1797920145000,
-  "oil prices inch down as rising supply in middle east offsets shipping risks": 1797916860000,
   "swiss franc trades flat against us dollar ahead of us pce inflation data": 1797996050000,
   "asia stocks mixed as traders weigh us chip curbs await pce inflation": 1797995465000,
   "how iran war redrew worlds energy map in 2026": 1797995003000,
@@ -12191,7 +12313,6 @@
   "iran war upends ieas oil market outlook as global supply and demand to contract in 2026": 1797933476000,
   "goldman sachs says global oil demand takes big hit sees risks to price forecast": 1797932075000,
   "donald trump pauses reciprocal tariffs for 90 days except for china": 1797930832000,
-  "trump tariffs 100 percent on anthracite coal from january 11  eu stays at 15  what does this mean for arcelormittal stock": 1797927365000,
   "trump on chipexport controls pce data ahead": 1798018103000,
   "stock market today dow sp 500 nasdaq slip ahead of pce inflation data": 1798016802000,
   "will the sp 500 rise in 2027 history and the fed disagree": 1798009200000,
@@ -13393,6 +13514,63 @@
   "hormuz at near standstill as iran warns ships to keep to its waters": 1798189222000,
   "global oil supply to plunge below demand this year due to iran war iea says": 1798187910000,
   "crude oil prices remain stable iranian attacks have limited impact on shipments through the strait of hormuz": 1798183570000,
-  "נשיא צרפת שוחח בטלפון עם נשיא איראן בעקבות מתקפת הסייבר על מקררים חכמים": 1798165214000
+  "נשיא צרפת שוחח בטלפון עם נשיא איראן בעקבות מתקפת הסייבר על מקררים חכמים": 1798165214000,
+  "הלחץ ברצועת עזה גובר": 1798274340000,
+  "who attacked the us base in kuwait on christmas eve iraqs kataib hezbollah says it did": 1798274013000,
+  "חיזבאללה נישאר ברחובות כל עוד יהיה צורך": 1798273543000,
+  "another viewpoint fed chair looking out for main street": 1798272000000,
+  "russian missiles strike kyiv as christmas truce ends": 1798271958000,
+  "evidence of israeli banned weapons use in iran emerges  politics news  tasnim news agency": 1798271507000,
+  "במקום מפעלי תעשייה ובניינים שנפגעו מטילים השכונות שמתכננת המדינה": 1798271296000,
+  "הוצאות להורג עינויים ורשת מרגלים כך המשטר באיראן מדכא את המחאות  עדויות נדירות": 1798270032000,
+  "איראן מודיעה על פיצוצים בשתי מכליות נפט נוספות לאחר שפגעו במוקשים ממערב למצר הורמוז": 1798269420000,
+  "iran war updates iraqi group claims kuwait attack qatar condemns tanker strike": 1798269417000,
+  "iran says two more tankers hit mines near hormuz as strike rocks yemens ras isa": 1798269306000,
+  "עם הסיכון הגובר לחידוש הסכסוך בין ארהב לאיראן מהם המכשולים הגדולים ביותר למשא ומתן": 1798269215000,
+  "הלוואה של 100 אלף שקל ב7 עולה 18807 שקל ריבית המחשבון שמראה הכול": 1798269060000,
+  "letters of 2026 iran tariffs midterms roads vaccines housing more": 1798268484000,
+  "איראן מקדמת שיתוף פעולה אזורי ומחזקת את יכולותיה הצבאיות": 1798267872000,
+  "פרשנות  האם צהל צריך להקים חיל טילים": 1798267723000,
+  "saudi coalition thwarts houthi drone strike toward riyadh": 1798267643000,
+  "eisenkot shares iran strike plan with cabinet  the morning standard  newspaper": 1798267511000,
+  "כיצד עיוור מפקד משמרות המהפכה של איראן את עיני המודיעין של ארהב  מה הייתה משימתו של גארק": 1798267413000,
+  "אזהרה חריפה של מפקד משמרות המהפכה של איראן לארהב ולישראל אל תעשו טעות בחישובים": 1798267409000,
+  "המועד האחרון שהציבה ישראל לכאורה לחמאס לפירוק מנשקו 15 באפריל 2027": 1798266600000,
+  "iran designates australian navy a terrorist organisation": 1798265557000,
+  "saudiled coalition says it struck houthi missile and drone workshops": 1798265467000,
+  "בגלל עופרי ארד כך טורפדה החתמתו של שחקן נבחרת איראן": 1798263900000,
+  "thanks to expectations of a fed interest rate hike the us dollar strengthened significantly this year": 1798263357000,
+  "tanker catches fire off saudi arabia as houthis say yemen port strike killed two": 1798262966000,
+  "קטר בפנייה חריגה לאום תקיפת מכלית הגז על ידי איראן היא הפרה בוטה של החוק הבינלאומי": 1798262608000,
+  "iranbacked iraq militia says it attacked us base in kuwait": 1798260915000,
+  "התפתחויות בסכסוך בין ארהב לאיראן ב12 השעות האחרונות זינוק של 120 מיליארד דולר בעלויות דלק המטוסים וחשיפת היבטים חדשים של העימות": 1798259799000,
+  "israels defense minister seeks criminal probe of netanyahus iran strike order": 1798258622000,
+  "kataib hezbollah claims drone attack on us base in kuwait": 1798258622000,
+  "live  qatar turns to us gas as iran war halves its lng exports": 1798258281000,
+  "trump imposes new global tariffs drawing protests from trading partners": 1798257674000,
+  "שר הביטחון של ישראל קרא לפתוח בחקירה פלילית נגד ראש ממשלת ישראל נתניהו בחשד לתוכניותיו לתקוף את איראן": 1798256175000,
+  "liberman seeks probe into netanyahu over lastminute iran strike order ynet": 1798256162000,
+  "iranbacked iraqi group claims drone strike on kuwait base": 1798256128000,
+  "us companies keep raising prices adding to inflation pressures on fed": 1798255818000,
+  "iraqi militia linked to iran claims attack on us base in kuwait after deadly pentagon strike": 1798254238000,
+  "לקראת מתקפה ספינת מלחמה אמריקנית תועדה מול חופי קובה  צפו": 1798253417000,
+  "federal reserve to reshuffle 2027 fomc voting roster as four hawkish members lose voting rights": 1798246936000,
+  "us stock market faces fresh risks as wall street braces for two potential fed rate hikes in 2027": 1798238640000,
+  "us stocks rise as technology shares rebound amid growth and inflation data": 1798237346000,
+  "dow settles above 50000 following inflation data sentiment neutral": 1798234221000,
+  "an iranbacked militia in iraq claims it targeted a us base in kuwait and other mideast news": 1798231434000,
+  "putins missile enters nato territory finland confirms kh101 breached airspace before shootdown": 1798227663000,
+  "trump says china isnt the biggest problem its the fed": 1798225159000,
+  "video six kataib hezbollah members killed in drone strike launched from jordan security source says": 1798219890000,
+  "liberman seeks criminal probe into netanyahu over iran strike plans": 1798218730000,
+  "mexico inflation december 2026 above 4 on 7 jan 2027": 1798216871000,
+  "brazil inflation 52 or 55 ipca on 12 january 2027 could test the copom decision": 1798212624000,
+  "gold prices edge higher as weak us jobs data eases federal reserve rate hike concerns": 1798210605000,
+  "higher interest rates weighed on vulcan materials vmc performance": 1798210530000,
+  "european central bank raises interest rates but slows pace": 1798210010000,
+  "iran designates royal australian navy a terrorist organization": 1798208822000,
+  "canada and us weigh auto tariff deal before january deadline": 1798204055000,
+  "the feds great reversal will interest rates return to 5 in 2027": 1798202406000,
+  "given no choice by trump  canada embraces asia to save auto heartland squeezed by us tariffs": 1798190441000
  }
 }
