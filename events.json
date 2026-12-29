@@ -1,20 +1,20 @@
 {
- "updated": 1798568243117,
+ "updated": 1798588025616,
  "feeds": [
   {
    "name": "Google News EN: Trump/tariffs",
    "ok": true,
-   "n": 59
+   "n": 61
   },
   {
    "name": "Google News EN: Fed/rates",
-   "ok": false,
-   "n": 0
+   "ok": true,
+   "n": 100
   },
   {
    "name": "Google News EN: Iran/Israel",
    "ok": true,
-   "n": 89
+   "n": 87
   },
   {
    "name": "Google News EN: oil",
@@ -29,7 +29,7 @@
   {
    "name": "Google News HE: כלכלה",
    "ok": true,
-   "n": 10
+   "n": 12
   },
   {
    "name": "Globes",
@@ -49,11 +49,459 @@
   {
    "name": "Yahoo Finance",
    "ok": true,
-   "n": 19
+   "n": 20
   }
  ],
  "ai_enabled": true,
  "events": [
+  {
+   "id": "Z29sZCBob2xkcyBkZWNsaW5lmy9ccoe8",
+   "ts": 1798587152000,
+   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcER6SzdQVHR1N2NZY1FQOEdUX1hXVmNGWXdSNnEyQVctbXdES25Ga19ySF9hUzZaZzU2WnZRQW5MbjhRbDF5R0tSNVNtUmNNaTNVeDJ6djR5aEVWSHJxTnJoaUV1RU1TcjNHQkg4RzJZOWZZaEp1SUhseVVkRkk1Uzg3OV9GalZHN1BUU2xPdkJyV1dJNVdyX1A4WkQxajZRWlVzbGdiM3hCT2ozMUpiaVJR?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Treasury yields and inflation risk",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "הזהב רושם ירידות בעקבות עליית תשואות האג״ח האמריקאיות על רקע חששות אינפלציוניים.",
+   "tickers": [
+    {
+     "symbol": "^TNX",
+     "direction": "up",
+     "why_he": "עליית תשואות האג״ח משפיעה על שוקי המניות והריבית."
+    }
+   ],
+   "confidence": 0.86,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "ZnVyaW91cyB0cnVtcCBibGFzmy9bmpzc",
+   "ts": 1798585941000,
+   "title": "Furious Trump blasts Federal Reserve as 'most dangerous enemy' of the US - AOL.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMW9ZZnFHVzQ5TUQ4NVVJZHU2cWkzNUNRdXIzMWFlVUIxcWljWlVWVHlqdGlWWE9oQUhSbld1TnlSN2FGVFJQUU8zbEJRU2o1VWotQVFUaWNIdWNRTV9rT1pzdDhTMGVxandEYXIyNFkxSjR4ZHBiWkNvNTVyTWxtUHJkWQ?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Political pressure on Federal Reserve",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "דונלד טראמפ תקף בחריפות את הפדרל ריזרב והגדיר אותו כ'אויב המסוכן ביותר' של ארה״ב.",
+   "tickers": [
+    {
+     "symbol": "^GSPC",
+     "direction": "down",
+     "why_he": "התקפות פוליטיות על הבנק המרכזי יוצרות אי-ודאות בשווקים."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "b2lsIHNob3J0YWdlIHNjZW5hmy9ahwug",
+   "ts": 1798584037000,
+   "title": "Oil shortage scenario: Brent at $166 and US inflation at 4.8% - CEO Magazyn",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zY1RIeWl0Y3pMd2xnMUJTUzBCdTBZOThLdUI0c2NRdHMwS1RmSy1hd19WSzF6d0t0dlJudFFKaEVjRVNnYl85R2hGZXNEeEVYc3RhbDZYTnZIQmNrWi15RmhkQnRDMXQ3MFlOR1FHN2Y5SEIzM0pjbHNyTzVPUQ?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Oil shortage and inflation scenarios",
+   "themes_he": [
+    "נפט/אנרגיה",
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "תרחיש קיצוני מזהה אפשרות למחירי נפט גבוהים וזינוק באינפלציה בארה״ב.",
+   "tickers": [
+    {
+     "symbol": "USO",
+     "direction": "up",
+     "why_he": "תרחיש קיצוני של מחסור בנפט מקפיץ את מחירי האנרגיה והאינפלציה."
+    }
+   ],
+   "confidence": 0.88,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "b2lsIHByaWNlcyBkaXAgZGVzmy9a8ivs",
+   "ts": 1798583599000,
+   "title": "Oil prices dip despite Gulf tanker attacks - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "source": "Google News EN: oil",
+   "theme": "Oil prices and Gulf tanker attacks",
+   "themes_he": [
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "מחירי הנפט רשמו ירידה למרות דיווחים על מתקפות על מכליות במפרץ.",
+   "tickers": [
+    {
+     "symbol": "USO",
+     "direction": "down",
+     "why_he": "מחירי הנפט יורדים למרות אירועים ביטחוניים במפרץ."
+    }
+   ],
+   "confidence": 0.86,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "bnhwIHNlbWljb25kdWN0b3Jzmy99l1z4",
+   "ts": 1798582504000,
+   "title": "NXP Semiconductors (NXPI) Registers a Bigger Fall Than the Market: Important Facts to Note",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-nxpi-registers-bigger-221504504.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "theme": "NXP Semiconductors stock movement",
+   "themes_he": [
+    "רגולציה/טכנולוגיה"
+   ],
+   "summary_he": "מניית חברת השבבים NXP רושמת ירידות שערים חדות יותר מהשוק.",
+   "tickers": [
+    {
+     "symbol": "NXPI",
+     "direction": "down",
+     "why_he": "ירידה חדה במניה ביחס לשוק הרחב."
+    }
+   ],
+   "confidence": 0.9,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "aW50ZXJuYXRpb25hbCBvaWwgmy98711s",
+   "ts": 1798580170000,
+   "title": "[International Oil Prices] Decline Continues Despite Iran's Hard-Line Stance ... Brent Crude Oil Falls Below $90 - 파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53cFNJcHNXb01lMG4wTjRaSnR6S05oTE1sbkl4Q2pSeDJmTjFFWTE5TlFaUUV6TlVVckFHNHlBeVNZZ1Q3OGd6aWxpbGV3cUE4RFI5RnI2Qm4?oc=5",
+   "source": "Google News EN: oil",
+   "theme": "International oil prices drop below 90",
+   "themes_he": [
+    "ביטחון/איראן/טילים",
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "מחירי הנפט הבינלאומיים ממשיכים לרדת וברנט יורד מתחת ל-90 דולר.",
+   "tickers": [
+    {
+     "symbol": "USO",
+     "direction": "down",
+     "why_he": "ירידת מחירי הנפט מתחת ל-90 דולר לחבית משפיעה על מניות האנרגיה."
+    }
+   ],
+   "confidence": 0.88,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "b2lsIGRpcHMgYmVsb3cgOTAgmy97p0wg",
+   "ts": 1798579330000,
+   "title": "Oil Dips Below $90 in Quiet Holiday Trading With Focus on Hormuz - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlk3VGpvNmVTSFhDbWJiRVpvM2Q3MXBrX0o2MnN2RlZrWk1rSkV6ZGZ4Z2RIOHhDWFA4bW00ekdVVDNXSE5ZMVJYRXZGTzZpQXJzQmFCNW94VlB4cy1OQ1ltMDAxeF9CNUZfSFBUcEc2LTNxWm15aVZta3hkSlM2OXZpaFhwMHpkTzQ5aV9SbXl4M0hNYTd3SVNpbUx5Wnd6YXpVX1h3UHNVSXprWnh2NVJFRWZZQdIBuwFBVV95cUxQVnpOOEFPQUhxQmhnc0lWQkVFckl6MkJYb0xLNkFUVGk5TG9iczVTMkdldXZJNXhNd0JYS2gxQlRURkVuRXBmc1NxbmVKM0lJWDlGYzZ1UlN6UG1tZTA4anA4aHpISkRmd21xa1RIUXZQbjg3enlUMmREMnJUQ0ZPR1VqeEVqRHRfQUxMbUpiUEtUWl9pcjJZS2hNTnI5WEl0ajVqUkhzZ3h3cTVncUs2TTVNMVk5TlQ4a2pV?oc=5",
+   "source": "Google News EN: oil",
+   "theme": "Oil dips below 90 amid Hormuz focus",
+   "themes_he": [
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "מחירי הנפט ירדו מתחת ל-90 דולר על רקע התמקדות סוחרים במצר הורמוז.",
+   "tickers": [
+    {
+     "symbol": "USO",
+     "direction": "down",
+     "why_he": "מחירי הנפט נחלשים במסחר דליל."
+    }
+   ],
+   "confidence": 0.87,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "cXVpY2sgc3BhcmsgdHJ1bXBzmy97h79k",
+   "ts": 1798578965000,
+   "title": "QUICK SPARK: Trump's Tariffs Sank the Dollar. Now It's on a 1998-Style Run - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNckNURG8wblloLUw0cTdLNDdOX1JiaGlDdmxVOE1SdjZQb0hqRjg2REhUM0lfMlFxXzk5NEwtV1pBQWt3SGRBYVZrM25TQ0VOWE5kZTFtampsbGFaNlBtbmJJZndVbkJYVEhFVE9iQklKUlJ2NWUtS19GMl9rSGpHS2RNMWxlNE9LOXZNd0VvX0x0Y05oSFZmV1JxSGVzQnVjNjRqTU5iT3hSZ3lMaW1sRDdvWnMtOENtWG4yY3llbXlSTTF2dHp3ZGxSNA?oc=5",
+   "source": "Google News EN: Trump/tariffs",
+   "theme": "US Dollar strength and tariffs impact",
+   "themes_he": [
+    "מכסים/סחר"
+   ],
+   "summary_he": "הדולר האמריקאי רושם רצף עליות חזק חרף השפעות המכסים של טראמפ.",
+   "tickers": [
+    {
+     "symbol": "UUP",
+     "direction": "up",
+     "why_he": "התחזקות הדולר משפיעה על שוקי המט״ח והסחורות."
+    }
+   ],
+   "confidence": 0.89,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "aG9ybXV6IG5ldmVyIG9wZW5lmy97843s",
+   "ts": 1798578541000,
+   "title": "Hormuz never opened, so why did gas prices fall? - Washington Times",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdmljQWp6c25HMURmNUlQN0djNEF0X2VGR3ZEd2gwOHhBdEgzcmVlSnJFaE1OTXMwaHZpdUhqOWgxYXJtc2g2ck9iY3VtdGxtWVota0ZLcTFWeFhPTEJyLUk1S0ZTekU2RnpoQ2xqWnZuZ2NHQS0xRjBpNHdZb2ZEbWdia0RmTV9QMDVkaGNn?oc=5",
+   "source": "Google News EN: oil",
+   "theme": "Gas prices drop analysis",
+   "themes_he": [
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "ניתוח הסיבות לירידת מחירי הדלק לצרכן למרות סגירת מצר הורמוז לכאורה.",
+   "tickers": [
+    {
+     "symbol": "UGA",
+     "direction": "down",
+     "why_he": "ירידת מחירי הדלק לצרכן למרות חששות היצע."
+    }
+   ],
+   "confidence": 0.86,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "b2lsIHByaWNlcyByZXZlcnNlmy96jm5s",
+   "ts": 1798577398000,
+   "title": "Oil Prices Reverse Gains As US Dollar Strengthens, Brent Under $90 - Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZmlmUkY0V0Y1eU81bHZvbXN5NW1MNmxKRzlHLU9FbmhNeF9mbFdSYzRWajFxMnhGbWpLNENzaWV1N096bzZScWlPUWlfclJrUmhLWks2MGo4YzUza0xjc3QwWDhEd1ZBeENwdDE0NkZQR1hheWZwMkJJYkw0ZU1KSVUtcjJ1M1dMOXlSWVIzV0dkZzBUT29kU1lqUmJFalg1UzNBSVBvUk5nZU1WRkpXMg?oc=5",
+   "source": "Google News EN: oil",
+   "theme": "Oil prices reverse on strong dollar",
+   "themes_he": [
+    "נפט/אנרגיה"
+   ],
+   "summary_he": "מחירי הנפט מוחקים עליות ונסחרים בירידות על רקע התחזקות הדולר.",
+   "tickers": [
+    {
+     "symbol": "USO",
+     "direction": "down",
+     "why_he": "התחזקות הדולר לוחצת כלפי מטה את מחירי הנפט."
+    }
+   ],
+   "confidence": 0.88,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "cmVuZXdlZCB1cyBzdHJpa2Vzmy9697xk",
+   "ts": 1798576913000,
+   "title": "Renewed US strikes on Iran remain on the table as Gulf fears grow - Israel Hayom",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajJtdTRkZ1Q2VjVPdjNCWFFoX29iU3Z4cW41N0MyZlVka19WVDh6a2xyck9fSWRMb1R3dkxYZm9JN2xJSFJNRTlVTDl3bkVMaUxiSFVGbVU0b1RLaVZ1aTVPZ2JMOHRlT3Q1cXRaVkg1T25pcTdDV0lrdVMyNHNHSk9xYS1rOEtIcTluRFFRZ2tLY2Y3WjV6dkxBTDlxY2xfcUZibU5za1c?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "US strikes on Iran risk",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "החששות במפרץ גוברים בעקבות האפשרות לחידוש התקיפות האמריקאיות באיראן.",
+   "tickers": [
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "אפשרות לתקיפות צבאיות באזור תומכת במניות הביטחון."
+    }
+   ],
+   "confidence": 0.87,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "c2F1ZGlsZWQgY29hbGl0aW9umy958c00",
+   "ts": 1798575192000,
+   "title": "Saudi-led coalition says it destroyed Houthi missile and drone workshops - Operativ Məlumat Mərkəzi",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUzU3eWZjNFpBZXdJaUVIQlQ3dG9TcWxnV0NoakJlekhubmJOUnFpQmt1T182MFZKVEJhRkxLOGU1cnFoTDlKeG5GMUc4SndiOFNDVV9ZSG1QdTJqdGltUXpNX1Z1aDRRRTB1ZXZJWVFIZ0ItMi0yTkw3NkxpN1JsR2w2ZTJDQlU4X1h3Vk42UWlUWEYwM0lyNXhUT3F3NVJ2c0NFSF8tYzBTN1RO?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "Yemeni Houthis workshop destruction",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "הקואליציה בהובלת סעודיה דיווחה על השמדת סדנאות לייצור טילים וכטב״מים של החות'ים.",
+   "tickers": [
+    {
+     "symbol": "LMT",
+     "direction": "up",
+     "why_he": "פעילות צבאית נגד החות'ים שומרת על פרמיית הסיכון הביטחונית."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "c2F1ZGlsZWQgY29hbGl0aW9umy951u7c",
+   "ts": 1798574889000,
+   "title": "Saudi-led coalition says it destroyed Houthi missile, drone component workshops - Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0RxUWRLM2l1TlcwclVrUHlLenNIeHFQMXJxUklybmhqalV4MXhrU2tvb0ZhMjFaQklBbjd2VzBlWTl5T2NWcHdSME5VLU4zNnVMYjhfcmxYQlZTUnVVRXM0anFYRDdEaFVnbXlOTXkzdDFaSExscnhodWV0Q2YyREdmcDBFdnlxZ01MYWxYSjZwQVBNV0tCd0xXQjNIOTdBQ1JBV2dMUjYzdXRZb3VyQS1UazQ4UHRuWjB5dENXMl8?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "Houthi workshop destruction",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "הקואליציה הערבית השמידה מתקנים לייצור רכיבי טילים וכטב״מים של החות'ים.",
+   "tickers": [
+    {
+     "symbol": "RTX",
+     "direction": "up",
+     "why_he": "עימותים צבאיים במפרץ תומכים בסקטור הביטחוני."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "dXMgYXV0b21ha2VycyBoYXZlmy951n9c",
+   "ts": 1798574880000,
+   "title": "US automakers have paid $103 billion in Trump tariffs. Car buyers footed the bill - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbzRKUEZBZXJtOGViOThndVRQYW9fZ0VRTHJXQnNfNEY5WDBtLV9VWE1Ua1lhSDd5aVJ4MlJTcXM2UnRubGFlSTRHU203dlhkMlBWa2V0UndOeE15dzZibTNRX0ZiRjFWcmtIWnc1UzVaUmhCVkZ5dFdEUkV6UDVkTjUxblFxX1lqd0hmNGdnVE1MaHdlOG5uZGx3?oc=5",
+   "source": "Google News EN: Trump/tariffs",
+   "theme": "Automakers tariff costs",
+   "themes_he": [
+    "מכסים/סחר"
+   ],
+   "summary_he": "נתונים חדשים חושפים שיצרניות הרכב בארה״ב שילמו סכום עצום במכסים שהוטלו על ידי ממשל טראמפ.",
+   "tickers": [
+    {
+     "symbol": "GM",
+     "direction": "down",
+     "why_he": "עלויות המכסים מכבידות על רווחיות יצרניות הרכב."
+    },
+    {
+     "symbol": "F",
+     "direction": "down",
+     "why_he": "תשלום מיליארדי דולרים במכסים פוגע בסקטור הרכב."
+    }
+   ],
+   "confidence": 0.89,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "dXNpcmFuIHdhciBzaG9ja3Mgmy94y1mo",
+   "ts": 1798574712000,
+   "title": "U.S.-Iran War Shocks Global Economy as Jensen Huang Scandal Rocks Semiconductor Market - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHVQM2gtZkJuUWxyMWtSd0lMd2hYQTFuVXJYbW1JaGFyUGlmZFNDcG5QV0tqeWFmeWQ3SEZlQmlCakpyNkZtS2dvUFJmM3praDQ2WG5LbzFoQnpIVXhTZWk1TGFSZzYzM2tHeWhlenZlcVZzZEdUZzR5YjQ1MEdPWDN4ZHI?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "US-Iran war impact on semiconductor market",
+   "themes_he": [
+    "ביטחון/איראן/טילים",
+    "רגולציה/טכנולוגיה"
+   ],
+   "summary_he": "העימות בין ארה״ב לאיראן מטלטל את הכלכלה הגלובלית ומשפיע על שוק השבבים.",
+   "tickers": [
+    {
+     "symbol": "NVDA",
+     "direction": "down",
+     "why_he": "השפעות שליליות על שוק השבבים על רקע זעזועים גיאופוליטיים."
+    }
+   ],
+   "confidence": 0.88,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "Y29hbGl0aW9uIGRlc3Ryb3lzmy94rj28",
+   "ts": 1798574408000,
+   "title": "Coalition Destroys Houthi Missile, Drone Workshops - Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMmhVUGlmbXV4X1JHd1dRMkR5Smlxb2h0WS1XRm1zcHM3TW13eXBzNWUyb3VPMk00dWNyeGtwbmNMQTlELXlRWUZqSmNtbTlYTWhvUkRiSlNFR2FqN0Vac3N0bnY2QW9PdW51N0FySGM0UGFNN0JXNHdUZWNxRE10aDZ6OEp6U2hJN3BRck5YYjVHQnBBRHhHcjdkdDlqenRzVjJfYtIBqgFBVV95cUxONmZ5enU5Zkl0ekdhOHhOQ2Q5MnVHdUVuUDR5WTc1M2NsUmFDanFOcEwzc3Nsc0ZRS0JmWGJnZndLNGV0R1J6YmxMZklBNElTOXd2dldpQTZTbDFUUHRuLUFqOHhkQ0EzSFhrdFBVV1NkelFvRzNrQ2R3VDVmR2czUzFOSHNLZnRoUVdpQ1FTTkk2VlY3UjJGS2VhUEZsTVRPOEZUV1RkQTAwUQ?oc=5",
+   "source": "Google News EN: Iran/Israel",
+   "theme": "Houthi military targets destroyed",
+   "themes_he": [
+    "ביטחון/איראן/טילים"
+   ],
+   "summary_he": "כוחות הקואליציה השמידו סדנאות טילים וכטב״מים של המורדים החות'ים.",
+   "tickers": [
+    {
+     "symbol": "NOC",
+     "direction": "up",
+     "why_he": "המשך העימותים באזור תומך במניות חברות הביטחון."
+    }
+   ],
+   "confidence": 0.85,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "Z29sZCBmYWxscyBhcyBkb2xsmy9458lc",
+   "ts": 1798573368000,
+   "title": "Gold falls as dollar firms, traders eye Fed minutes - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Gold and Fed minutes anticipation",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "הזהב רושם ירידות על רקע התחזקות הדולר והציפייה לפרסום פרוטוקול הפדרל ריזרב.",
+   "tickers": [
+    {
+     "symbol": "GLD",
+     "direction": "down",
+     "why_he": "ירידת מחיר הזהב על רקע דולר חזק וציפייה לפרוטוקול הפד."
+    }
+   ],
+   "confidence": 0.88,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "ZGFsbGFzIGZlZCBzdXJ2ZXkgmy9427so",
+   "ts": 1798573227000,
+   "title": "Dallas Fed Survey Shows Rising Loan Repayment Problems at US Regional Banks - CEO Magazyn",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFVkTlQ5UmQ5YkNGMmNBUVAtaGhmakZyaUl3NEtzQk9LOVRoeDBLWWVVcTdIbDdNNmpyNFR2TmZ0eEp3d3ZuYlViWUxvSjFVYXpseE44X0FwM1BVWEtiV1hRZU9tcU9lWXVHdDZnVHlhWUJURWJ2eEwzWHdwZHhIdXA0ZVlqM3Zt?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Regional banks loan repayment risks",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "סקר של פדרל ריזרב בדאלאס מצביע על עלייה בבעיות החזרי הלוואות בבנקים האזוריים בארה״ב.",
+   "tickers": [
+    {
+     "symbol": "KRE",
+     "direction": "down",
+     "why_he": "בעיות בהחזרי הלוואות בבנקים האזוריים פוגעות בסקטור."
+    }
+   ],
+   "confidence": 0.9,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "ZmVkIG1pbnV0ZXMgd2lsbCBvmy93tx6o",
+   "ts": 1798572840000,
+   "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike - Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Fed minutes and interest rate expectations",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "המשקיעים ממתינים לפרסום פרוטוקול הפד לקבלת רמזים על העלאת ריבית אפשרית בינואר.",
+   "tickers": [
+    {
+     "symbol": "^GSPC",
+     "direction": "down",
+     "why_he": "ציפייה להחלטות ריריות קשוחות מעוררת תנודתיות בשווקים."
+    }
+   ],
+   "confidence": 0.89,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
+  {
+   "id": "ZG9sbGFyIHJlYWNoZXMgMjJtmy93qzh4",
+   "ts": 1798572703000,
+   "title": "Dollar reaches 22-month high as Fed minutes loom - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+   "source": "Google News EN: Fed/rates",
+   "theme": "Dollar multi-month high ahead of Fed minutes",
+   "themes_he": [
+    "ריבית/אינפלציה"
+   ],
+   "summary_he": "הדולר מגיע לשיא של 22 חודשים לקראת פרסום פרוטוקול הדיונים של הבנק המרכזי.",
+   "tickers": [
+    {
+     "symbol": "UUP",
+     "direction": "up",
+     "why_he": "התחזקות הדולר לרמות שיא לקראת פרסום פרוטוקול הפד."
+    }
+   ],
+   "confidence": 0.89,
+   "analyzed_by": "ai+rules",
+   "high_confidence": true
+  },
   {
    "id": "dHJ1bXAgc2F5cyB1cyBuZWFymy90ccco",
    "ts": 1798566981000,
@@ -11026,493 +11474,12 @@
    "confidence": 0.9,
    "analyzed_by": "ai+rules",
    "high_confidence": true
-  },
-  {
-   "id": "15DXl9eo15kg15fXmdeh15XXmy5mgui8",
-   "ts": 1798362278000,
-   "title": "אחרי חיסול רמטכ\"ל חיזבאללה: גל תקיפות נרחב במזרח לבנון - כיפה",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13NWlWZnlYVTlsa2dnT2w0UjkxVmRFT0VTN1ZTSnFYMzQ4VHBFQlduRE5OY242V2JKX0I1YWp5bTR1RFB4eGxRSTB5TVBRb1RBSFdmaWxveGlqbTV2cnJOR1JyaHppZU44WlhiTG9fVnEzZ9IBekFVX3lxTE1IQ3VweHF6ZThOSGcwTU1fTzlCM0U1REJzdi11Rm5YX1R5XzNTNW1yY3dyUGtxQmEyVGsycFZXLW9LSnVWaFgxemxPVzVwQlFWSjFyNDNlZ3gxVzQ1WFdKeUdXTVREWVdBa0lXVUlQVF9kTlBUVksxTlR3?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "Widespread IDF strikes in Lebanon",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "גל תקיפות נרחב במזרח לבנון בעקבות חיסול רמטכ\"ל חיזבאללה.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "תקיפות נרחבות במזרח לבנון מעלות את הסיכון הגיאופוליטי באזור."
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "YXR0YWNrcyBvbiB0YW5rZXJzmy5meuqw",
-   "ts": 1798362185000,
-   "title": "Attacks on tankers in Strait of Hormuz causing 'catastrophic' oil spills: Report - Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOGF6NGcyTlVLMExXcFV0S2EzU0hYcjl6SWh4SExqYWEwaW8wbmlNX0dCRjYzUjcyU2g5LVVlcEVzOVlOa3dSRlJlTEp0OHBpbE9ZLUlVN0FxU1RxVjJNeXlvTnViTnFidzAyd3JEQlNURDcxWWlnUFVpYXAzV3NYUUJ3OWxjTkJ6V1NSOFNTb1RPSDNBZDdlMk9LUnRiMHJyMXYxUUlmdVpuZ3dZVGZsR1VfVEN0ZnZaanZYT3Uyazh1NW1tQmM0LUMtTDNvSDZ2c1FGLWc0cw?oc=5",
-   "source": "Google News EN: oil",
-   "theme": "Oil spills from Hormuz attacks",
-   "themes_he": [
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "תקיפות על מכליות נפט במצר הורמוז גורמות לדליפות נפט קטסטרופליות.",
-   "tickers": [
-    {
-     "symbol": "XLE",
-     "direction": "up",
-     "why_he": "שיבושים ופגיעות במכליות במצר הורמוז משפיעים ישירות על שוק האנרגיה העולמי."
-    }
-   ],
-   "confidence": 0.88,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "aGV6Ym9sbGFoIGNvbmZpcm1zmy5maw00",
-   "ts": 1798362000000,
-   "title": "Hezbollah confirms death of senior commander in Israeli strike - Arab News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0FzVk5KVWE2djhMWFFzT0cxZHRZVXVqNjhfcUpHRUduVHpGRlRnYXRSaWUtWF8yZjNMS0Vnd2ladnJiUDFiSVRwWVZRZnZQalI0ZjRTN1VubFJmZjJNMi1aTnBUSW9vNjJsUmxrdHdmTlIxVUQ3RFBGLW9wcTB6SnhpQmRsYjRyaUZQbjF5OS14a0VkYThzMkhpeW9KM2I4Tmc0MnhWQ1JNUXM?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "Hezbollah confirms senior commander death",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "חיזבאללה מאשר את מותו של מפקד בכיר בתקיפה ישראלית.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "אישור רשמי מצד חיזבאללה על מות מפקד בכיר מעלה את ההסתברות לתגובה צבאית."
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dHJ1bXBzIDUwIGNhbmFkYSBhmy5m8c6g",
-   "ts": 1798361881000,
-   "title": "Trump’s 50% Canada auto tariff deadline nears without a written order - JournalArta",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWW1rUzB4cGZxOTVjaGo0TW0xUE1RdmdJN0JsazRNOUhoeEZBRG9hamV2R01ZYk5jd19jMmNzNlc0UG51cmN4dGd6Xy1XZ3JFeGM3aVAtbGJLQ1R6ekk4Y3BGMjc3MXZoNzJQRWlhTWpsNE1fUWpNTDJjd3NCaEtTbGJTUzN6ZVU2cDkySGphZjBmd0E2QnlSTlFZRTNWNkN2WXFuWnZGTXhXUQ?oc=5",
-   "source": "Google News EN: Trump/tariffs",
-   "theme": "Trump auto tariffs deadline",
-   "themes_he": [
-    "מכסים/סחר"
-   ],
-   "summary_he": "המועד הגבלה למכסי רכב קנדיים בשיעור 50% מטעם טראמפ מתקרב ללא צו כתוב.",
-   "tickers": [
-    {
-     "symbol": "F",
-     "direction": "down",
-     "why_he": "איומי מכסים של 50% על רכבים מקנדה משפיעים על סקטור הרכב."
-    },
-    {
-     "symbol": "GM",
-     "direction": "down",
-     "why_he": "איומי מכסים של 50% על רכבים מקנדה משפיעים על סקטור הרכב."
-    }
-   ],
-   "confidence": 0.87,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "dXMgZmVkIG1pbnV0ZXMgaW4gmy5m8beo",
-   "ts": 1798361880000,
-   "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-   "source": "Google News EN: Fed/rates",
-   "theme": "US Fed rate expectations",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "פרוטוקול הפד באור הזרקורים בזמן שוול סטריט שוקלת אפשרות להעלאת ריבית נוספת.",
-   "tickers": [
-    {
-     "symbol": "SPY",
-     "direction": "down",
-     "why_he": "הערכות מחודשות בשווקים לגבי אפשרות להעלאת ריבית בפד מכבידות על המניות."
-    }
-   ],
-   "confidence": 0.88,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "cnVzc2lhIHVudmVpbHMgNTA2my5lystc",
-   "ts": 1798361436000,
-   "title": "Russia unveils 506 new weapons in 2026 as global energy crisis boosts oil revenue - Bankingnews",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTjFzbFVsN1JuWkRIRmZMeVN0UzFsWkVER3l1YUtIb00ybTFDa3hhcVRtZjRmbF9PSnU5akJ6X2hPMXBmU2lGekJOT3dRNm1DSHRrWnhBMXVtY09jSTFjLVhCOXFDT1lEekVxOHFzR1R0dnAzSS1rY2N0WjRZek1ubzJmbGpsOVY4cUZrRkRjYXFQUC05LVRvMHppZ1BwT0tGclVidzZ5clFCek9feUViVUdCazcwd3VWNl9DUG9GR2RsYjZHU2tnanVTZjg?oc=5",
-   "source": "Google News EN: oil",
-   "theme": "Russian energy and arms revenue",
-   "themes_he": [
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "רוסיה חושפת נשק חדש בעוד משבר האנרגיה העולמי מקפיץ את הכנסות הנפט שלה.",
-   "tickers": [
-    {
-     "symbol": "XLE",
-     "direction": "up",
-     "why_he": "משבר האנרגיה העולמי מגדיל את הכנסות הנפט ומחזק את שוק האנרגיה."
-    }
-   ],
-   "confidence": 0.85,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "aXMgdGhlIGlzcmFlbGhlemJvmy5lu8go",
-   "ts": 1798361223000,
-   "title": "Is the Israel-Hezbollah ceasefire over after the strike near Beirut? Not formally, but it is under strain - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2d3blZUR1p2a05qMms5ejBMcmlCY0tYdXk4dG9xNGJFaVpmTkk5UnlqMTBlelcxS3oxTTFPQ1d4b2VWSE1sSTZKd1gzLXRwNkV6aGZzdTZZY0FneTYzU2xwMDRpMVVnLU5hT0c2MHFNSkl0YW5ZSmRMNDZrM202Z2JhT25SUWhDa004aTA2bGxjMmExd3dBblRBbHZYM1FxbkM1TkZaU1BjOE8yNmtzbDQyS3hqUQ?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "Israel-Hezbollah ceasefire under strain",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "הפסקת האש בין ישראל לחיזבאללה נמצאת תחת לחץ כבד לאחר התקיפה ליד ביירות.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "התערערות הפסקת האש מול חיזבאללה משפיעה לשלילה על השווקים בישראל."
-    }
-   ],
-   "confidence": 0.89,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "aGV6Ym9sbGFoIGNvbmZpcm1zmy5lnqo0",
-   "ts": 1798360920000,
-   "title": "Hezbollah confirms killing of chief of staff in Israeli strike on Beirut - AzerNews",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTeEV3dlJoazN6V3p0Uk5fSFFaVHBqWm96M3FURnhqb2JQRWlvaU5UY0F0T0NRUm5RQXI3dTA2cTJ6NS1BZ2YtUzNDVlFmSUQxQUZFNw?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "Hezbollah chief of staff killed in Beirut",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "חיזבאללה מאשר את הריגת רמטכ\"ל הארגון בתקיפה ישראלית בביירות.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "חיסול רמטכ\"ל חיזבאללה בביירות מעלה את הסיכון הביטחוני בישראל."
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "15XXldecINeh15jXqNeZ15ggmy5lknk0",
-   "ts": 1798360776000,
-   "title": "”וול סטריט מתמחר העלאות ריבית, בישראל סיכוי נמוך להורדה בינואר” - ספונסר",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlN2cxNTMyQmgycjRDZTFtLWltaW00LUo5azFJbU5VU3BIZW9iRkRQVG5LVV9UeDgyc0ZZdlY2RjlhR0Q5VE5waG4wTk9meTBua0xtYWxaNGx2b0ZLYzNNSnFOOWdXdw?oc=5",
-   "source": "Google News HE: כלכלה",
-   "theme": "Interest rate expectations in Israel and US",
-   "themes_he": [
-    "ריבית/אינפלציה"
-   ],
-   "summary_he": "וול סטריט מתמחרת העלאות ריבית, בעוד שבישראל הסיכוי להורדת ריבית בינואר נמוך.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "ציפיות להשארת ריבית גבוהה וסיכוי נמוך להורדת ריבית בישראל משפיעות על שוק ההון."
-    }
-   ],
-   "confidence": 0.88,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "15PXmdeV15XXl9eZ150g16bXmy5lilhc",
-   "ts": 1798360680000,
-   "title": "דיווחים: צה\"ל תקף באזור הכפר נבי שית בעומק לבנון, סמוך לגבול סוריה - הארץ",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUG53dy1LRFRidGtDbWNLNnFLdTQ0LWx2eUF5aWRFOUJ6TEk3TEh2Z3hTQmRLbmxIeHF2TFdOWmdrc21KS2c5dHl5SGN6NTZaQzUyT1RfSkxtNHU3WmE2TEZ2bm1Dd0FSQVZpRlg2NjRSbVBoYldwTGJGQ1NKazlybmJWODIyUlBkRkV0WWpDQWp4T2NlSkJSZVh2QkV2dmM?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "IDF strikes near Syrian border",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "דיווחים על תקיפות של צה\"ל באזור נבי שית בעומק לבנון סמוך לגבול סוריה.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "תקיפות צה\"ל בעומק לבנון ובסמוך לגבול סוריה מעידות על התרחבות הלחימה."
-    }
-   ],
-   "confidence": 0.88,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "15PXmdeV15XXl9eZ150g15HXmy5le6j4",
-   "ts": 1798360474000,
-   "title": "דיווחים בלבנון לאחר חיסול רמטכ\"ל חיזבאללה: סדרת תקיפות של צה\"ל בבקעת הלבנון - וואלה",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rRktaZEctVE5TZUVsdko1X1lxRzJkbVZ5N3cwRjRkMy14VmlETkF2OS0zbkpNbXlJbWtGN3plUDl4S1hveVR1OFBoTFJfWGpaOV95ZzY5cmFJTnM?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "IDF strikes in Bekaa Valley",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "דיווחים בלבנון על סדרת תקיפות נרחבות של צה\"ל בבקעת הלבנון.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "סדרת תקיפות בבקעת הלבנון משקפת החמרה במצב הביטחוני."
-    }
-   ],
-   "confidence": 0.89,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "aXJhbmlhbiBtaWxpdGFyeSAymy5l0xog",
-   "ts": 1798359856000,
-   "title": "Iranian Military: 2 Oil Tankers Catch Fire After Striking Mine East of Strait of Hormuz - UrduPoint",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEVKRi1xbm9ueWFsYjNINTNYZjRDQ1NnSVJZTHpiaEVtRVluanUxSGVGWlRqQlpBOG02ZkNfN3BrQ2VTOXBRRTE2bTREMS1GQV94ZUVZMWhEbTZpX3BwdHE0a3QwQlk3VllwaVh6RF9vTzRPN3FlWU9mSHd2X2RXU0RVNkExZEVwNUNuWU5rQTNGQl9ZaEtR?oc=5",
-   "source": "Google News EN: oil",
-   "theme": "Tankers hit by mines near Hormuz",
-   "themes_he": [
-    "ביטחון/איראן/טילים",
-    "נפט/אנרגיה"
-   ],
-   "summary_he": "הצבא האיראני מדווח על שתי מכליות נפט שעלו באש לאחר שפגעו במוקש מזרחי למצר הורמוז.",
-   "tickers": [
-    {
-     "symbol": "XLE",
-     "direction": "up",
-     "why_he": "פגיעת מכליות נפט במוקשים במצר הורמוז מאיימת על אספקת האנרגיה ומקפיצה מחירים."
-    }
-   ],
-   "confidence": 0.89,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "aXNyYWVsIGtpbGxzIGhlemJvmy5kwdbs",
-   "ts": 1798359643000,
-   "title": "Israel Kills Hezbollah Commander Mohammad Ali Sharaf in Mount Lebanon Strike: 134 outlets compared - NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeDRoNS1ZR2hiTHd0RHdCN3dHMk1ic25iMWRzcHVSOGFmRk5wYXM4bVhUTHR4bEdxZGxpNGx2aGtpUUFDM1FKWlhZLUNxdV9kSERvWHR5bmpYQlZ0U3I1YlIxMjlRR2lVMmN4eUluU19WTE5MM0EwdTl4cTRTWXJoeGxWYUNSUUFmMi1rT0Vkd2JPREJnbmJHZHNmTWhuakxhNXVPeUhaTHcweWNPQTJodFpYU2UtZ3dNQ3ZiQjhhZnJhRkVMZWhzRi1vaFlKVzR3bk9jSDViMndLckxwcmNVb01UdXI?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "Hezbollah commander eliminated",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "ישראל חיסלה את מפקד חיזבאללה מוחמד עלי שרף בתקיפה בהר לבנון.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "חיסול מפקד בחיזבאללה בהר לבנון מגביר את המתיחות המקומית."
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "15DXl9eo15kg15fXmdeh15XXmy5kp0o0",
-   "ts": 1798359300000,
-   "title": "אחרי חיסול רמטכ\"ל חיזבאללה: תקיפות של צה\"ל בכפר בלבנון | דיווח - mako",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbHFocE16RmQtWnlRQ0xIcGNPaFZjZW11a1FLbG94WHBHbzY1TzNFa0NQSUNJX3JLUWVpMmxWczVmZHFCQnBxVGZGWkcxU3k0SXBabmpKY2VCRVFNZVZ3Nnd2VGw5UGRCRkg2ZUhHNUVrWE50OWMtZE9BeHhrZnQ3aQ?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "IDF strikes Lebanese village",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "תקיפות של צה\"ל בכפר בלבנון בעקבות חיסול רמטכ\"ל חיזבאללה.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "תקיפות נוספות של צה\"ל בלבנון מעידות על החרפת העימות."
-    }
-   ],
-   "confidence": 0.88,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "aXNyYWVsaSBtaWxpdGFyeSBzmy5km9wg",
-   "ts": 1798359172000,
-   "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Al-Monitor",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3E2eS01WU1JVzkxTDBKeFc5Y3BjYlJWc0VvZ2hKOS1rM1NmVmpUU01nYVFxUGFjS3FCeHFKR2syRnRxeWNDUm9hMnd6bEl5NUVGNE1zNFhVVDFIU3JSWklOQTV2a3BRTG4zTmVac0loajlIcm5wclJFcVNEc3h3SkM3a3JkX05zcXluVDIzVnJiQnVDTkRtaG9QYW5nVldqelYwb0k3bFRSekZMWFNXckVyUHNsamxYQkE?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "IDF to strike Bekaa after assassination",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "הצבא הישראלי מודיע כי יתקוף מטרות חיזבאללה בבקע לאחר חיסול המפקד.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "הודעת צה\"ל על תקיפות בבקעת הלבנון מעידה על פעילות צבאית עצימה."
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "16bXlNecINee15DXqdeoINeomy5kaefk",
-   "ts": 1798358618000,
-   "title": "צה\"ל מאשר רשמית: רמטכ\"ל חיזבאללה בילאל אבו עיסא חוסל בתקיפת חיל האוויר בלבנון - אמס",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10SVlaUWJac1V6X2s0RlUyR3FnYmY5UjRoMlVEcG9GNTJZY0JqWTFLZHZPQjZ2NDh0dHdzVktLMzdBWTcyV3JjWVJRd3NkQQ?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "Official IDF confirmation of Hezbollah chief death",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "צה\"ל מאשר רשמית כי רמטכ\"ל חיזבאללה בלאל אבו עיסא חוסל בתקיפה אווירית.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "אישור רשמי של צה\"ל על חיסול רמטכ\"ל חיזבאללה מעלה את הכוננות הביטחונית."
-    }
-   ],
-   "confidence": 0.92,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "aXNyYWVsIGtpbGxzIGhlemJvmy5k8a1k",
-   "ts": 1798358519000,
-   "title": "Israel kills Hezbollah military commander in strike south of Beirut - PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUHcwdVJJQ053RWtaRklDeU5haE9EaFJSRy1YRThKRTNLR0duX0YzaUpzVTBpaDkxUEVCQ0xoU0k2TFBrazJEVXQwalBzMmtJSU1qUVZhS2xES2RDV0R6NUZRdkY3dzFQcVBGQ2VfbjA4TmU5TmI1eTc5V3JUN0hPUVRmc1gxeHA2cERxX3cyeXVuaEdZeTZpamd3?oc=5",
-   "source": "Google News EN: Iran/Israel",
-   "theme": "Hezbollah commander strike south of Beirut",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "ישראל חיסלה מפקד צבאי של חיזבאללה בתקיפה מדרום לביירות.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "תקיפה קרוב לביירות וחיסול מפקד צבאי מגבירים את הסיכון להסלמה רחבה."
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "16bXlNecINeq15XXp9ejINeqmy5k70io",
-   "ts": 1798358460000,
-   "title": "צה״ל תוקף תשתית חיזבאללה בבקעת הלבנון - אתר החדשות דבר",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBNT082WnM5RWZFcTJtMWh6MTBMVG5EQzV4dGQ0cTFISGhCdjI1U3ZHY2tfVkxYNW1sREFLT3Mta3B1bHpOak9J?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "IDF strikes Hezbollah infrastructure",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "צה\"ל תוקף תשתיות של חיזבאללה בבקעת הלבנון.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "תקיפות תשתית בבקעת הלבנון מחזקות את ההערכה להמשך הלחימה בעצימות גבוהה."
-    }
-   ],
-   "confidence": 0.89,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "15DXl9eo15kg15fXmdeh15XXmy5k0k9k",
-   "ts": 1798358159000,
-   "title": "אחרי חיסול רמטכ\"ל חיזבאללה: הממשלה צפויה להאריך את צווי 8 - היום",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RalNMQ3k3ZU5BZy03U3NtVldDVjJCdG5VeldjYzhtVlZWRUg5MkVwM2loeEtGUHBhT3RLUVNRTnp5RmZSSUttVnR0Q2JHUVlzbzFxOHRja0J0cy1YMEVVeERxRUdpWE5McnlR?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "Government extends reserve duty orders",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "בעקבות חיסול רמטכ\"ל חיזבאללה, הממשלה צפויה להאריך את צווי קריאת המילואים (צו 8).",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "הארכת צווי 8 מעידה על היערכות למצב חירום מתמשך המשפיע על הכלכלה."
-    }
-   ],
-   "confidence": 0.9,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
-  },
-  {
-   "id": "15fXmdeW15HXkNec15zXlCDXmy5jz640",
-   "ts": 1798358094000,
-   "title": "חיזבאללה מאשר: רמטכ\"ל הארגון חוסל בידי צה\"ל - בישראל נערכים בכוננות שיא מחשש לתגובה בצפון - כיכר השבת",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRHkxdkdhaE9TUDBCaVdvZlMyUVJXenJ5YnFFeUUwb1EyQlRVUlhoeG5yRk9wVFV6MWRKYi1rLWNndkZMYnNHSzNpUFNPTkN2YjN4WnZXTHhwTk95aGhLLXZWdGV2T3hIYjNJV3JlRk5KUEpWVnRpZU5oV3k0ZmhpRUl4MA?oc=5",
-   "source": "Google News HE: ביטחון",
-   "theme": "High alert in Israel after Hezbollah chief death",
-   "themes_he": [
-    "ביטחון/איראן/טילים"
-   ],
-   "summary_he": "חיזבאללה מאשר את חיסול רמטכ\"ל הארגון, ובישראל נערכים בכוננות שיא מפני תגובה.",
-   "tickers": [
-    {
-     "symbol": "TASE:TA35.TA",
-     "direction": "down",
-     "why_he": "כוננות שיא בישראל וחשש מתגובה צבאית של חיזבאללה מכבידים על השווקים."
-    }
-   ],
-   "confidence": 0.92,
-   "analyzed_by": "ai+rules",
-   "high_confidence": true
   }
  ],
  "seen": {
-  "לא הים האדום ולא תעלת סואץ איראן קיבלה חדשות רעות מישראל  מדובר בהרבה מעבר לעסקת מים": 1798234933000,
-  "air strike hits yemen fuel port as houthis claim gains in taiz": 1798233750000,
-  "coalition releases footage of strikes on houthi missile and drone workshops": 1798232778000,
-  "rising chip prices add to inflation and interest rate pressures": 1798232400000,
-  "trump could soon double canadas auto tariff": 1798232397000,
-  "trump rebukes longtime ally johnny mcentee for breaking ranks on iran war": 1798231861000,
-  "כאתיב חיזבאללה מעיראק טוענים  תקפנו בסיס אמריקאי בכווית": 1798231786000,
-  "latest war news israel sets 15 april as deadline for hamas to disarm houthis strike the port of ras isa": 1798231759000,
-  "coinbase expects federal reserve interest rates and quantum computing security to impact bitcoin price in 2027": 1798231365000,
-  "opinion  the cost of auto tariffs 103 billion": 1798228920000,
-  "can nigeria become an oil powerhouse and a clean energy leader": 1798228800000,
-  "liberman urges probe into netanyahus lastminute iran strike directive": 1798228172000,
-  "cubans find little to celebrate as hardships mount with sanctions and us energy blockade": 1798228051000,
-  "liberman asks attorney general to investigate netanyahu over iran strike order": 1798227817000,
-  "iran threatens to hit us ai centres if trump launches fresh attack  watch": 1798225680000,
-  "חמאס איראן והרשות הפלסטינית נגד מיליי בעקבות תמיכתו בישראל": 1798225612000,
-  "beyond hormuz energy beneath our seas and above our fields": 1798225188000,
-  "liberman wants netanyahu probed over 72hour iran strike order": 1798224606000,
-  "lieberman demands to probe netanyahus order to attack iran during govt change": 1798223940000,
-  "strait of hormuz crisis benefits azerbaijan will petrol prices rise  commentary": 1798223790000,
-  "trump criticizes the fed and defends lower interest rates in the us": 1798223368000,
-  "trump drags fed into affordability debate argues rate hikes are another form of inflation": 1798222886000,
   "trump faces new year deadline on canada tariffs": 1798249568000,
   "איראן טוענת שהמבצע האמריקאי הגיע למבוי סתום ומכנה את חיל הים האוסטרלי טרוריסטים": 1798244575000,
   "iran claims 2 more oil tankers explode in strait of hormuz": 1798243590000,
-  "kataib hezbollah claims strike on us base in kuwait after iraq attack": 1798240781000,
-  "air strike on fuel vessel at yemens ras isa port kills two says houthi tv saudiled coalition denies targeting civilians": 1798240348000,
-  "iranbacked iraqi group claims attack on us base in kuwait in retaliation for deadly strike": 1798239968000,
-  "report carmakers doubt canada car tariff will double": 1798239756000,
-  "putins war strikes nato europe panics as finland drops russian cruise missile shot down claim": 1798239600000,
-  "ריבית בנק ישראל פריים ומדד כל המספרים מ1994 בדף אחד": 1798238520000,
-  "us stocks rally as tech shares rebound and inflation rises": 1798237320000,
-  "four hawkish fed chiefs lose votes in 2027 fomc shakeup": 1798236000000,
-  "iraqs kataeb hezbollah claims thursday attack on kuwait": 1798235399000,
-  "iran unleashes missile and drone barrage on us shiptoship oil transfers off fujairah as explosions rock kuwait coast": 1798235192000,
-  "gold price forecast will 22carat gold fall to â¹90000 per sovereign us interest rates and chinas buying strategy under focusgold rate today chennai gold price forecast 2026 22 carat gold rate gold price fall gold rate prediction gold price 9": 1798235098000,
-  "finland says downed object was highly likely a russian cruise missile": 1798231920000,
-  "israeli military chief refused netanyahus order to prepare for strike on iran  media": 1798228380000,
   "הלחץ ברצועת עזה גובר": 1798274340000,
   "who attacked the us base in kuwait on christmas eve iraqs kataib hezbollah says it did": 1798274013000,
   "חיזבאללה נישאר ברחובות כל עוד יהיה צורך": 1798273543000,
@@ -11553,12 +11520,6 @@
   "iraqi militia linked to iran claims attack on us base in kuwait after deadly pentagon strike": 1798254238000,
   "לקראת מתקפה ספינת מלחמה אמריקנית תועדה מול חופי קובה  צפו": 1798253417000,
   "federal reserve to reshuffle 2027 fomc voting roster as four hawkish members lose voting rights": 1798246936000,
-  "us stock market faces fresh risks as wall street braces for two potential fed rate hikes in 2027": 1798238640000,
-  "us stocks rise as technology shares rebound amid growth and inflation data": 1798237346000,
-  "dow settles above 50000 following inflation data sentiment neutral": 1798234221000,
-  "an iranbacked militia in iraq claims it targeted a us base in kuwait and other mideast news": 1798231434000,
-  "putins missile enters nato territory finland confirms kh101 breached airspace before shootdown": 1798227663000,
-  "trump says china isnt the biggest problem its the fed": 1798225159000,
   "איראן מגבירה את הלחץ על משפחות קורבנות מחאות ינואר לקראת יום השנה": 1798298899000,
   "ערוץ 7 במוצב בלבנון  מפ נצח יהודה מספר על השינוי הדרמטי מול חיזבאללה": 1798298845000,
   "missile debris kills 2 women injures 24 in riyadh": 1798298682000,
@@ -11689,11 +11650,6 @@
   "hormuz tensions persist as irgc claims four oil tankers hit mines and caught fire on friday": 1798244580000,
   "trump says he has signed order imposing 100 tariff on anthracite coal with caps for some trading partners": 1798244264000,
   "iran says facilitated chinese ships passage through hormuz": 1798244187000,
-  "shafaq newsiran reports fires on two oil tankers near hormuz": 1798238668000,
-  "iran threatens us ai infrastructure if war resumes what is at stake": 1798237188000,
-  "worlds largest wind farm begins operations in north sea": 1798236000000,
-  "mines or a bluff iran claims 14 ships have exploded in two days near hormuz washington says its lying": 1798226935000,
-  "lieberman urges ag to probe netanyahu order to attack iran on last day in office": 1798223940000,
   "israel says senior hamas militant targeted in gaza strike": 1798313664000,
   "צהל תקף מחבל בכיר בחיזבאללה במרחב הר הלבנון": 1798313480000,
   "תקיפה בהר הלבנון צהל תקף בכיר בזרוע הצבאית של חיזבאללה": 1798313401000,
@@ -11790,9 +11746,6 @@
   "לאן יוביל הסכסוך בין ארהב לאיראן בשנת 2027": 1798264049000,
   "trumps new tariffs shift focus to balance of payments economists see no crisis": 1798261995000,
   "iran blames us for a rare drone strike in iraq that killed 3 iranians and an iraqi": 1798250293000,
-  "us stocks rally as technology shares rebound despite persistent inflation": 1798237412000,
-  "מה הקשר בין הודעת עלה בידי לבין התקיפה באיראן": 1798236362000,
-  "oil steady as iran fears ease crude set for 40 annual gain  gulf times": 1798232400000,
   "deadly riyadh strike prompts pakistan to demand halt to houthi attacks on saudi arabia": 1798327285000,
   "israel targets hezbollah official in first strike near lebanese capital in months": 1798327098000,
   "two killed 24 injured in riyadh after houthi missile attack says saudis dcd": 1798327020000,
@@ -13203,6 +13156,128 @@
   "strategic oil reserve buying set to support crude demand through 2028": 1798496709000,
   "battle for mideast oil market share has already begun bousso": 1798496431000,
   "oil prices rise for a fifth day on supply concerns amid chokepoint threats": 1798496398000,
-  "trump flags tariffs of 200 per cent on pharmaceuticals 50 per cent on copper": 1798486110000
+  "trump flags tariffs of 200 per cent on pharmaceuticals 50 per cent on copper": 1798486110000,
+  "gold holds decline as treasury yields climb on inflation risk": 1798587152000,
+  "ישראל הזהירה את טראמפ כבר לפני שנה וחצי איראן העבירה כטבמים לקובה": 1798586739000,
+  "furious trump blasts federal reserve as most dangerous enemy of the us": 1798585941000,
+  "ben shapiro  i spoke with the new wh press secretary mike waltz for the breaking news on the cuba strike our china policy and the latest developments with iran": 1798584337000,
+  "oil shortage scenario brent at 166 and us inflation at 48": 1798584037000,
+  "cuba weighs military strike with iran backing after trump attack on havana": 1798584014000,
+  "oil prices dip despite gulf tanker attacks": 1798583599000,
+  "can xrp dogecoin and cardano recover in 2027 if interest rates stay high": 1798582740000,
+  "nxp semiconductors nxpi registers a bigger fall than the market important facts to note": 1798582504000,
+  "טראמפ קיבל מידע מודיעיני ישראלי  איראן העבירה לקובה כטבמים שעלולים לשמש לתקיפת ארהב ואחוזתו": 1798581926000,
+  "international oil prices decline continues despite irans hardline stance  brent crude oil falls below 90": 1798580170000,
+  "oil dips below 90 in quiet holiday trading with focus on hormuz": 1798579330000,
+  "quick spark trumps tariffs sank the dollar now its on a 1998style run": 1798578965000,
+  "the federal reserves 2027 test inflation interest rates and jobs": 1798578805000,
+  "הרוגים בפיצוץ במעבדת כטבמים של חיזבאללה בדאחייה בביירות": 1798578596000,
+  "hormuz never opened so why did gas prices fall": 1798578541000,
+  "משרידי משטר אסד דרך הזיקה לאיראן התעצמות חיזבאללה ואיום הנשק הכימי": 1798578075000,
+  "עוד תקיפה באיראן תהיה הצלחה מבצעית שתוביל שוב לכישלון": 1798577809000,
+  "us federal reserve board releases discussion paper on distributed ledger technology": 1798577806000,
+  "oil prices reverse gains as us dollar strengthens brent under 90": 1798577398000,
+  "renewed us strikes on iran remain on the table as gulf fears grow": 1798576913000,
+  "דיווח מאחורי מכת הפתיחה המוצלחת באיראן הסתתר מחדל ענק": 1798576808000,
+  "is the federal reserve launching a cbdc or digital dollar fednow crossborder payments begin january 4 w": 1798576489000,
+  "cuba weighs military strike against us with iran backing after trump attack on havana": 1798576397000,
+  "נחשף הפיצוץ בדאחייה היה התלקחות חומרי נפץ במפעל כטבמים של חיזבאללה": 1798576388000,
+  "לקראת מחר חיזבאללה נערך למהלך שיטלטל את ביירות": 1798575871000,
+  "unionbacked cuba group calls for sanctions on us": 1798575547000,
+  "businesses betting americans will plow through inflation frustrations and keep spending": 1798575381000,
+  "saudiled coalition says it destroyed houthi missile and drone workshops": 1798575192000,
+  "us strike on cuba exposes washingtons failure in iran war iranian official": 1798575120000,
+  "saudiled coalition says it destroyed houthi missile drone component workshops": 1798574889000,
+  "us automakers have paid 103 billion in trump tariffs car buyers footed the bill": 1798574880000,
+  "usiran war shocks global economy as jensen huang scandal rocks semiconductor market": 1798574712000,
+  "coalition destroys houthi missile drone workshops": 1798574408000,
+  "דעה  שנה למחאה איראן ענייה יותר כועסת לא פחות": 1798573779000,
+  "gold falls as dollar firms traders eye fed minutes": 1798573368000,
+  "dallas fed survey shows rising loan repayment problems at us regional banks": 1798573227000,
+  "fed minutes will offer clues on possible january rate hike": 1798572840000,
+  "dollar reaches 22month high as fed minutes loom": 1798572703000,
+  "האחת  הדור הבא  פרק 1  המטרה איראן": 1798572682000,
+  "חשיפה מדאיגה חיזבאללה גייס את מומחי הנשק הכימי של אסד והקים כוח צללים": 1798572642000,
+  "key questions facing the federal reserve in 2027 from inflation to interest rates": 1798572554000,
+  "sherritt chief hopes us will lift sanctions on cuba mine soon shares soar": 1798571894000,
+  "treasuries fall as attack on cuba fuels fiscal inflation fears": 1798571442000,
+  "yemens houthis say saudi airstrike kills 37 in mocha": 1798571408000,
+  "iran to accelerate drone missile production in 2027": 1798571386000,
+  "איש משמרות המהפכה נהרג נחשף מקור הפיצוץ בדאחייה  שחיזבאללה ניסה לטשטש": 1798570391000,
+  "federal reserve independence remains a key market consideration heading into 2027": 1798570195000,
+  "בדרך להסלמה  בצהל נערכים לאפשרות של תמרון קרקעי נרחב בלבנון": 1798569839000,
+  "the collateral benefit of eliminating hezbollahs chief of staff": 1798569228000,
+  "eurusd hovers near 1067 ahead of fed minutes as us treasury yields rise above 5": 1798568940000,
+  "ההכנות הלקויות התוכנית הישראלית שלא מומשה  מאחורי הכישלון הצבאי באיראן": 1798568765000,
+  "the blogs why irans missile threat survives without oil": 1798568400000,
+  "can brent stay above 90 as fresh tanker strikes near hormuz nudge oil prices higher": 1798568400000,
+  "inflation expectations diverge to nearly fouryear high as wall street bets on cooling while americans fear stagflation": 1798568160000,
+  "fresh hormuz tanker attacks fail to lift oil prices": 1798567915000,
+  "trump says iran deal is close as tehran seeks sanctions relief before talks": 1798567550000,
+  "analysis  what trumps cuba strike means for israel  and the war with iran": 1798566720000,
+  "oil price forecast wti 01 at 7998 brent 01 at 9007 8670 and 95 targets on hormuz risk": 1798565916000,
+  "rates slow homeprice growth elevated inflation lingers": 1798565705000,
+  "iranlinked attacks strike seven vessels across key gulf shipping routes": 1798564544000,
+  "האדמה רועדת מתחת לרגלי חיזבאללה בלבנון המומים  ישראל לא הכחישה את זה": 1798564440000,
+  "196 of families told the fed theyd paid a loan late up from 122 in 2022 payday borrowing rose too": 1798564320000,
+  "gold slips with stronger us dollar and federal reserve policy in focus": 1798564065000,
+  "ראש המלל ניצן אלון נפגש עם סגן נשיא ארהב ודן עימו על איראן": 1798564020000,
+  "המתיחות מול איראן נמשכת טראמפ שוקל לחדש את התקיפות": 1798563240000,
+  "דיווחים תקלה במפעל רחפנים גרמה לפיצוץ המסתורי בדאחייה חיזבאללה חושד במוסד": 1798562625000,
+  "will inflation come down in 2027 why americans and wall street dont agree": 1798561860000,
+  "trump calls federal reserve nations biggest and most dangerous enemy": 1798560555000,
+  "best highyield savings interest rates today tuesday december 29 2026 earn up to 46 apy with multiple offers": 1798559777000,
+  "בצל המתיחות עם איראן מצב חירום במערכת הביטחון  הכל נעצר": 1798559159000,
+  "brent crude rises amid renewed tanker attacks in strait of hormuz": 1798558695000,
+  "gold price steady as traders eye fed minutes firm dollar yields cap gains": 1798558489000,
+  "neither china nor russia trump calls federal reserve americas greatest enemy": 1798556569000,
+  "oil climbs above 91 as strait of hormuz supply concerns intensify": 1798556568000,
+  "mortgage rates today 30year 15year fixed interest rates rise ahead of new year holiday": 1798556402000,
+  "gold prices rise ahead of us federal reserve meeting  fana news": 1798556288000,
+  "fed wins war of independence but brickbats keep coming": 1798555599000,
+  "federal reserve 2027 outlook sticky inflation keeps us interest rates in focus": 1798555440000,
+  "opinion gold could bottom well before the fed stops raising rates  if it hasnt already": 1798555260000,
+  "gold rebounds 07 to 3618 ahead of federal reserve minutes": 1798554900000,
+  "bitrue ai launches realtime news terminal to help traders navigate federal reserve volatility": 1798554823000,
+  "wall street expects inflation to fall in 2027 americans arent buying it": 1798554449000,
+  "five major challenges await us equities in 2027 high interest rates and ai investment take center stage": 1798553494000,
+  "prediction the fed will raise interest rates again in 2027 heres what history says investors should do right now": 1798553100000,
+  "indian stocks fall as hormuz shipping attacks drive oil prices higher rupee weakens to 9357": 1798552270000,
+  "global financial markets in 2027 what lies ahead for the dollar gold and interest rates": 1798552114000,
+  "gold rebounds after a sharp selloff but rate hike fears persist what does this mean for investors heading into 2027": 1798552018000,
+  "oil price up more than 3 as fears of renewed usiran combat": 1798551658000,
+  "us strike hits cuba as fuel shortages blackouts and inflation deepen the islands economic crisis": 1798551059000,
+  "iran war erodes exxon chevron profits even as oil prices soar": 1798550829000,
+  "ציפיות האינפלציה נמוכות מדי הממשלתיות הצמודות מעניינות להשקעה": 1798550700000,
+  "cna938 rewind  stock take today trump tariffs loom markets resilience hangs in the air": 1798550368000,
+  "shifting tactics iran shifting tactics to step up attacks on shipping before us vote officials say": 1798549977000,
+  "the federal reserve has temporarily prevailed over trump but faces a new political siege its independence will be tested again in 2027": 1798547452000,
+  "yemeni armed forces strike houthi positions reinforcements in marib  aljawf inflicting casualties": 1798547215000,
+  "brent crude hits 9121 as tanker attacks raise fears of hormuz disruption": 1798546377000,
+  "us treasury yields rise as 10year tops 509 ahead of 44 billion auction fed minutes  hindustan times": 1798546102000,
+  "beyond fed expectations what drives treasury yields": 1798546013000,
+  "goldman sachs identifies potential federal reserve policy shift as key driver of equity gains in 2027": 1798545844000,
+  "us economy in 2026 energy shock lifted inflation and the fed raised rates twice": 1798545757000,
+  "economists warn of 2027 inflation risks and rising treasury yields": 1798545229000,
+  "local expert explains increased interest rate from federal reserve": 1798544154000,
+  "will trump bomb the federal reserve": 1798543688000,
+  "donald trump brands federal reserve most dangerous enemy after two rate hikes under his chosen chair": 1798542938000,
+  "recordhigh gas prices ai and inflation the 2026 us economy in six charts": 1798542120000,
+  "will inflation come down in 2027 why americans and wall street dont agree chart of the day": 1798542000000,
+  "why oils calm over the latest hormuz attacks is less reassuring than it looks": 1798541544000,
+  "gold price outlook 2027 prices could hit fresh record highs as us fed runs out of room to raise interest rates": 1798540437000,
+  "trump weighs tariffs to force 11 us chip output": 1798539758000,
+  "gold edges higher on dipbuying fed minutes in focus": 1798539240000,
+  "has the trump administration used ai to calculate tariffs": 1798538400000,
+  "10year treasury yield tops 506 as investors look ahead to fed minutes": 1798536195000,
+  "possible iran strike poses midterm risk for trump": 1798535723000,
+  "oil edges up on fears of hormuz supply disruption": 1798533188000,
+  "oil prices steady as hormuz tanker attacks raise supply fears": 1798531002000,
+  "pwc points to stronger global growth in 2027 with trade and inflation risks persisting": 1798530621000,
+  "כך ניצל חיזבאללה את נפילת משטר אסד כדי להשתקם": 1798529760000,
+  "dollar inches higher in thin trading as fed minutes loom": 1798517160000,
+  "oil prices today december 29 2026 brent rises 1 to 911 on hormuz attacks": 1798516459000,
+  "oil prices fall as hormuz risks clash with 2027 supply surplus outlook": 1798506182000,
+  "donald trump threw tariffs visa hurdles and tantrums at india then came the trade deal": 1798504466000
  }
 }
